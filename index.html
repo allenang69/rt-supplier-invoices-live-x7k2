@@ -1,12 +1,13 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Supplier Invoices</title>
-<style>body{font-family:system-ui;background:#111;color:#f5f0e8;margin:0;padding:20px}input,select,button{font-size:16px;padding:12px;border-radius:12px}button{background:#ff7a7a;border:0;font-weight:700}.card{border:1px solid #555;border-radius:16px;padding:16px;margin:12px 0}.item{border-top:1px solid #444;padding:8px 0}small{color:#bbb}.paid{opacity:.55}.actions{display:flex;justify-content:flex-end;margin:18px 0 22px;padding-top:14px;border-top:1px solid #444}.actions button{min-width:150px;padding:14px 20px}details{margin-top:6px}summary{display:block;width:100%;box-sizing:border-box;padding:16px 14px;border:1px solid #666;border-radius:12px;background:#222;font-weight:700;cursor:pointer;list-style-position:inside}</style></head>
+<style>body{font-family:system-ui;background:#111;color:#f5f0e8;margin:0;padding:20px}input,select,button{font-size:16px;padding:12px;border-radius:12px}button{background:#ff7a7a;border:0;font-weight:700}.card{border:1px solid #555;border-radius:16px;padding:16px;margin:12px 0}.item{border-top:1px solid #444;padding:8px 0}small{color:#bbb}.paid{opacity:.55}.badge{display:inline-block;border-radius:999px;padding:2px 9px;margin:2px 4px 2px 0;font-size:13px;font-weight:700}.red{background:#5a1616;color:#ffb3b3}.amber{background:#5a4300;color:#ffe08a}#missingSummary{border:2px solid #d9a400;background:#332a08;border-radius:14px;padding:12px 14px;margin:14px 0;cursor:pointer;text-align:left;color:#ffe9a8;width:100%}.actions{display:flex;justify-content:flex-end;margin:18px 0 22px;padding-top:14px;border-top:1px solid #444}.actions button{min-width:150px;padding:14px 20px}details{margin-top:6px}summary{display:block;width:100%;box-sizing:border-box;padding:16px 14px;border:1px solid #666;border-radius:12px;background:#222;font-weight:700;cursor:pointer;list-style-position:inside}</style></head>
 <body><p>Red Tomatoes · from WhatsApp invoice photos</p><h1 id="total">Loading…</h1>
 <button id="check">Check for new invoices</button> <span id="status"></span>
 <h2>Search items & invoices</h2><input id="q" style="width:92%" placeholder="Item, barcode, product code, supplier, invoice">
 <select id="outlet"><option value="">All outlets</option><option>201</option><option>827</option><option>Warehouse</option></select>
+<select id="missing"><option value="">All info</option><option value="missing">⚠ Missing info</option></select>
 <select id="due"><option value="">All due</option><option value="overdue">Overdue</option><option value="nodue">No due date</option></select>
-<div id="list"></div>
+<button id="missingSummary" style="display:none"></button><div id="list"></div>
 <script>
 // Set after Apps Script deployment. Empty = paid writes disabled (never fake).
 const PAID_API="";
@@ -20,22 +21,37 @@ async function load(){
  document.getElementById("status").textContent="Updated "+DATA.updated;
  render();
 }
+const codeOf=x=>x.barcode||x.ean_code||x.product_code||x.item_code||x.stock_code||x.item_no||"";
+const partial=x=>x.code_note&&/blurry|approx|partly|partial|covered|illegible|obscured/i.test(x.code_note);
+function missingInfo(i){const out=[],lines=Array.isArray(i.line_items)?i.line_items:[],flags=(i.flags||[]).join(" ");
+ if(!i.invoice_no)out.push(["Missing invoice no.","red"]);else if(/partly legible|illegible/i.test(i.invoice_no))out.push(["Invoice no. partly legible","amber"]);
+ if(!i.invoice_date)out.push(["Missing invoice date","amber"]);
+ if(!i.due_date)out.push(["Missing due date","amber"]);
+ if(/page 1 of 2 only|page 2.*(missing|not shown)|estimated total|total estimated/i.test(flags))out.push(["Page missing / estimated total","red"]);
+ if(!lines.length)out.push(["Missing line items — original photo needed","red"]);
+ else{const mc=lines.filter(x=>typeof x==="object"&&!codeOf(x)&&!partial(x)).length,pc=lines.filter(x=>typeof x==="object"&&partial(x)).length;
+  if(mc)out.push(["Missing barcode/product code ×"+mc,"red"]);if(pc)out.push(["Blurry/partial code ×"+pc,"amber"]);}
+ return out}
+const badges=i=>missingInfo(i).map(m=>`<span class="badge ${m[1]}">⚠ ${m[0]}</span>`).join("");
 function matches(i,q){
  if(!q)return true; q=q.toLowerCase();
- const hay=JSON.stringify(i).toLowerCase(); return hay.includes(q);
+ const hay=(JSON.stringify(i)+" missing info "+missingInfo(i).map(m=>m[0]).join(" ")).toLowerCase(); return q.split(/\s+/).every(w=>hay.includes(w));
 }
 function render(){
- const q=document.getElementById("q").value, out=document.getElementById("outlet").value, due=document.getElementById("due").value;
- let inv=DATA.invoices.filter(i=>matches(i,q)&&(!out||JSON.stringify(i.outlet||"").includes(out))&&(!due||(due==="nodue"?!i.due_date:i.due_date&&i.due_date<new Date().toISOString().slice(0,10))));
+ const q=document.getElementById("q").value, out=document.getElementById("outlet").value, due=document.getElementById("due").value, miss=document.getElementById("missing").value;
+ let inv=DATA.invoices.filter(i=>matches(i,q)&&(!miss||missingInfo(i).length)&&(!out||JSON.stringify(i.outlet||"").includes(out))&&(!due||(due==="nodue"?!i.due_date:i.due_date&&i.due_date<new Date().toISOString().slice(0,10))));
  const unpaid=DATA.invoices.filter(i=>!PAID[key(i)]);
  document.getElementById("total").textContent="Outstanding ("+unpaid.length+" unpaid) "+money(unpaid.reduce((s,i)=>s+i.total_incl_gst,0));
+ const mi=DATA.invoices.filter(i=>missingInfo(i).length),allLines=DATA.invoices.flatMap(i=>Array.isArray(i.line_items)?i.line_items:[]);
+ const ms=document.getElementById("missingSummary");ms.style.display=mi.length?"block":"none";
+ ms.innerHTML=`<b>⚠ Missing info: ${mi.length} of ${DATA.invoices.length} invoices</b><br>${allLines.filter(x=>typeof x==="object"&&!codeOf(x)&&!partial(x)).length} items missing barcode/product code · ${allLines.filter(x=>typeof x==="object"&&partial(x)).length} blurry/partial codes · ${DATA.invoices.filter(i=>!i.due_date).length} missing due date · ${DATA.invoices.filter(i=>!(i.line_items||[]).length).length} missing line items/original photo — tap to filter`;
  document.getElementById("list").innerHTML=inv.map(i=>{
   const paid=!!PAID[key(i)];
-  const items=(i.line_items||[]).map(x=>typeof x==="string"?`<div class=item>${x}</div>`:`<div class=item><b>${x.description||""}</b><br><small>${[x.barcode?"Barcode "+x.barcode:"",x.product_code?"Product code "+x.product_code:"",x.item_no?"Item no. "+x.item_no:""].filter(Boolean).join(" · ")||"No code printed"}</small><br>${x.qty||""} × ${money(x.unit_price)} = ${money(x.line_total)}</div>`).join("");
+  const items=(i.line_items||[]).map(x=>typeof x==="string"?`<div class=item>${x}</div>`:`<div class=item><b>${x.description||""}</b><br><small>${([x.barcode||x.ean_code?"Barcode "+(x.barcode||x.ean_code):"",x.product_code||x.item_code||x.stock_code?"Product code "+(x.product_code||x.item_code||x.stock_code):"",x.item_no?"Item no. "+x.item_no:""].filter(Boolean).join(" · ")||'<span class="badge red">⚠ Missing barcode/product code</span>')+(x.code_note?' <span class="badge '+(partial(x)?"amber":"")+'">'+x.code_note+"</span>":"")}</small><br>${x.qty||""} × ${money(x.unit_price)} = ${money(x.line_total)}</div>`).join("");
   return `<div class="card ${paid?"paid":""}"><h3>${i.supplier||""} · ${i.invoice_no||""}</h3><h2>${money(i.total_incl_gst)}</h2>
-  <p>Due ${i.due_date||"to confirm"} · ${i.outlet||""} · ${paid?"PAID":"Unpaid"}</p>
+  <p>${badges(i)}</p><p>Due ${i.due_date||"⚠ to confirm"} · ${i.outlet||""} · ${paid?"PAID":"Unpaid"}</p>
   <button onclick="togglePaid('${key(i).replace(/'/g,"\\'")}',${paid})">${paid?"Mark unpaid":"Mark paid"}</button>
-  <details><summary>Line items</summary>${items||"<p>No line items recorded — upload original photo.</p>"}<p><small>${(i.flags||[]).join("; ")}</small></p></details><div class="actions"><button onclick="togglePaid('${key(i).replace(/'/g,"\'")}',${paid},'${(i.supplier||"").replace(/'/g,"\'")}','${(i.invoice_no||"").replace(/'/g,"\'")}','${money(i.total_incl_gst)}')">${paid?"Mark unpaid":"Mark paid"}</button></div></div>`}).join("");
+  <details><summary>Line items</summary>${items||"<p class=badge\u0020red>⚠ Missing line items & barcode/product codes — upload original photo.</p>"}<p><small>${(i.flags||[]).join("; ")}</small></p></details><div class="actions"><button onclick="togglePaid('${key(i).replace(/'/g,"\'")}',${paid},'${(i.supplier||"").replace(/'/g,"\'")}','${(i.invoice_no||"").replace(/'/g,"\'")}','${money(i.total_incl_gst)}')">${paid?"Mark unpaid":"Mark paid"}</button></div></div>`}).join("");
 }
 async function togglePaid(k,paid,supplier,invoice,amount){
  if(!confirm((paid?"Mark UNPAID":"Mark PAID")+"?\n\n"+supplier+" "+invoice+"\n"+amount+"\n\nTap OK only if payment is confirmed."))return;
@@ -44,6 +60,6 @@ async function togglePaid(k,paid,supplier,invoice,amount){
  await load();
 }
 document.getElementById("check").onclick=load;
-document.getElementById("q").oninput=render;document.getElementById("outlet").onchange=render;document.getElementById("due").onchange=render;
+document.getElementById("q").oninput=render;document.getElementById("outlet").onchange=render;document.getElementById("due").onchange=render;document.getElementById("missing").onchange=render;document.getElementById("missingSummary").onclick=()=>{const s=document.getElementById("missing");s.value=s.value?"":"missing";render()};
 load();
 </script></body></html>
