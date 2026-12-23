@@ -1,6 +1,6 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Supplier Invoices</title>
-<style>body{font-family:system-ui;background:#111;color:#f5f0e8;margin:0;padding:20px}input,select,button{font-size:16px;padding:12px;border-radius:12px}button{background:#ff7a7a;border:0;font-weight:700}.card{border:1px solid #555;border-radius:16px;padding:16px;margin:12px 0}.item{border-top:1px solid #444;padding:8px 0}small{color:#bbb}.paid{opacity:.55}</style></head>
+<style>body{font-family:system-ui;background:#111;color:#f5f0e8;margin:0;padding:20px}input,select,button{font-size:16px;padding:12px;border-radius:12px}button{background:#ff7a7a;border:0;font-weight:700}.card{border:1px solid #555;border-radius:16px;padding:16px;margin:12px 0}.item{border-top:1px solid #444;padding:8px 0}small{color:#bbb}.paid{opacity:.55}.actions{display:flex;justify-content:flex-end;margin:18px 0 22px;padding-top:14px;border-top:1px solid #444}.actions button{min-width:150px;padding:14px 20px}details{margin-top:6px}summary{display:block;width:100%;box-sizing:border-box;padding:16px 14px;border:1px solid #666;border-radius:12px;background:#222;font-weight:700;cursor:pointer;list-style-position:inside}</style></head>
 <body><p>Red Tomatoes · from WhatsApp invoice photos</p><h1 id="total">Loading…</h1>
 <button id="check">Check for new invoices</button> <span id="status"></span>
 <h2>Search items & invoices</h2><input id="q" style="width:92%" placeholder="Item, barcode, product code, supplier, invoice">
@@ -35,9 +35,10 @@ function render(){
   return `<div class="card ${paid?"paid":""}"><h3>${i.supplier||""} · ${i.invoice_no||""}</h3><h2>${money(i.total_incl_gst)}</h2>
   <p>Due ${i.due_date||"to confirm"} · ${i.outlet||""} · ${paid?"PAID":"Unpaid"}</p>
   <button onclick="togglePaid('${key(i).replace(/'/g,"\\'")}',${paid})">${paid?"Mark unpaid":"Mark paid"}</button>
-  <details><summary>Line items</summary>${items||"<p>No line items recorded — upload original photo.</p>"}<p><small>${(i.flags||[]).join("; ")}</small></p></details></div>`}).join("");
+  <details><summary>Line items</summary>${items||"<p>No line items recorded — upload original photo.</p>"}<p><small>${(i.flags||[]).join("; ")}</small></p></details><div class="actions"><button onclick="togglePaid('${key(i).replace(/'/g,"\'")}',${paid},'${(i.supplier||"").replace(/'/g,"\'")}','${(i.invoice_no||"").replace(/'/g,"\'")}','${money(i.total_incl_gst)}')">${paid?"Mark unpaid":"Mark paid"}</button></div></div>`}).join("");
 }
-async function togglePaid(k,paid){
+async function togglePaid(k,paid,supplier,invoice,amount){
+ if(!confirm((paid?"Mark UNPAID":"Mark PAID")+"?\n\n"+supplier+" "+invoice+"\n"+amount+"\n\nTap OK only if payment is confirmed."))return;
  if(!PAID_API){alert("Paid backend not connected yet — not marked.");return}
  await fetch(PAID_API,{method:"POST",body:JSON.stringify({key:k,paid:!paid,at:new Date().toISOString()})});
  await load();
