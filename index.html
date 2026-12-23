@@ -1,0 +1,48 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Supplier Invoices</title>
+<style>body{font-family:system-ui;background:#111;color:#f5f0e8;margin:0;padding:20px}input,select,button{font-size:16px;padding:12px;border-radius:12px}button{background:#ff7a7a;border:0;font-weight:700}.card{border:1px solid #555;border-radius:16px;padding:16px;margin:12px 0}.item{border-top:1px solid #444;padding:8px 0}small{color:#bbb}.paid{opacity:.55}</style></head>
+<body><p>Red Tomatoes · from WhatsApp invoice photos</p><h1 id="total">Loading…</h1>
+<button id="check">Check for new invoices</button> <span id="status"></span>
+<h2>Search items & invoices</h2><input id="q" style="width:92%" placeholder="Item, barcode, product code, supplier, invoice">
+<select id="outlet"><option value="">All outlets</option><option>201</option><option>827</option><option>Warehouse</option></select>
+<select id="due"><option value="">All due</option><option value="overdue">Overdue</option><option value="nodue">No due date</option></select>
+<div id="list"></div>
+<script>
+// Set after Apps Script deployment. Empty = paid writes disabled (never fake).
+const PAID_API="";
+let DATA={invoices:[]}, PAID={};
+const key=i=>(i.supplier||"")+"|"+(i.invoice_no||"")+"|"+i.total_incl_gst;
+const money=n=>"S$"+Number(n||0).toLocaleString("en-SG",{minimumFractionDigits:2});
+async function load(){
+ document.getElementById("status").textContent="Checking latest…";
+ const r=await fetch("invoices.json?t="+Date.now(),{cache:"no-store"}); DATA=await r.json();
+ if(PAID_API){try{PAID=await (await fetch(PAID_API)).json()}catch(e){}}
+ document.getElementById("status").textContent="Updated "+DATA.updated;
+ render();
+}
+function matches(i,q){
+ if(!q)return true; q=q.toLowerCase();
+ const hay=JSON.stringify(i).toLowerCase(); return hay.includes(q);
+}
+function render(){
+ const q=document.getElementById("q").value, out=document.getElementById("outlet").value, due=document.getElementById("due").value;
+ let inv=DATA.invoices.filter(i=>matches(i,q)&&(!out||JSON.stringify(i.outlet||"").includes(out))&&(!due||(due==="nodue"?!i.due_date:i.due_date&&i.due_date<new Date().toISOString().slice(0,10))));
+ const unpaid=DATA.invoices.filter(i=>!PAID[key(i)]);
+ document.getElementById("total").textContent="Outstanding ("+unpaid.length+" unpaid) "+money(unpaid.reduce((s,i)=>s+i.total_incl_gst,0));
+ document.getElementById("list").innerHTML=inv.map(i=>{
+  const paid=!!PAID[key(i)];
+  const items=(i.line_items||[]).map(x=>typeof x==="string"?`<div class=item>${x}</div>`:`<div class=item><b>${x.description||""}</b><br><small>${[x.barcode?"Barcode "+x.barcode:"",x.product_code?"Product code "+x.product_code:"",x.item_no?"Item no. "+x.item_no:""].filter(Boolean).join(" · ")||"No code printed"}</small><br>${x.qty||""} × ${money(x.unit_price)} = ${money(x.line_total)}</div>`).join("");
+  return `<div class="card ${paid?"paid":""}"><h3>${i.supplier||""} · ${i.invoice_no||""}</h3><h2>${money(i.total_incl_gst)}</h2>
+  <p>Due ${i.due_date||"to confirm"} · ${i.outlet||""} · ${paid?"PAID":"Unpaid"}</p>
+  <button onclick="togglePaid('${key(i).replace(/'/g,"\\'")}',${paid})">${paid?"Mark unpaid":"Mark paid"}</button>
+  <details><summary>Line items</summary>${items||"<p>No line items recorded — upload original photo.</p>"}<p><small>${(i.flags||[]).join("; ")}</small></p></details></div>`}).join("");
+}
+async function togglePaid(k,paid){
+ if(!PAID_API){alert("Paid backend not connected yet — not marked.");return}
+ await fetch(PAID_API,{method:"POST",body:JSON.stringify({key:k,paid:!paid,at:new Date().toISOString()})});
+ await load();
+}
+document.getElementById("check").onclick=load;
+document.getElementById("q").oninput=render;document.getElementById("outlet").onchange=render;document.getElementById("due").onchange=render;
+load();
+</script></body></html>
