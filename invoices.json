@@ -1,5 +1,6 @@
 {
- "updated": "2026-12-24T17:10:00+08:00",
+ "updated": "2026-12-24T21:12:09+08:00",
+ "last_sync_sgt": "24 Dec 2026, 09:12 PM SGT",
  "invoices": [
   {
    "supplier": "Landom Distributions Pte Ltd",
@@ -26,7 +27,7 @@
      "qty": 5,
      "unit_price": 12.5,
      "line_total": 61.25,
-     "code_note": "Code read from blurry photo, approx \u2014 verify",
+     "code_note": "Code read from blurry photo, approx — verify",
      "product_code": "L487BMJ",
      "item_no": "L487BMJ"
     },
@@ -35,7 +36,7 @@
      "qty": 1,
      "unit_price": 12.5,
      "line_total": 0.0,
-     "code_note": "Code read from blurry photo, approx \u2014 verify",
+     "code_note": "Code read from blurry photo, approx — verify",
      "product_code": "L487BMJ",
      "item_no": "L487BMJ"
     },
@@ -44,7 +45,7 @@
      "qty": 5,
      "unit_price": 12.5,
      "line_total": 61.25,
-     "code_note": "Code read from blurry photo, approx \u2014 verify",
+     "code_note": "Code read from blurry photo, approx — verify",
      "product_code": "L487BXLJ",
      "item_no": "L487BXLJ"
     },
@@ -53,7 +54,7 @@
      "qty": 1,
      "unit_price": 12.5,
      "line_total": 0.0,
-     "code_note": "Code read from blurry photo, approx \u2014 verify",
+     "code_note": "Code read from blurry photo, approx — verify",
      "product_code": "L487BXLJ",
      "item_no": "L487BXLJ"
     },
@@ -62,7 +63,7 @@
      "qty": 12,
      "unit_price": 1.35,
      "line_total": 0.0,
-     "code_note": "Code read from blurry photo, approx \u2014 verify",
+     "code_note": "Code read from blurry photo, approx — verify",
      "product_code": "L99W174",
      "item_no": "L99W174"
     },
@@ -82,7 +83,10 @@
     }
    ],
    "status": "unpaid/unconfirmed",
-   "currency": "SGD"
+   "currency": "SGD",
+   "received_date": "2026-12-23",
+   "received_at_sgt": "2026-12-23 10:06 SGT",
+   "received_label": "Received / synced 23 Dec 2026, 10:06 AM SGT"
   },
   {
    "supplier": "Wipro Consumer Care Singapore Pte Ltd",
@@ -134,7 +138,10 @@
     }
    ],
    "status": "unpaid/unconfirmed",
-   "currency": "SGD"
+   "currency": "SGD",
+   "received_date": "2026-12-23",
+   "received_at_sgt": "2026-12-23 10:30 SGT",
+   "received_label": "Received / synced 23 Dec 2026, 10:30 AM SGT"
   },
   {
    "supplier": "Teo Soon Seng Pte Ltd",
@@ -228,7 +235,10 @@
     }
    ],
    "status": "unpaid/unconfirmed",
-   "currency": "SGD"
+   "currency": "SGD",
+   "received_date": "2026-12-23",
+   "received_at_sgt": "2026-12-23 10:52 SGT",
+   "received_label": "Received / synced 23 Dec 2026, 10:52 AM SGT"
   },
   {
    "supplier": "Jia Mei Trading (S) Pte Ltd",
@@ -386,7 +396,10 @@
     }
    ],
    "status": "unpaid/unconfirmed",
-   "currency": "SGD"
+   "currency": "SGD",
+   "received_date": "2026-12-23",
+   "received_at_sgt": "2026-12-23 10:52 SGT",
+   "received_label": "Received / synced 23 Dec 2026, 10:52 AM SGT"
   },
   {
    "supplier": "Teo Soon Seng Pte Ltd",
@@ -418,7 +431,10 @@
     }
    ],
    "status": "unpaid/unconfirmed",
-   "currency": "SGD"
+   "currency": "SGD",
+   "received_date": "2026-12-23",
+   "received_at_sgt": "2026-12-23 10:52 SGT",
+   "received_label": "Received / synced 23 Dec 2026, 10:52 AM SGT"
   },
   {
    "supplier": "Teo Soon Seng Pte Ltd",
@@ -458,7 +474,10 @@
     }
    ],
    "status": "unpaid/unconfirmed",
-   "currency": "SGD"
+   "currency": "SGD",
+   "received_date": "2026-12-23",
+   "received_at_sgt": "2026-12-23 10:52 SGT",
+   "received_label": "Received / synced 23 Dec 2026, 10:52 AM SGT"
   },
   {
    "supplier": "Jia Mei Trading (S) Pte Ltd",
@@ -579,7 +598,10 @@
     }
    ],
    "status": "unpaid/unconfirmed",
-   "currency": "SGD"
+   "currency": "SGD",
+   "received_date": "2026-12-23",
+   "received_at_sgt": "2026-12-23 10:52 SGT",
+   "received_label": "Received / synced 23 Dec 2026, 10:52 AM SGT"
   },
   {
    "supplier": "Jia Mei Trading (S) Pte Ltd",
@@ -702,7 +724,10 @@
     }
    ],
    "status": "unpaid/unconfirmed",
-   "currency": "SGD"
+   "currency": "SGD",
+   "received_date": "2026-12-23",
+   "received_at_sgt": "2026-12-23 10:52 SGT",
+   "received_label": "Received / synced 23 Dec 2026, 10:52 AM SGT"
   },
   {
    "supplier": "Jia Mei Trading (S) Pte Ltd",
@@ -823,7 +848,10 @@
     }
    ],
    "status": "unpaid/unconfirmed",
-   "currency": "SGD"
+   "currency": "SGD",
+   "received_date": "2026-12-23",
+   "received_at_sgt": "2026-12-23 10:52 SGT",
+   "received_label": "Received / synced 23 Dec 2026, 10:52 AM SGT"
   },
   {
    "supplier": "Jia Mei Trading (S) Pte Ltd",
@@ -880,7 +908,10 @@
     }
    ],
    "status": "unpaid/unconfirmed",
-   "currency": "SGD"
+   "currency": "SGD",
+   "received_date": "2026-12-23",
+   "received_at_sgt": "2026-12-23 10:52 SGT",
+   "received_label": "Received / synced 23 Dec 2026, 10:52 AM SGT"
   },
   {
    "supplier": "L'Oreal Singapore Pte Ltd",
@@ -953,7 +984,10 @@
     }
    ],
    "status": "unpaid/unconfirmed",
-   "currency": "SGD"
+   "currency": "SGD",
+   "received_date": "2026-12-23",
+   "received_at_sgt": "2026-12-23 10:52 SGT",
+   "received_label": "Received / synced 23 Dec 2026, 10:52 AM SGT"
   },
   {
    "supplier": "LinkEdge International Pte Ltd",
@@ -1153,7 +1187,10 @@
     }
    ],
    "status": "unpaid/unconfirmed",
-   "currency": "SGD"
+   "currency": "SGD",
+   "received_date": "2026-12-23",
+   "received_at_sgt": "2026-12-23 11:21 SGT",
+   "received_label": "Received / synced 23 Dec 2026, 11:21 AM SGT"
   },
   {
    "supplier": "Apex Pharma Marketing Pte Ltd",
@@ -1194,7 +1231,10 @@
      "line_total": 94.02,
      "item_no": "GDS00001"
     }
-   ]
+   ],
+   "received_date": "2026-12-23",
+   "received_at_sgt": "2026-12-23 11:54 SGT",
+   "received_label": "Received / synced 23 Dec 2026, 11:54 AM SGT"
   },
   {
    "supplier": "Apex Pharma Marketing Pte Ltd",
@@ -1235,7 +1275,10 @@
      "line_total": 16.5,
      "item_no": "ABA00002"
     }
-   ]
+   ],
+   "received_date": "2026-12-23",
+   "received_at_sgt": "2026-12-23 11:54 SGT",
+   "received_label": "Received / synced 23 Dec 2026, 11:54 AM SGT"
   },
   {
    "supplier": "Alphico Marketing Pte Ltd",
@@ -1301,7 +1344,10 @@
      "unit_price": 39.96,
      "line_total": 79.92
     }
-   ]
+   ],
+   "received_date": "2026-12-23",
+   "received_at_sgt": "2026-12-23 12:34 SGT",
+   "received_label": "Received / synced 23 Dec 2026, 12:34 PM SGT"
   },
   {
    "supplier": "Way Company Pte Ltd",
@@ -1337,31 +1383,34 @@
      "qty": "12 PC",
      "unit_price": 5.9,
      "line_total": 70.8,
-     "code_note": "Stock code partly covered by finger: GOO-\u2026-SGB-3 (finger-covered)"
+     "code_note": "Stock code partly covered by finger: GOO-…-SGB-3 (finger-covered)"
     },
     {
      "description": "GOODLOOK STYLING GEL (LAVENDER) 330ML",
      "qty": "6 PC",
      "unit_price": 5.9,
      "line_total": 35.4,
-     "code_note": "Stock code partly covered by finger: \u2026-3 (finger-covered)"
+     "code_note": "Stock code partly covered by finger: …-3 (finger-covered)"
     },
     {
      "description": "GOODLOOK STYLING GEL (PINK) 330ML",
      "qty": "6 PC",
      "unit_price": 5.9,
      "line_total": 35.4,
-     "code_note": "Stock code partly covered by finger: \u2026GP-3 (finger-covered)"
+     "code_note": "Stock code partly covered by finger: …GP-3 (finger-covered)"
     },
     {
      "description": "F.O.C. GOODLOOK STYLING GEL (PINK) 330ML",
      "qty": "3 PC",
      "unit_price": null,
      "line_total": 0.0,
-     "code_note": "Stock code partly covered by finger: \u2026OO-SGP-3 (finger-covered)"
+     "code_note": "Stock code partly covered by finger: …OO-SGP-3 (finger-covered)"
     }
    ],
-   "notes": "Remarks: DELIVER TO: 80 INTERNATIONAL ROAD. Payment by DBS transfer or PayNow UEN / QR as printed on invoice (bank account details on original photo, not repeated here). Goods sold after 3 months are not allowed to be returned."
+   "notes": "Remarks: DELIVER TO: 80 INTERNATIONAL ROAD. Payment by DBS transfer or PayNow UEN / QR as printed on invoice (bank account details on original photo, not repeated here). Goods sold after 3 months are not allowed to be returned.",
+   "received_date": "2026-12-23",
+   "received_at_sgt": "2026-12-23 13:26 SGT",
+   "received_label": "Received / synced 23 Dec 2026, 01:26 PM SGT"
   },
   {
    "supplier": "L'OREAL Singapore Pte Ltd",
@@ -1553,7 +1602,10 @@
      "line_total": 102.96
     }
    ],
-   "notes": "3-page tax invoice (pages 1-3 of 3). Remark: Req. Delivery Date 22.12.2026, stocks requested to pick by carton, delivery requirement for receiving. PLEASE PAY S$915.24 as printed (before any short-delivery adjustment for line 019)."
+   "notes": "3-page tax invoice (pages 1-3 of 3). Remark: Req. Delivery Date 22.12.2026, stocks requested to pick by carton, delivery requirement for receiving. PLEASE PAY S$915.24 as printed (before any short-delivery adjustment for line 019).",
+   "received_date": "2026-12-23",
+   "received_at_sgt": "2026-12-23 13:39 SGT",
+   "received_label": "Received / synced 23 Dec 2026, 01:39 PM SGT"
   },
   {
    "supplier": "U Distribution Pte Ltd",
@@ -1735,7 +1787,10 @@
     }
    ],
    "status": "unpaid/unconfirmed",
-   "currency": "SGD"
+   "currency": "SGD",
+   "received_date": "2026-12-23",
+   "received_at_sgt": "2026-12-23 14:06 SGT",
+   "received_label": "Received / synced 23 Dec 2026, 02:06 PM SGT"
   },
   {
    "supplier": "Radha",
@@ -1748,11 +1803,14 @@
    "flags": [
     "27 lines, 75 CTN. Payment unconfirmed."
    ],
-   "notes": "Backfill summary from invoice photos Allen sent 22 Dec 2026 (spreadsheet red-tomatoes-invoices-22-dec-2026.xlsx); line items not in spreadsheet \u2014 upload original photo to Dropbox /Supplier-Invoices-Inbox for full item-level extraction/search.",
+   "notes": "Backfill summary from invoice photos Allen sent 22 Dec 2026 (spreadsheet red-tomatoes-invoices-22-dec-2026.xlsx); line items not in spreadsheet — upload original photo to Dropbox /Supplier-Invoices-Inbox for full item-level extraction/search.",
    "line_items": [],
    "source_files": [
     "red-tomatoes-invoices-22-dec-2026.xlsx"
-   ]
+   ],
+   "received_date": null,
+   "received_at_sgt": null,
+   "received_label": "Received date not recorded — earlier invoice added 23 Dec 2026 (photo sent 22 Dec)"
   },
   {
    "supplier": "Radha",
@@ -1765,11 +1823,14 @@
    "flags": [
     "4 lines, 5 CTN. Payment unconfirmed."
    ],
-   "notes": "Backfill summary from invoice photos Allen sent 22 Dec 2026 (spreadsheet red-tomatoes-invoices-22-dec-2026.xlsx); line items not in spreadsheet \u2014 upload original photo to Dropbox /Supplier-Invoices-Inbox for full item-level extraction/search.",
+   "notes": "Backfill summary from invoice photos Allen sent 22 Dec 2026 (spreadsheet red-tomatoes-invoices-22-dec-2026.xlsx); line items not in spreadsheet — upload original photo to Dropbox /Supplier-Invoices-Inbox for full item-level extraction/search.",
    "line_items": [],
    "source_files": [
     "red-tomatoes-invoices-22-dec-2026.xlsx"
-   ]
+   ],
+   "received_date": null,
+   "received_at_sgt": null,
+   "received_label": "Received date not recorded — earlier invoice added 23 Dec 2026 (photo sent 22 Dec)"
   },
   {
    "supplier": "Vinda",
@@ -1782,11 +1843,14 @@
    "flags": [
     "Dr. P Premium + TENA Lady, 10 BOX. 2% COD discount applied. Payment unconfirmed."
    ],
-   "notes": "Backfill summary from invoice photos Allen sent 22 Dec 2026 (spreadsheet red-tomatoes-invoices-22-dec-2026.xlsx); line items not in spreadsheet \u2014 upload original photo to Dropbox /Supplier-Invoices-Inbox for full item-level extraction/search.",
+   "notes": "Backfill summary from invoice photos Allen sent 22 Dec 2026 (spreadsheet red-tomatoes-invoices-22-dec-2026.xlsx); line items not in spreadsheet — upload original photo to Dropbox /Supplier-Invoices-Inbox for full item-level extraction/search.",
    "line_items": [],
    "source_files": [
     "red-tomatoes-invoices-22-dec-2026.xlsx"
-   ]
+   ],
+   "received_date": null,
+   "received_at_sgt": null,
+   "received_label": "Received date not recorded — earlier invoice added 23 Dec 2026 (photo sent 22 Dec)"
   },
   {
    "supplier": "Landom",
@@ -1799,11 +1863,14 @@
    "flags": [
     "Handwritten note: Wecare Slim Pant returned, ref GBH6887Y."
    ],
-   "notes": "Backfill summary from invoice photos Allen sent 22 Dec 2026 (spreadsheet red-tomatoes-invoices-22-dec-2026.xlsx); line items not in spreadsheet \u2014 upload original photo to Dropbox /Supplier-Invoices-Inbox for full item-level extraction/search.",
+   "notes": "Backfill summary from invoice photos Allen sent 22 Dec 2026 (spreadsheet red-tomatoes-invoices-22-dec-2026.xlsx); line items not in spreadsheet — upload original photo to Dropbox /Supplier-Invoices-Inbox for full item-level extraction/search.",
    "line_items": [],
    "source_files": [
     "red-tomatoes-invoices-22-dec-2026.xlsx"
-   ]
+   ],
+   "received_date": null,
+   "received_at_sgt": null,
+   "received_label": "Received date not recorded — earlier invoice added 23 Dec 2026 (photo sent 22 Dec)"
   },
   {
    "supplier": "BulKings",
@@ -1814,13 +1881,16 @@
    "total_incl_gst": 426.74,
    "status": "unpaid/unconfirmed",
    "flags": [
-    "Colgate Fresh Cool Mint 180g listed twice (12 + 24 pcs) \u2014 check vs order."
+    "Colgate Fresh Cool Mint 180g listed twice (12 + 24 pcs) — check vs order."
    ],
-   "notes": "Backfill summary from invoice photos Allen sent 22 Dec 2026 (spreadsheet red-tomatoes-invoices-22-dec-2026.xlsx); line items not in spreadsheet \u2014 upload original photo to Dropbox /Supplier-Invoices-Inbox for full item-level extraction/search.",
+   "notes": "Backfill summary from invoice photos Allen sent 22 Dec 2026 (spreadsheet red-tomatoes-invoices-22-dec-2026.xlsx); line items not in spreadsheet — upload original photo to Dropbox /Supplier-Invoices-Inbox for full item-level extraction/search.",
    "line_items": [],
    "source_files": [
     "red-tomatoes-invoices-22-dec-2026.xlsx"
-   ]
+   ],
+   "received_date": null,
+   "received_at_sgt": null,
+   "received_label": "Received date not recorded — earlier invoice added 23 Dec 2026 (photo sent 22 Dec)"
   },
   {
    "supplier": "U Distribution",
@@ -1833,11 +1903,14 @@
    "flags": [
     "43 lines Dove/Lux/Lifebuoy/Sunsilk/Clear."
    ],
-   "notes": "Backfill summary from invoice photos Allen sent 22 Dec 2026 (spreadsheet red-tomatoes-invoices-22-dec-2026.xlsx); line items not in spreadsheet \u2014 upload original photo to Dropbox /Supplier-Invoices-Inbox for full item-level extraction/search.",
+   "notes": "Backfill summary from invoice photos Allen sent 22 Dec 2026 (spreadsheet red-tomatoes-invoices-22-dec-2026.xlsx); line items not in spreadsheet — upload original photo to Dropbox /Supplier-Invoices-Inbox for full item-level extraction/search.",
    "line_items": [],
    "source_files": [
     "red-tomatoes-invoices-22-dec-2026.xlsx"
-   ]
+   ],
+   "received_date": null,
+   "received_at_sgt": null,
+   "received_label": "Received date not recorded — earlier invoice added 23 Dec 2026 (photo sent 22 Dec)"
   },
   {
    "supplier": "Bhavna",
@@ -1850,11 +1923,14 @@
    "flags": [
     "13 lines, 14 CTN. Persil Powder description 5kg x6 vs packing 3kg x6."
    ],
-   "notes": "Backfill summary from invoice photos Allen sent 22 Dec 2026 (spreadsheet red-tomatoes-invoices-22-dec-2026.xlsx); line items not in spreadsheet \u2014 upload original photo to Dropbox /Supplier-Invoices-Inbox for full item-level extraction/search.",
+   "notes": "Backfill summary from invoice photos Allen sent 22 Dec 2026 (spreadsheet red-tomatoes-invoices-22-dec-2026.xlsx); line items not in spreadsheet — upload original photo to Dropbox /Supplier-Invoices-Inbox for full item-level extraction/search.",
    "line_items": [],
    "source_files": [
     "red-tomatoes-invoices-22-dec-2026.xlsx"
-   ]
+   ],
+   "received_date": null,
+   "received_at_sgt": null,
+   "received_label": "Received date not recorded — earlier invoice added 23 Dec 2026 (photo sent 22 Dec)"
   },
   {
    "supplier": "Chuan Seng Leong",
@@ -1867,11 +1943,14 @@
    "flags": [
     "Persil/Comfort refills, 10 CTN. Invoice-to still old AMK Blk 720."
    ],
-   "notes": "Backfill summary from invoice photos Allen sent 22 Dec 2026 (spreadsheet red-tomatoes-invoices-22-dec-2026.xlsx); line items not in spreadsheet \u2014 upload original photo to Dropbox /Supplier-Invoices-Inbox for full item-level extraction/search.",
+   "notes": "Backfill summary from invoice photos Allen sent 22 Dec 2026 (spreadsheet red-tomatoes-invoices-22-dec-2026.xlsx); line items not in spreadsheet — upload original photo to Dropbox /Supplier-Invoices-Inbox for full item-level extraction/search.",
    "line_items": [],
    "source_files": [
     "red-tomatoes-invoices-22-dec-2026.xlsx"
-   ]
+   ],
+   "received_date": null,
+   "received_at_sgt": null,
+   "received_label": "Received date not recorded — earlier invoice added 23 Dec 2026 (photo sent 22 Dec)"
   },
   {
    "supplier": "FAIN",
@@ -1884,11 +1963,14 @@
    "flags": [
     "To Tampines 827. Drypantz XXL, Cetaphil Cream 550g, Drypers Baby Wash."
    ],
-   "notes": "Backfill summary from invoice photos Allen sent 22 Dec 2026 (spreadsheet red-tomatoes-invoices-22-dec-2026.xlsx); line items not in spreadsheet \u2014 upload original photo to Dropbox /Supplier-Invoices-Inbox for full item-level extraction/search.",
+   "notes": "Backfill summary from invoice photos Allen sent 22 Dec 2026 (spreadsheet red-tomatoes-invoices-22-dec-2026.xlsx); line items not in spreadsheet — upload original photo to Dropbox /Supplier-Invoices-Inbox for full item-level extraction/search.",
    "line_items": [],
    "source_files": [
     "red-tomatoes-invoices-22-dec-2026.xlsx"
-   ]
+   ],
+   "received_date": null,
+   "received_at_sgt": null,
+   "received_label": "Received date not recorded — earlier invoice added 23 Dec 2026 (photo sent 22 Dec)"
   },
   {
    "supplier": "Wipro",
@@ -1901,11 +1983,14 @@
    "flags": [
     "Eversoft/Gervenne, 204 pcs."
    ],
-   "notes": "Backfill summary from invoice photos Allen sent 22 Dec 2026 (spreadsheet red-tomatoes-invoices-22-dec-2026.xlsx); line items not in spreadsheet \u2014 upload original photo to Dropbox /Supplier-Invoices-Inbox for full item-level extraction/search.",
+   "notes": "Backfill summary from invoice photos Allen sent 22 Dec 2026 (spreadsheet red-tomatoes-invoices-22-dec-2026.xlsx); line items not in spreadsheet — upload original photo to Dropbox /Supplier-Invoices-Inbox for full item-level extraction/search.",
    "line_items": [],
    "source_files": [
     "red-tomatoes-invoices-22-dec-2026.xlsx"
-   ]
+   ],
+   "received_date": null,
+   "received_at_sgt": null,
+   "received_label": "Received date not recorded — earlier invoice added 23 Dec 2026 (photo sent 22 Dec)"
   },
   {
    "supplier": "Vinda Singapore Pte Ltd",
@@ -1927,7 +2012,7 @@
    ],
    "received_time": "2026-12-23T06:55:10Z",
    "flags": [
-    "COD \u2014 payment unconfirmed.",
+    "COD — payment unconfirmed.",
     "Corrected 23 Dec 18:30 check: page 2 received (IMG-20261223-WA0128.jpg) adds TENA Discreet Extra 6x10p B1 NEU S$18.00; printed grand total S$584.86 supersedes earlier page-1-only estimate S$565.63."
    ],
    "handwritten": "Ticks on all lines incl. page-2 TENA line; signature in Goods received box on both pages",
@@ -1990,7 +2075,10 @@
    ],
    "status": "unpaid/unconfirmed",
    "currency": "SGD",
-   "total_before_tax": 536.57
+   "total_before_tax": 536.57,
+   "received_date": "2026-12-23",
+   "received_at_sgt": "2026-12-23 14:55 SGT",
+   "received_label": "Received / synced 23 Dec 2026, 02:55 PM SGT"
   },
   {
    "supplier": "SHAWN HOLDING (S) PTE LTD",
@@ -2015,7 +2103,7 @@
    ],
    "received_time": "2026-12-23T06:59:24Z",
    "flags": [
-    "COD \u2014 due 22 Dec 2026, already past due at 23 Dec check; payment unconfirmed."
+    "COD — due 22 Dec 2026, already past due at 23 Dec check; payment unconfirmed."
    ],
    "handwritten": "Received-by signature and Red Tomatoes stamp; tick at top",
    "line_items": [
@@ -2052,7 +2140,10 @@
      "product_code": "1101508"
     }
    ],
-   "notes": "Total quantity 39 PCS."
+   "notes": "Total quantity 39 PCS.",
+   "received_date": "2026-12-23",
+   "received_at_sgt": "2026-12-23 14:59 SGT",
+   "received_label": "Received / synced 23 Dec 2026, 02:59 PM SGT"
   },
   {
    "supplier": "VENTREE SINGAPORE PTE LTD",
@@ -2063,7 +2154,7 @@
    "invoice_date": "2026-12-23",
    "due_date": "2026-12-23",
    "terms": "Due on invoice date (printed Invoice Due Date 23 Dec 2026)",
-   "outlet": "827 (delivery Blk 827 Tampines St 81 #01-130 Singapore 520827; billing Blk 720 #01-4104 Ang Mo Kio Town Central Singapore 560720 \u2014 old AMK billing address; Customer C-RE003TM827, Reference 827, Attn Sally)",
+   "outlet": "827 (delivery Blk 827 Tampines St 81 #01-130 Singapore 520827; billing Blk 720 #01-4104 Ang Mo Kio Town Central Singapore 560720 — old AMK billing address; Customer C-RE003TM827, Reference 827, Attn Sally)",
    "subtotal": 259.01,
    "gst": 23.31,
    "total_incl_gst": 282.32,
@@ -2225,7 +2316,10 @@
      "discount_pct": 40
     }
    ],
-   "notes": "Page 1. Item Code column is barcode-length code, recorded as barcode/product_code. Line amounts ex-GST (Tax 9% column)."
+   "notes": "Page 1. Item Code column is barcode-length code, recorded as barcode/product_code. Line amounts ex-GST (Tax 9% column).",
+   "received_date": "2026-12-23",
+   "received_at_sgt": "2026-12-23 15:08 SGT",
+   "received_label": "Received / synced 23 Dec 2026, 03:08 PM SGT"
   },
   {
    "supplier": "CITY COSMETICS & FRAGRANCES",
@@ -2236,7 +2330,7 @@
    "invoice_date": "2026-12-23",
    "due_date": null,
    "terms": "No due date/terms printed (handwritten invoice)",
-   "outlet": "Unknown \u2014 handwritten circled '1' on invoice; no outlet address printed",
+   "outlet": "Unknown — handwritten circled '1' on invoice; no outlet address printed",
    "subtotal": 88.0,
    "gst": 7.92,
    "total_incl_gst": 95.92,
@@ -2249,7 +2343,7 @@
    "flags": [
     "No due date printed; payment unconfirmed.",
     "Includes return credit: Versace Bright Crystal 90ml S$68.00 deducted (S$156.00 - S$68.00 = S$88.00 ex-GST).",
-    "Same-day companion invoice 5436 also lists Hugo Boss Man 125ml/200ml and Cool Water 200ml \u2014 possible two outlets; verify not duplicate before paying both."
+    "Same-day companion invoice 5436 also lists Hugo Boss Man 125ml/200ml and Cool Water 200ml — possible two outlets; verify not duplicate before paying both."
    ],
    "handwritten": "Entire invoice handwritten; circled '1'; signature/stamp at bottom",
    "line_items": [
@@ -2284,7 +2378,10 @@
      "line_total": -68.0
     }
    ],
-   "notes": "Goods subtotal before return S$156.00."
+   "notes": "Goods subtotal before return S$156.00.",
+   "received_date": "2026-12-23",
+   "received_at_sgt": "2026-12-23 15:29 SGT",
+   "received_label": "Received / synced 23 Dec 2026, 03:29 PM SGT"
   },
   {
    "supplier": "CITY COSMETICS & FRAGRANCES",
@@ -2295,7 +2392,7 @@
    "invoice_date": "2026-12-23",
    "due_date": null,
    "terms": "No due date/terms printed (handwritten invoice)",
-   "outlet": "Unknown \u2014 handwritten circled '2' on invoice; no outlet address printed",
+   "outlet": "Unknown — handwritten circled '2' on invoice; no outlet address printed",
    "subtotal": 507.0,
    "gst": 45.63,
    "total_incl_gst": 552.63,
@@ -2307,7 +2404,7 @@
    "received_time": "2026-12-23T07:29:34Z",
    "flags": [
     "No due date printed; payment unconfirmed.",
-    "Same-day companion invoice 5435 also lists Hugo Boss Man 125ml/200ml and Cool Water 200ml \u2014 possible two outlets; verify not duplicate before paying both."
+    "Same-day companion invoice 5435 also lists Hugo Boss Man 125ml/200ml and Cool Water 200ml — possible two outlets; verify not duplicate before paying both."
    ],
    "handwritten": "Entire invoice handwritten; circled '2'; signature/stamp; invoice 5435 (total S$95.92) visible underneath",
    "line_items": [
@@ -2371,7 +2468,10 @@
      "unit_price": 28.0,
      "line_total": 28.0
     }
-   ]
+   ],
+   "received_date": "2026-12-23",
+   "received_at_sgt": "2026-12-23 15:29 SGT",
+   "received_label": "Received / synced 23 Dec 2026, 03:29 PM SGT"
   },
   {
    "supplier": "LinkEdge International Pte Ltd",
@@ -2409,7 +2509,10 @@
      "barcode": "4902430245012",
      "product_code": "80841391"
     }
-   ]
+   ],
+   "received_date": "2026-12-24",
+   "received_at_sgt": "2026-12-24 16:59 SGT",
+   "received_label": "Received / synced 24 Dec 2026, 04:59 PM SGT"
   },
   {
    "supplier": "FAIN PTE LTD",
@@ -2431,7 +2534,7 @@
    ],
    "received_time": "2026-12-24T08:59:29Z",
    "flags": [
-    "Invoice Date field blank on photo; Delivery Date and printed date 24/12/2026 used as invoice date \u2014 verify.",
+    "Invoice Date field blank on photo; Delivery Date and printed date 24/12/2026 used as invoice date — verify.",
     "2-page invoice, 30 lines; payment unconfirmed."
    ],
    "handwritten": "Ticks on lines; received-by signature; FAIN stamp",
@@ -2678,7 +2781,10 @@
      "uom": "PC",
      "barcode": "8888300306006"
     }
-   ]
+   ],
+   "received_date": "2026-12-24",
+   "received_at_sgt": "2026-12-24 16:59 SGT",
+   "received_label": "Received / synced 24 Dec 2026, 04:59 PM SGT"
   },
   {
    "supplier": "LinkEdge International Pte Ltd",
@@ -2692,7 +2798,7 @@
    "delivery_date": "2026-12-23 (remarks: deliver on 23 December 26)",
    "terms": "14 DAYS",
    "due_date": "2027-01-04 (14 days from 21 Dec, computed)",
-   "outlet": "827 (Blk 827 Tampines St 81 #01-130, Singapore 520827; billing Blk 720 Ang Mo Kio Ave 6 #01-4104, Singapore 560720 \u2014 old AMK billing; Attn Sally Lim)",
+   "outlet": "827 (Blk 827 Tampines St 81 #01-130, Singapore 520827; billing Blk 720 Ang Mo Kio Ave 6 #01-4104, Singapore 560720 — old AMK billing; Attn Sally Lim)",
    "subtotal": 718.59,
    "gst": 64.67,
    "total_incl_gst": 783.26,
@@ -2703,7 +2809,7 @@
    ],
    "received_time": "2026-12-24T08:59:34Z",
    "flags": [
-    "3-page invoice, 25 lines. Right edge cropped in photos: printed subtotal/GST/total not visible \u2014 totals computed from line qty x unit price x discount (page 2 printed line amounts match this method); verify printed total before paying.",
+    "3-page invoice, 25 lines. Right edge cropped in photos: printed subtotal/GST/total not visible — totals computed from line qty x unit price x discount (page 2 printed line amounts match this method); verify printed total before paying.",
     "Old AMK billing address; deliver to 827. Payment unconfirmed."
    ],
    "handwritten": "Ticks on lines; received signature and Red Tomatoes stamp",
@@ -2935,7 +3041,10 @@
      "barcode": "9300618530045",
      "product_code": "80709329"
     }
-   ]
+   ],
+   "received_date": "2026-12-24",
+   "received_at_sgt": "2026-12-24 16:59 SGT",
+   "received_label": "Received / synced 24 Dec 2026, 04:59 PM SGT"
   },
   {
    "supplier": "LinkEdge International Pte Ltd",
@@ -2949,7 +3058,7 @@
    "delivery_date": "2026-12-23 (remarks: deliver on 23 December 26)",
    "terms": "14 DAYS",
    "due_date": "2027-01-04 (14 days from 21 Dec, computed)",
-   "outlet": "827 (Blk 827 Tampines St 81 #01-130, Singapore 520827; billing Blk 720 Ang Mo Kio Ave 6 #01-4104, Singapore 560720 \u2014 old AMK billing; Attn Sally Lim)",
+   "outlet": "827 (Blk 827 Tampines St 81 #01-130, Singapore 520827; billing Blk 720 Ang Mo Kio Ave 6 #01-4104, Singapore 560720 — old AMK billing; Attn Sally Lim)",
    "subtotal": 23.16,
    "gst": 2.08,
    "total_incl_gst": 25.24,
@@ -2958,7 +3067,7 @@
    ],
    "received_time": "2026-12-24T08:59:38Z",
    "flags": [
-    "Right edge cropped: printed line amount starts 23. and printed subtotal/GST/total not visible \u2014 computed 3 x S$7.72 = S$23.16, GST S$2.08, total S$25.24; verify printed total before paying.",
+    "Right edge cropped: printed line amount starts 23. and printed subtotal/GST/total not visible — computed 3 x S$7.72 = S$23.16, GST S$2.08, total S$25.24; verify printed total before paying.",
     "Old AMK billing address; deliver to 827. Payment unconfirmed."
    ],
    "handwritten": "Received signature and Red Tomatoes stamp",
@@ -2974,7 +3083,10 @@
      "barcode": "0073010712881",
      "product_code": "83906313"
     }
-   ]
+   ],
+   "received_date": "2026-12-24",
+   "received_at_sgt": "2026-12-24 16:59 SGT",
+   "received_label": "Received / synced 24 Dec 2026, 04:59 PM SGT"
   },
   {
    "supplier": "SAVER TRADING PTE LTD",
@@ -2995,7 +3107,7 @@
    ],
    "received_time": "2026-12-24T08:59:43Z",
    "flags": [
-    "COD \u2014 due 23 Dec 2026, already past due at 24 Dec check; payment unconfirmed.",
+    "COD — due 23 Dec 2026, already past due at 24 Dec check; payment unconfirmed.",
     "No barcode/product code printed on invoice lines."
    ],
    "handwritten": "Customer stamp and signature; tick at GST",
@@ -3023,7 +3135,10 @@
      "line_total": 43.2,
      "uom": "PCS"
     }
-   ]
+   ],
+   "received_date": "2026-12-24",
+   "received_at_sgt": "2026-12-24 16:59 SGT",
+   "received_label": "Received / synced 24 Dec 2026, 04:59 PM SGT"
   },
   {
    "supplier": "SHAWN HOLDING (S) PTE LTD",
@@ -3046,7 +3161,7 @@
    ],
    "received_time": "2026-12-24T08:59:45Z",
    "flags": [
-    "COD \u2014 due 23 Dec 2026, already past due at 24 Dec check; payment unconfirmed."
+    "COD — due 23 Dec 2026, already past due at 24 Dec check; payment unconfirmed."
    ],
    "handwritten": "Received-by signature and Red Tomatoes stamp",
    "notes": "Total quantity 6 PCS.",
@@ -3062,7 +3177,10 @@
      "barcode": "4550516493583",
      "product_code": "1100425"
     }
-   ]
+   ],
+   "received_date": "2026-12-24",
+   "received_at_sgt": "2026-12-24 16:59 SGT",
+   "received_label": "Received / synced 24 Dec 2026, 04:59 PM SGT"
   }
  ]
 }

@@ -79,7 +79,7 @@ async function load(){
  document.getElementById("status").textContent="Checking latest…";
  const r=await fetch("invoices.json?t="+Date.now(),{cache:"no-store"}); DATA=await r.json();
  if(PAID_API){try{PAID=await (await fetch(PAID_API)).json()}catch(e){}}
- document.getElementById("status").textContent="Updated "+DATA.updated;
+ document.getElementById("status").innerHTML="<b>Last sync: "+esc(DATA.last_sync_sgt||DATA.updated)+"</b>";
  render();
 }
 const codeOf=x=>x.barcode||x.ean_code||x.product_code||x.item_code||x.stock_code||x.item_no||"";
@@ -233,7 +233,7 @@ function render(){
   const openDetails=miss==="missing-code"||miss==="blurry-code"||miss==="missing-lines"||miss==="missing";
   return `<div class="card ${paid?"paid":""}"><h3>${esc(i.supplier||"")} · ${esc(i.invoice_no||"⚠ Missing invoice no.")}</h3><h2>${money(i.total_incl_gst)}</h2>
   <p>${badges(i)}</p>${issueDetailHtml(i,miss)}
-  <p>Invoice date ${esc(i.invoice_date||"⚠ to confirm")} · Due ${esc(i.due_date||"⚠ to confirm")} · ${esc(i.outlet||"")} · ${paid?"PAID":"Unpaid"}</p>
+  <p><b>${esc(i.received_label||"Received date not recorded")}</b></p><p>Invoice date ${esc(i.invoice_date||"⚠ to confirm")} · Due ${esc(i.due_date||"⚠ to confirm")} · ${esc(i.outlet||"")} · ${paid?"PAID":"Unpaid"}</p>
   <details ${openDetails?"open":""}><summary>Line items</summary>${items||'<p><span class="badge red">⚠ Missing line items &amp; barcode/product codes — upload original photo.</span></p>'}<p><small>${esc((i.flags||[]).join("; "))}</small></p></details>
   <div class="actions"><button onclick="togglePaid('${key(i).replace(/'/g,"\\'")}',${paid},'${(i.supplier||"").replace(/'/g,"\\'")}','${(i.invoice_no||"").replace(/'/g,"\\'")}','${money(i.total_incl_gst)}')">${paid?"Mark unpaid":"Mark paid"}</button></div></div>`;
  }).join(""):'<div class="empty">No invoices match these filters.</div>';
