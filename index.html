@@ -48,7 +48,8 @@ summary{display:block;width:100%;box-sizing:border-box;padding:16px 14px;border:
 <button id="check" style="display:block;width:100%;padding:18px;margin:14px 0 6px;background:#2e7d32;color:#fff;font-size:20px;border-radius:14px">↻ Check for new invoices</button><p id="status" style="margin:4px 0 12px"></p>
 <h2>Search items &amp; invoices</h2><input id="q" style="width:92%" placeholder="Item, barcode, product code, supplier, invoice">
 <section class="filter-panel" aria-label="Period and outlet filters">
-<h3>PERIOD</h3><div class="chips" id="periodChips"></div>
+<h3>RECEIVED / SYNCED</h3><div class="chips" id="receivedChips"></div><p style="margin:-6px 0 14px;color:#bbb">When the invoice photo reached this system. “Received today” includes older invoice dates synced today.</p>
+<h3>INVOICE DATE</h3><div class="chips" id="periodChips"></div>
 <div class="date-row"><label for="fromDate">FROM</label><input type="date" id="fromDate"><label for="toDate">TO</label><input type="date" id="toDate"></div>
 <h3>OUTLETS</h3><div class="chips" id="outletChips"></div>
 <div id="filterSummary" aria-live="polite"></div></section>
@@ -143,8 +144,9 @@ function issueDetailHtml(i,active){
   x.items?.length?`<ul>${x.items.map(it=>`<li><b>${esc(it.description||"Item")}</b>${codeOf(it)?" — recorded code: "+esc(codeOf(it)):" — no code recorded"}${it.code_note?"<br><small>"+esc(it.code_note)+"</small>":""}</li>`).join("")}</ul>`:""
  }</div>`).join("");
 }
-let period="all", outletFilter="";
-const PERIODS=[["all","All"],["latest","Latest day"],["day-before","Day before"],["last-7","Last 7 days"],["last-30","Last 30 days"],["this-month","This month"],["last-month","Last month"],["oct-dec-2026","Oct to Dec 2026"],["last-12-months","Last 12 months"]];
+let period="all", receivedFilter="all", outletFilter="";
+const RECEIVED=[["all","All received"],["today","Received today"],["yesterday","Received yesterday"],["last-7","Received last 7 days"]];
+const PERIODS=[["all","All"],["latest","Latest invoice day"],["day-before","Day before"],["last-7","Last 7 invoice days"],["last-30","Last 30 invoice days"],["this-month","This month"],["last-month","Last month"],["oct-dec-2026","Oct to Dec 2026"],["last-12-months","Last 12 months"]];
 const OUTLETS=[["","All outlets","#999"],["201","Outlet 201","#e05252"],["827","Outlet 827","#1597a5"],["Warehouse","Warehouse","#8a7cff"],["AMK","AMK closed 28 Nov 2026","#d99a16"]];
 const iso=d=>d.toISOString().slice(0,10);
 const parseDate=v=>{const d=new Date(v+"T00:00:00Z");return isNaN(d)?null:d};
@@ -165,6 +167,8 @@ function periodRange(){
 }
 function syncPeriodInputs(){const[f,t]=periodRange();document.getElementById("fromDate").value=f?iso(f):"";document.getElementById("toDate").value=t?iso(t):""}
 function renderFilterChips(){
+ document.getElementById("receivedChips").innerHTML=RECEIVED.map(([k,l])=>`<button type="button" class="chip ${receivedFilter===k?"selected":""}" data-received="${k}" aria-pressed="${receivedFilter===k}">${l}</button>`).join("");
+ document.querySelectorAll("[data-received]").forEach(b=>b.onclick=()=>{receivedFilter=b.dataset.received;render()});
  document.getElementById("periodChips").innerHTML=PERIODS.map(([k,l])=>`<button type="button" class="chip ${period===k?"selected":""}" data-period="${k}" aria-pressed="${period===k}">${l}</button>`).join("");
  document.getElementById("outletChips").innerHTML=OUTLETS.map(([k,l,c])=>`<button type="button" class="chip ${outletFilter===k?"selected":""}" data-outlet="${k}" aria-pressed="${outletFilter===k}"><span class="dot" style="background:${c}"></span>${l}</button>`).join("");
  document.querySelectorAll("[data-period]").forEach(b=>b.onclick=()=>{period=b.dataset.period;syncPeriodInputs();render()});
@@ -179,6 +183,16 @@ function outletMatches(i){
  if(outletFilter==="AMK")return /(^|\b)(AMK|720)\b|Ang Mo Kio/i.test(o)&&!/delivery Blk 827/i.test(o);
  return o.includes(outletFilter);
 }
+function sgtToday(){return new Intl.DateTimeFormat("en-CA",{timeZone:"Asia/Singapore",year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date())}
+function receivedMatches(i){
+ if(receivedFilter==="all")return true;
+ if(!i.received_date)return false;
+ const today=parseDate(sgtToday());
+ if(receivedFilter==="today")return i.received_date===iso(today);
+ if(receivedFilter==="yesterday")return i.received_date===iso(addDays(today,-1));
+ if(receivedFilter==="last-7")return i.received_date>=iso(addDays(today,-6))&&i.received_date<=iso(today);
+ return true;
+}
 function dateMatches(i){
  const f=document.getElementById("fromDate").value,t=document.getElementById("toDate").value;
  if(!f&&!t)return true;
@@ -189,13 +203,13 @@ function render(){
  const q=document.getElementById("q").value,out=outletFilter,
        due=document.getElementById("due").value,miss=document.getElementById("missing").value;
  renderFilterChips();
- let inv=DATA.invoices.filter(i=>matches(i,q)&&hasIssue(i,miss)&&dateMatches(i)&&outletMatches(i)&&
+ let inv=DATA.invoices.filter(i=>matches(i,q)&&hasIssue(i,miss)&&receivedMatches(i)&&dateMatches(i)&&outletMatches(i)&&
   (!due||(due==="nodue"?!i.due_date:i.due_date&&i.due_date<new Date().toISOString().slice(0,10))));
  const unpaid=inv.filter(i=>!PAID[key(i)]);
  const allUnpaid=DATA.invoices.filter(i=>!PAID[key(i)]);
  document.getElementById("total").textContent="Outstanding ("+unpaid.length+" unpaid) "+money(unpaid.reduce((s,i)=>s+i.total_incl_gst,0));
  const f=document.getElementById("fromDate").value,t=document.getElementById("toDate").value;
- document.getElementById("filterSummary").textContent="Showing "+inv.length+" of "+DATA.invoices.length+" invoices · "+money(inv.reduce((s,i)=>s+i.total_incl_gst,0))+" total · "+money(unpaid.reduce((s,i)=>s+i.total_incl_gst,0))+" unpaid"+(f||t?" · "+(f||"…")+" to "+(t||"…"):"")+(out?" · "+(OUTLETS.find(x=>x[0]===out)?.[1]||out):"")+" · All outstanding "+money(allUnpaid.reduce((s,i)=>s+i.total_incl_gst,0));
+ document.getElementById("filterSummary").textContent="Showing "+inv.length+" of "+DATA.invoices.length+" invoices · "+money(inv.reduce((s,i)=>s+i.total_incl_gst,0))+" total · "+money(unpaid.reduce((s,i)=>s+i.total_incl_gst,0))+" unpaid"+(f||t?" · "+(f||"…")+" to "+(t||"…"):"")+(receivedFilter!=="all"?" · "+RECEIVED.find(x=>x[0]===receivedFilter)[1]+" ("+sgtToday()+")":"")+(out?" · "+(OUTLETS.find(x=>x[0]===out)?.[1]||out):"")+" · All outstanding "+money(allUnpaid.reduce((s,i)=>s+i.total_incl_gst,0));
 
  const stats=categoryStats(),allStat=stats.find(c=>c.key==="missing");
  const ms=document.getElementById("missingSummary");
