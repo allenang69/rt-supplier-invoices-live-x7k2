@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T18:45:00+08:00",
+ "updated": "2026-12-24T17:10:00+08:00",
  "invoices": [
   {
    "supplier": "Landom Distributions Pte Ltd",
@@ -26,7 +26,7 @@
      "qty": 5,
      "unit_price": 12.5,
      "line_total": 61.25,
-     "code_note": "Code read from blurry photo, approx — verify",
+     "code_note": "Code read from blurry photo, approx \u2014 verify",
      "product_code": "L487BMJ",
      "item_no": "L487BMJ"
     },
@@ -35,7 +35,7 @@
      "qty": 1,
      "unit_price": 12.5,
      "line_total": 0.0,
-     "code_note": "Code read from blurry photo, approx — verify",
+     "code_note": "Code read from blurry photo, approx \u2014 verify",
      "product_code": "L487BMJ",
      "item_no": "L487BMJ"
     },
@@ -44,7 +44,7 @@
      "qty": 5,
      "unit_price": 12.5,
      "line_total": 61.25,
-     "code_note": "Code read from blurry photo, approx — verify",
+     "code_note": "Code read from blurry photo, approx \u2014 verify",
      "product_code": "L487BXLJ",
      "item_no": "L487BXLJ"
     },
@@ -53,7 +53,7 @@
      "qty": 1,
      "unit_price": 12.5,
      "line_total": 0.0,
-     "code_note": "Code read from blurry photo, approx — verify",
+     "code_note": "Code read from blurry photo, approx \u2014 verify",
      "product_code": "L487BXLJ",
      "item_no": "L487BXLJ"
     },
@@ -62,7 +62,7 @@
      "qty": 12,
      "unit_price": 1.35,
      "line_total": 0.0,
-     "code_note": "Code read from blurry photo, approx — verify",
+     "code_note": "Code read from blurry photo, approx \u2014 verify",
      "product_code": "L99W174",
      "item_no": "L99W174"
     },
@@ -1337,28 +1337,28 @@
      "qty": "12 PC",
      "unit_price": 5.9,
      "line_total": 70.8,
-     "code_note": "Stock code partly covered by finger: GOO-…-SGB-3 (finger-covered)"
+     "code_note": "Stock code partly covered by finger: GOO-\u2026-SGB-3 (finger-covered)"
     },
     {
      "description": "GOODLOOK STYLING GEL (LAVENDER) 330ML",
      "qty": "6 PC",
      "unit_price": 5.9,
      "line_total": 35.4,
-     "code_note": "Stock code partly covered by finger: …-3 (finger-covered)"
+     "code_note": "Stock code partly covered by finger: \u2026-3 (finger-covered)"
     },
     {
      "description": "GOODLOOK STYLING GEL (PINK) 330ML",
      "qty": "6 PC",
      "unit_price": 5.9,
      "line_total": 35.4,
-     "code_note": "Stock code partly covered by finger: …GP-3 (finger-covered)"
+     "code_note": "Stock code partly covered by finger: \u2026GP-3 (finger-covered)"
     },
     {
      "description": "F.O.C. GOODLOOK STYLING GEL (PINK) 330ML",
      "qty": "3 PC",
      "unit_price": null,
      "line_total": 0.0,
-     "code_note": "Stock code partly covered by finger: …OO-SGP-3 (finger-covered)"
+     "code_note": "Stock code partly covered by finger: \u2026OO-SGP-3 (finger-covered)"
     }
    ],
    "notes": "Remarks: DELIVER TO: 80 INTERNATIONAL ROAD. Payment by DBS transfer or PayNow UEN / QR as printed on invoice (bank account details on original photo, not repeated here). Goods sold after 3 months are not allowed to be returned."
@@ -1748,7 +1748,7 @@
    "flags": [
     "27 lines, 75 CTN. Payment unconfirmed."
    ],
-   "notes": "Backfill summary from invoice photos Allen sent 22 Dec 2026 (spreadsheet red-tomatoes-invoices-22-dec-2026.xlsx); line items not in spreadsheet — upload original photo to Dropbox /Supplier-Invoices-Inbox for full item-level extraction/search.",
+   "notes": "Backfill summary from invoice photos Allen sent 22 Dec 2026 (spreadsheet red-tomatoes-invoices-22-dec-2026.xlsx); line items not in spreadsheet \u2014 upload original photo to Dropbox /Supplier-Invoices-Inbox for full item-level extraction/search.",
    "line_items": [],
    "source_files": [
     "red-tomatoes-invoices-22-dec-2026.xlsx"
@@ -1765,7 +1765,7 @@
    "flags": [
     "4 lines, 5 CTN. Payment unconfirmed."
    ],
-   "notes": "Backfill summary from invoice photos Allen sent 22 Dec 2026 (spreadsheet red-tomatoes-invoices-22-dec-2026.xlsx); line items not in spreadsheet — upload original photo to Dropbox /Supplier-Invoices-Inbox for full item-level extraction/search.",
+   "notes": "Backfill summary from invoice photos Allen sent 22 Dec 2026 (spreadsheet red-tomatoes-invoices-22-dec-2026.xlsx); line items not in spreadsheet \u2014 upload original photo to Dropbox /Supplier-Invoices-Inbox for full item-level extraction/search.",
    "line_items": [],
    "source_files": [
     "red-tomatoes-invoices-22-dec-2026.xlsx"
@@ -1782,7 +1782,7 @@
    "flags": [
     "Dr. P Premium + TENA Lady, 10 BOX. 2% COD discount applied. Payment unconfirmed."
    ],
-   "notes": "Backfill summary from invoice photos Allen sent 22 Dec 2026 (spreadsheet red-tomatoes-invoices-22-dec-2026.xlsx); line items not in spreadsheet — upload original photo to Dropbox /Supplier-Invoices-Inbox for full item-level extraction/search.",
+   "notes": "Backfill summary from invoice photos Allen sent 22 Dec 2026 (spreadsheet red-tomatoes-invoices-22-dec-2026.xlsx); line items not in spreadsheet \u2014 upload original photo to Dropbox /Supplier-Invoices-Inbox for full item-level extraction/search.",
    "line_items": [],
    "source_files": [
     "red-tomatoes-invoices-22-dec-2026.xlsx"
@@ -1799,7 +1799,7 @@
    "flags": [
     "Handwritten note: Wecare Slim Pant returned, ref GBH6887Y."
    ],
-   "notes": "Backfill summary from invoice photos Allen sent 22 Dec 2026 (spreadsheet red-tomatoes-invoices-22-dec-2026.xlsx); line items not in spreadsheet — upload original photo to Dropbox /Supplier-Invoices-Inbox for full item-level extraction/search.",
+   "notes": "Backfill summary from invoice photos Allen sent 22 Dec 2026 (spreadsheet red-tomatoes-invoices-22-dec-2026.xlsx); line items not in spreadsheet \u2014 upload original photo to Dropbox /Supplier-Invoices-Inbox for full item-level extraction/search.",
    "line_items": [],
    "source_files": [
     "red-tomatoes-invoices-22-dec-2026.xlsx"
@@ -1814,9 +1814,9 @@
    "total_incl_gst": 426.74,
    "status": "unpaid/unconfirmed",
    "flags": [
-    "Colgate Fresh Cool Mint 180g listed twice (12 + 24 pcs) — check vs order."
+    "Colgate Fresh Cool Mint 180g listed twice (12 + 24 pcs) \u2014 check vs order."
    ],
-   "notes": "Backfill summary from invoice photos Allen sent 22 Dec 2026 (spreadsheet red-tomatoes-invoices-22-dec-2026.xlsx); line items not in spreadsheet — upload original photo to Dropbox /Supplier-Invoices-Inbox for full item-level extraction/search.",
+   "notes": "Backfill summary from invoice photos Allen sent 22 Dec 2026 (spreadsheet red-tomatoes-invoices-22-dec-2026.xlsx); line items not in spreadsheet \u2014 upload original photo to Dropbox /Supplier-Invoices-Inbox for full item-level extraction/search.",
    "line_items": [],
    "source_files": [
     "red-tomatoes-invoices-22-dec-2026.xlsx"
@@ -1833,7 +1833,7 @@
    "flags": [
     "43 lines Dove/Lux/Lifebuoy/Sunsilk/Clear."
    ],
-   "notes": "Backfill summary from invoice photos Allen sent 22 Dec 2026 (spreadsheet red-tomatoes-invoices-22-dec-2026.xlsx); line items not in spreadsheet — upload original photo to Dropbox /Supplier-Invoices-Inbox for full item-level extraction/search.",
+   "notes": "Backfill summary from invoice photos Allen sent 22 Dec 2026 (spreadsheet red-tomatoes-invoices-22-dec-2026.xlsx); line items not in spreadsheet \u2014 upload original photo to Dropbox /Supplier-Invoices-Inbox for full item-level extraction/search.",
    "line_items": [],
    "source_files": [
     "red-tomatoes-invoices-22-dec-2026.xlsx"
@@ -1850,7 +1850,7 @@
    "flags": [
     "13 lines, 14 CTN. Persil Powder description 5kg x6 vs packing 3kg x6."
    ],
-   "notes": "Backfill summary from invoice photos Allen sent 22 Dec 2026 (spreadsheet red-tomatoes-invoices-22-dec-2026.xlsx); line items not in spreadsheet — upload original photo to Dropbox /Supplier-Invoices-Inbox for full item-level extraction/search.",
+   "notes": "Backfill summary from invoice photos Allen sent 22 Dec 2026 (spreadsheet red-tomatoes-invoices-22-dec-2026.xlsx); line items not in spreadsheet \u2014 upload original photo to Dropbox /Supplier-Invoices-Inbox for full item-level extraction/search.",
    "line_items": [],
    "source_files": [
     "red-tomatoes-invoices-22-dec-2026.xlsx"
@@ -1867,7 +1867,7 @@
    "flags": [
     "Persil/Comfort refills, 10 CTN. Invoice-to still old AMK Blk 720."
    ],
-   "notes": "Backfill summary from invoice photos Allen sent 22 Dec 2026 (spreadsheet red-tomatoes-invoices-22-dec-2026.xlsx); line items not in spreadsheet — upload original photo to Dropbox /Supplier-Invoices-Inbox for full item-level extraction/search.",
+   "notes": "Backfill summary from invoice photos Allen sent 22 Dec 2026 (spreadsheet red-tomatoes-invoices-22-dec-2026.xlsx); line items not in spreadsheet \u2014 upload original photo to Dropbox /Supplier-Invoices-Inbox for full item-level extraction/search.",
    "line_items": [],
    "source_files": [
     "red-tomatoes-invoices-22-dec-2026.xlsx"
@@ -1884,7 +1884,7 @@
    "flags": [
     "To Tampines 827. Drypantz XXL, Cetaphil Cream 550g, Drypers Baby Wash."
    ],
-   "notes": "Backfill summary from invoice photos Allen sent 22 Dec 2026 (spreadsheet red-tomatoes-invoices-22-dec-2026.xlsx); line items not in spreadsheet — upload original photo to Dropbox /Supplier-Invoices-Inbox for full item-level extraction/search.",
+   "notes": "Backfill summary from invoice photos Allen sent 22 Dec 2026 (spreadsheet red-tomatoes-invoices-22-dec-2026.xlsx); line items not in spreadsheet \u2014 upload original photo to Dropbox /Supplier-Invoices-Inbox for full item-level extraction/search.",
    "line_items": [],
    "source_files": [
     "red-tomatoes-invoices-22-dec-2026.xlsx"
@@ -1901,7 +1901,7 @@
    "flags": [
     "Eversoft/Gervenne, 204 pcs."
    ],
-   "notes": "Backfill summary from invoice photos Allen sent 22 Dec 2026 (spreadsheet red-tomatoes-invoices-22-dec-2026.xlsx); line items not in spreadsheet — upload original photo to Dropbox /Supplier-Invoices-Inbox for full item-level extraction/search.",
+   "notes": "Backfill summary from invoice photos Allen sent 22 Dec 2026 (spreadsheet red-tomatoes-invoices-22-dec-2026.xlsx); line items not in spreadsheet \u2014 upload original photo to Dropbox /Supplier-Invoices-Inbox for full item-level extraction/search.",
    "line_items": [],
    "source_files": [
     "red-tomatoes-invoices-22-dec-2026.xlsx"
@@ -1927,7 +1927,7 @@
    ],
    "received_time": "2026-12-23T06:55:10Z",
    "flags": [
-    "COD — payment unconfirmed.",
+    "COD \u2014 payment unconfirmed.",
     "Corrected 23 Dec 18:30 check: page 2 received (IMG-20261223-WA0128.jpg) adds TENA Discreet Extra 6x10p B1 NEU S$18.00; printed grand total S$584.86 supersedes earlier page-1-only estimate S$565.63."
    ],
    "handwritten": "Ticks on all lines incl. page-2 TENA line; signature in Goods received box on both pages",
@@ -2015,7 +2015,7 @@
    ],
    "received_time": "2026-12-23T06:59:24Z",
    "flags": [
-    "COD — due 22 Dec 2026, already past due at 23 Dec check; payment unconfirmed."
+    "COD \u2014 due 22 Dec 2026, already past due at 23 Dec check; payment unconfirmed."
    ],
    "handwritten": "Received-by signature and Red Tomatoes stamp; tick at top",
    "line_items": [
@@ -2063,7 +2063,7 @@
    "invoice_date": "2026-12-23",
    "due_date": "2026-12-23",
    "terms": "Due on invoice date (printed Invoice Due Date 23 Dec 2026)",
-   "outlet": "827 (delivery Blk 827 Tampines St 81 #01-130 Singapore 520827; billing Blk 720 #01-4104 Ang Mo Kio Town Central Singapore 560720 — old AMK billing address; Customer C-RE003TM827, Reference 827, Attn Sally)",
+   "outlet": "827 (delivery Blk 827 Tampines St 81 #01-130 Singapore 520827; billing Blk 720 #01-4104 Ang Mo Kio Town Central Singapore 560720 \u2014 old AMK billing address; Customer C-RE003TM827, Reference 827, Attn Sally)",
    "subtotal": 259.01,
    "gst": 23.31,
    "total_incl_gst": 282.32,
@@ -2236,7 +2236,7 @@
    "invoice_date": "2026-12-23",
    "due_date": null,
    "terms": "No due date/terms printed (handwritten invoice)",
-   "outlet": "Unknown — handwritten circled '1' on invoice; no outlet address printed",
+   "outlet": "Unknown \u2014 handwritten circled '1' on invoice; no outlet address printed",
    "subtotal": 88.0,
    "gst": 7.92,
    "total_incl_gst": 95.92,
@@ -2249,7 +2249,7 @@
    "flags": [
     "No due date printed; payment unconfirmed.",
     "Includes return credit: Versace Bright Crystal 90ml S$68.00 deducted (S$156.00 - S$68.00 = S$88.00 ex-GST).",
-    "Same-day companion invoice 5436 also lists Hugo Boss Man 125ml/200ml and Cool Water 200ml — possible two outlets; verify not duplicate before paying both."
+    "Same-day companion invoice 5436 also lists Hugo Boss Man 125ml/200ml and Cool Water 200ml \u2014 possible two outlets; verify not duplicate before paying both."
    ],
    "handwritten": "Entire invoice handwritten; circled '1'; signature/stamp at bottom",
    "line_items": [
@@ -2295,7 +2295,7 @@
    "invoice_date": "2026-12-23",
    "due_date": null,
    "terms": "No due date/terms printed (handwritten invoice)",
-   "outlet": "Unknown — handwritten circled '2' on invoice; no outlet address printed",
+   "outlet": "Unknown \u2014 handwritten circled '2' on invoice; no outlet address printed",
    "subtotal": 507.0,
    "gst": 45.63,
    "total_incl_gst": 552.63,
@@ -2307,7 +2307,7 @@
    "received_time": "2026-12-23T07:29:34Z",
    "flags": [
     "No due date printed; payment unconfirmed.",
-    "Same-day companion invoice 5435 also lists Hugo Boss Man 125ml/200ml and Cool Water 200ml — possible two outlets; verify not duplicate before paying both."
+    "Same-day companion invoice 5435 also lists Hugo Boss Man 125ml/200ml and Cool Water 200ml \u2014 possible two outlets; verify not duplicate before paying both."
    ],
    "handwritten": "Entire invoice handwritten; circled '2'; signature/stamp; invoice 5435 (total S$95.92) visible underneath",
    "line_items": [
@@ -2370,6 +2370,697 @@
      "qty": 1,
      "unit_price": 28.0,
      "line_total": 28.0
+    }
+   ]
+  },
+  {
+   "supplier": "LinkEdge International Pte Ltd",
+   "uen": "201822711G",
+   "address": "31 Jurong Port Road #07-04/05 Jurong Logistics Hub Singapore 619115",
+   "contact": "Tel +65 6958 8160",
+   "invoice_no": "PGI0016806",
+   "do_no": "S26152856",
+   "po_no": "PGO0016792 (order no.)",
+   "invoice_date": "2026-12-22",
+   "delivery_date": "2026-12-24 (remarks: deliver on 24 December 26)",
+   "terms": "14 DAYS",
+   "due_date": "2027-01-05 (14 days from 22 Dec, computed)",
+   "outlet": "Warehouse (80 International Road, Singapore 561710; Red Tomatoes (S) P/L - Whse; Attn Sally Lim)",
+   "subtotal": 83.28,
+   "gst": 7.5,
+   "total_incl_gst": 90.78,
+   "source_files": [
+    "IMG-20261224-WA0038.jpg"
+   ],
+   "received_time": "2026-12-24T08:59:27Z",
+   "flags": [
+    "Deliver 24 Dec 2026; payment unconfirmed."
+   ],
+   "handwritten": "Ticks on line; signature and handwritten 24/12",
+   "status": "unpaid/unconfirmed",
+   "currency": "SGD",
+   "line_items": [
+    {
+     "description": "DOWNY FBEN LIQ 1.5LX9 SF RFLRC MSG CR",
+     "qty": 2,
+     "unit_price": 63.09,
+     "line_total": 83.28,
+     "uom": "CS9",
+     "barcode": "4902430245012",
+     "product_code": "80841391"
+    }
+   ]
+  },
+  {
+   "supplier": "FAIN PTE LTD",
+   "supplier_address": "60 Kaki Bukit Place, #02-02, Eunos Techpark, Singapore 415979",
+   "supplier_contact": "Tel +65 6844 1623",
+   "uen_gst": "GST No. 201926108M",
+   "invoice_no": "FI2604957",
+   "invoice_date": "2026-12-24",
+   "delivery_date": "2026-12-24",
+   "terms": "30 DAYS",
+   "due_date": "2027-01-23 (30 days from 24 Dec, computed)",
+   "outlet": "Warehouse (80 International Road, Singapore 629170; Attn Ms Sally / Mr Alan)",
+   "subtotal": 1354.92,
+   "gst": 121.94,
+   "total_incl_gst": 1476.86,
+   "source_files": [
+    "IMG-20261224-WA0062.jpg",
+    "IMG-20261224-WA0063.jpg"
+   ],
+   "received_time": "2026-12-24T08:59:29Z",
+   "flags": [
+    "Invoice Date field blank on photo; Delivery Date and printed date 24/12/2026 used as invoice date \u2014 verify.",
+    "2-page invoice, 30 lines; payment unconfirmed."
+   ],
+   "handwritten": "Ticks on lines; received-by signature; FAIN stamp",
+   "status": "unpaid/unconfirmed",
+   "currency": "SGD",
+   "line_items": [
+    {
+     "description": "Johnson Baby Bath Peach 1000ml(P)(SG)(1x12)",
+     "qty": 6,
+     "unit_price": 4.2,
+     "line_total": 25.2,
+     "uom": "PC",
+     "barcode": "9556006002919"
+    },
+    {
+     "description": "Johnson Baby Bath Bed Time 1000ml(PP)(SG)(1x12)",
+     "qty": 3,
+     "unit_price": 4.2,
+     "line_total": 12.6,
+     "uom": "PC",
+     "barcode": "9556006006247"
+    },
+    {
+     "description": "Johnson Baby Bath Milk + Oat 1000ml(Y)(SG)(1x12)",
+     "qty": 3,
+     "unit_price": 4.2,
+     "line_total": 12.6,
+     "uom": "PC",
+     "barcode": "9556006287200"
+    },
+    {
+     "description": "Johnson Baby Lotion Mildness 500ml(P)(SG)(6x2)",
+     "qty": 12,
+     "unit_price": 3.75,
+     "line_total": 45.0,
+     "uom": "PC",
+     "barcode": "8850007030768"
+    },
+    {
+     "description": "Shokubutsu B/W Men Refill Recharge 600ml (12x2)",
+     "qty": 12,
+     "unit_price": 2.85,
+     "line_total": 34.2,
+     "uom": "PC",
+     "barcode": "8888300816079"
+    },
+    {
+     "description": "Shokubutsu B/W Refill Radiance Calming & Whitening 600ml (12x2)",
+     "qty": 24,
+     "unit_price": 2.8,
+     "line_total": 67.2,
+     "uom": "PC",
+     "barcode": "8888300816000"
+    },
+    {
+     "description": "Shokubutsu B/W Refill AB Refreshing & Purifying 600ml (12x2)",
+     "qty": 12,
+     "unit_price": 2.8,
+     "line_total": 33.6,
+     "uom": "PC",
+     "barcode": "8888300816055"
+    },
+    {
+     "description": "Shokubutsu B/W Refill AB Deodorizing & Purifying 600ml (12x2)",
+     "qty": 24,
+     "unit_price": 2.8,
+     "line_total": 67.2,
+     "uom": "PC",
+     "barcode": "8888300816154"
+    },
+    {
+     "description": "Kodomo Cleanser Baby Bottle&Accessories 750ml (1x12)",
+     "qty": 6,
+     "unit_price": 3.5,
+     "line_total": 21.0,
+     "uom": "PC",
+     "barcode": "8888300193507"
+    },
+    {
+     "description": "Listerine Mouthwash Original 1L(1x6)",
+     "qty": 12,
+     "unit_price": 5.2,
+     "line_total": 62.4,
+     "uom": "PC",
+     "barcode": "9556006280065"
+    },
+    {
+     "description": "Lifebuoy Bodywash Moisture Plus 920ml (1x12)",
+     "qty": 24,
+     "unit_price": 4.25,
+     "line_total": 102.0,
+     "uom": "PC",
+     "barcode": "8999999007607"
+    },
+    {
+     "description": "Colgate Plax Mouthwash Ice 750ml (1x12)",
+     "qty": 6,
+     "unit_price": 4.2,
+     "line_total": 25.2,
+     "uom": "PC",
+     "barcode": "8850060504327"
+    },
+    {
+     "description": "Kao Bathroom Cleanser Lemon Refill 500ml (12x2)",
+     "qty": 12,
+     "unit_price": 2.05,
+     "line_total": 24.6,
+     "uom": "PC",
+     "barcode": "4710363522007"
+    },
+    {
+     "description": "Kao Toilet Bleach Regular 500ml (1x12)",
+     "qty": 24,
+     "unit_price": 2.05,
+     "line_total": 49.2,
+     "uom": "PC",
+     "barcode": "4901301007773"
+    },
+    {
+     "description": "Kao Toilet Bleach Lemon 500ml (1x12)",
+     "qty": 12,
+     "unit_price": 2.05,
+     "line_total": 24.6,
+     "uom": "PC",
+     "barcode": "4710363521543"
+    },
+    {
+     "description": "Colgate Toothbrush Twister Medium 5s (1x12)",
+     "qty": 12,
+     "unit_price": 4.1,
+     "line_total": 49.2,
+     "uom": "PC",
+     "barcode": "9556031089633"
+    },
+    {
+     "description": "Oral B Toothbrush All Rounder 123 Soft 40 3s (12x8)",
+     "qty": 12,
+     "unit_price": 1.22,
+     "line_total": 14.64,
+     "uom": "PC",
+     "barcode": "4902430403856"
+    },
+    {
+     "description": "Oral B Toothbrush All Rounder 123 Medium 40 3s (12x8)",
+     "qty": 24,
+     "unit_price": 1.22,
+     "line_total": 29.28,
+     "uom": "PC",
+     "barcode": "4902430403900"
+    },
+    {
+     "description": "Simple Facial Wash Gel Refreshing 150ml (1x6)",
+     "qty": 6,
+     "unit_price": 2.95,
+     "line_total": 17.7,
+     "uom": "PC",
+     "barcode": "5011451103863"
+    },
+    {
+     "description": "Simple Moisturiser Light Hydrating 125ml(EU) (6x6)",
+     "qty": 6,
+     "unit_price": 3.7,
+     "line_total": 22.2,
+     "uom": "PC",
+     "barcode": "5011451103931"
+    },
+    {
+     "description": "Sofy Side Gathers Comfort Nite Wing 35.5cm 14s (1x18)",
+     "qty": 18,
+     "unit_price": 3.55,
+     "line_total": 63.9,
+     "uom": "PC",
+     "barcode": "8851111123155"
+    },
+    {
+     "description": "Sofy Body Fit Comfort Night Wing 42.5cm 2x8s TP (1x12)",
+     "qty": 24,
+     "unit_price": 4.95,
+     "line_total": 118.8,
+     "uom": "PC",
+     "barcode": "9555558301365"
+    },
+    {
+     "description": "Sofy Cooling Fresh Ultra Slim Wing 25cm 14s (1x24)",
+     "qty": 12,
+     "unit_price": 3.0,
+     "line_total": 36.0,
+     "uom": "PC",
+     "barcode": "9555558302539"
+    },
+    {
+     "description": "Sofy Cooling Fresh Night Slim Wing 35cm 18s (Value Pack)(1x6)",
+     "qty": 6,
+     "unit_price": 5.7,
+     "line_total": 34.2,
+     "uom": "PC",
+     "barcode": "9555558305448"
+    },
+    {
+     "description": "Sofy Cooling Fresh Night Slim Wing 42cm 6s (1x12)",
+     "qty": 12,
+     "unit_price": 3.0,
+     "line_total": 36.0,
+     "uom": "PC",
+     "barcode": "9555558303772"
+    },
+    {
+     "description": "Kao Bleach Liquid Wide Colour 2L (1x6)",
+     "qty": 24,
+     "unit_price": 3.55,
+     "line_total": 85.2,
+     "uom": "PC",
+     "barcode": "8888331633003"
+    },
+    {
+     "description": "Top Detergent Liquid Refill Anti-Bacterial 1.6KG (1x9)",
+     "qty": 18,
+     "unit_price": 3.35,
+     "line_total": 60.3,
+     "uom": "PC",
+     "barcode": "8888300303104"
+    },
+    {
+     "description": "Top Detergent Liquid Refill Super White 1.6KG (1x9)",
+     "qty": 9,
+     "unit_price": 3.35,
+     "line_total": 30.15,
+     "uom": "PC",
+     "barcode": "8888300301094"
+    },
+    {
+     "description": "Top Detergent Liquid Refill Super Color 1.6KG (1x9)",
+     "qty": 18,
+     "unit_price": 3.35,
+     "line_total": 60.3,
+     "uom": "PC",
+     "barcode": "8888300302107"
+    },
+    {
+     "description": "Top Detergent Liquid Refill Super Blooming (P) 1.5KG (1x9)",
+     "qty": 27,
+     "unit_price": 3.35,
+     "line_total": 90.45,
+     "uom": "PC",
+     "barcode": "8888300306006"
+    }
+   ]
+  },
+  {
+   "supplier": "LinkEdge International Pte Ltd",
+   "uen": "201822711G",
+   "address": "31 Jurong Port Road #07-04/05 Jurong Logistics Hub Singapore 619115",
+   "contact": "Tel +65 6958 8160",
+   "invoice_no": "PGI0016788",
+   "do_no": "S26152583",
+   "po_no": "PGO0016769 (order no.)",
+   "invoice_date": "2026-12-21",
+   "delivery_date": "2026-12-23 (remarks: deliver on 23 December 26)",
+   "terms": "14 DAYS",
+   "due_date": "2027-01-04 (14 days from 21 Dec, computed)",
+   "outlet": "827 (Blk 827 Tampines St 81 #01-130, Singapore 520827; billing Blk 720 Ang Mo Kio Ave 6 #01-4104, Singapore 560720 \u2014 old AMK billing; Attn Sally Lim)",
+   "subtotal": 718.59,
+   "gst": 64.67,
+   "total_incl_gst": 783.26,
+   "source_files": [
+    "IMG-20261224-WA0104.jpg",
+    "IMG-20261224-WA0098.jpg",
+    "IMG-20261224-WA0100.jpg"
+   ],
+   "received_time": "2026-12-24T08:59:34Z",
+   "flags": [
+    "3-page invoice, 25 lines. Right edge cropped in photos: printed subtotal/GST/total not visible \u2014 totals computed from line qty x unit price x discount (page 2 printed line amounts match this method); verify printed total before paying.",
+    "Old AMK billing address; deliver to 827. Payment unconfirmed."
+   ],
+   "handwritten": "Ticks on lines; received signature and Red Tomatoes stamp",
+   "status": "unpaid/unconfirmed",
+   "currency": "SGD",
+   "line_items": [
+    {
+     "description": "AMBI GELFR L.GRASS 180GX12 MSV",
+     "qty": 6,
+     "unit_price": 3.55,
+     "line_total": 13.63,
+     "uom": "PCS",
+     "barcode": "4902430844673",
+     "product_code": "80832660"
+    },
+    {
+     "description": "AMBI GELFR R.LEMN 180GX12 MSV",
+     "qty": 9,
+     "unit_price": 3.55,
+     "line_total": 20.45,
+     "uom": "PCS",
+     "barcode": "9556076012689",
+     "product_code": "80832676"
+    },
+    {
+     "description": "AMBI GELFR RLX LAV 180GX12 MSV",
+     "qty": 3,
+     "unit_price": 3.55,
+     "line_total": 6.82,
+     "uom": "PCS",
+     "barcode": "9556076012672",
+     "product_code": "80832677"
+    },
+    {
+     "description": "Ambipur Gel Fresh Downy Mystique 180g (x12)",
+     "qty": 6,
+     "unit_price": 4.28,
+     "line_total": 16.44,
+     "uom": "PCS",
+     "barcode": "4987176133458",
+     "product_code": "80870969"
+    },
+    {
+     "description": "Ambipur Gel Fresh Downy Passion 180g (x12)",
+     "qty": 6,
+     "unit_price": 4.28,
+     "line_total": 16.44,
+     "uom": "PCS",
+     "barcode": "4987176133465",
+     "product_code": "80870979"
+    },
+    {
+     "description": "B2G1 OB TGP 300ML (2+1FREE) X 12",
+     "qty": 6,
+     "unit_price": 8.1,
+     "line_total": 37.42,
+     "uom": "PCS",
+     "barcode": "8888826002567",
+     "product_code": "83904945"
+    },
+    {
+     "description": "Cupid FIG CARTS 4CT 4X10X4",
+     "qty": 3,
+     "unit_price": 21.73,
+     "line_total": 65.19,
+     "uom": "PCS",
+     "barcode": "4987176380975",
+     "product_code": "80895834"
+    },
+    {
+     "description": "Gillette Mach 3 + Cart 8 (x12)",
+     "qty": 3,
+     "unit_price": 24.99,
+     "line_total": 44.98,
+     "uom": "PCS",
+     "barcode": "4902430341820",
+     "product_code": "80830825"
+    },
+    {
+     "description": "Gillette Mach 3 Turbo 3D Cart 4 (x12)",
+     "qty": 3,
+     "unit_price": 15.81,
+     "line_total": 28.46,
+     "uom": "PCS",
+     "barcode": "4902430340526",
+     "product_code": "80830822"
+    },
+    {
+     "description": "Gillette Mach 3 Turbo 3D Cart 8 (x12)",
+     "qty": 6,
+     "unit_price": 27.38,
+     "line_total": 98.57,
+     "uom": "PCS",
+     "barcode": "4902430340465",
+     "product_code": "80830826"
+    },
+    {
+     "description": "JOY HD Liq Anti-Bac 485ml (x12)",
+     "qty": 12,
+     "unit_price": 4.67,
+     "line_total": 38.11,
+     "uom": "PCS",
+     "barcode": "4902430648103",
+     "product_code": "80812354"
+    },
+    {
+     "description": "JOY HD Liq Lime 485ml (x12)",
+     "qty": 9,
+     "unit_price": 3.98,
+     "line_total": 24.36,
+     "uom": "PCS",
+     "barcode": "4902430648110",
+     "product_code": "82319506"
+    },
+    {
+     "description": "OLAY EYECM 15MLX3X4 RGCOL PHMYSGANZ SCJR",
+     "qty": 1,
+     "unit_price": 30.63,
+     "line_total": 23.89,
+     "uom": "PCS",
+     "barcode": "4987176041371",
+     "product_code": "80839908"
+    },
+    {
+     "description": "OLAY FCRM 50GX6 TEUV THMYPHSGID HAL",
+     "qty": 3,
+     "unit_price": 15.72,
+     "line_total": 28.3,
+     "uom": "PCS",
+     "barcode": "4902430360111",
+     "product_code": "80890633"
+    },
+    {
+     "description": "Olay Moist Cream 50g (x24)",
+     "qty": 3,
+     "unit_price": 7.19,
+     "line_total": 16.82,
+     "uom": "PCS",
+     "barcode": "4710260000448",
+     "product_code": "80890637"
+    },
+    {
+     "description": "Olay Regen Cream Cleanser 100g (x12)",
+     "qty": 6,
+     "unit_price": 5.69,
+     "line_total": 26.63,
+     "uom": "PCS",
+     "barcode": "4902430208093",
+     "product_code": "80688412"
+    },
+    {
+     "description": "Olay Regen Revitalising Night Cream 50g (x6)",
+     "qty": 2,
+     "unit_price": 17.1,
+     "line_total": 26.68,
+     "uom": "PCS",
+     "barcode": "4902430735025",
+     "product_code": "80756228"
+    },
+    {
+     "description": "OLAYLUM SSERUMROSE 30MLX6 THPHMYSG BR",
+     "qty": 1,
+     "unit_price": 33.42,
+     "line_total": 26.07,
+     "uom": "PCS",
+     "barcode": "4987176136251",
+     "product_code": "80756366"
+    },
+    {
+     "description": "ORAL-B FLOSS PICKS 75CT 1X6X4",
+     "qty": 6,
+     "unit_price": 2.81,
+     "line_total": 11.13,
+     "uom": "PCS",
+     "barcode": "4987176117618",
+     "product_code": "80750762"
+    },
+    {
+     "description": "Pantene Miracles Biotin Strength Silicone Free Shampoo 500ml",
+     "qty": 3,
+     "unit_price": 9.76,
+     "line_total": 29.28,
+     "uom": "PCS",
+     "barcode": "4987176378965",
+     "product_code": "80893082"
+    },
+    {
+     "description": "PTN 3 Minute Miracle Biotin 480ml",
+     "qty": 3,
+     "unit_price": 9.76,
+     "line_total": 18.15,
+     "uom": "PCS",
+     "barcode": "4987176079305",
+     "product_code": "80807661"
+    },
+    {
+     "description": "PTN 3 Minute Miracle Collagen 480ml",
+     "qty": 9,
+     "unit_price": 9.76,
+     "line_total": 54.46,
+     "uom": "PCS",
+     "barcode": "4987176079312",
+     "product_code": "80807660"
+    },
+    {
+     "description": "TPX PRL 25 L 1X 6/2/18ct SG",
+     "qty": 3,
+     "unit_price": 7.72,
+     "line_total": 13.2,
+     "uom": "PCS",
+     "barcode": "0073010714496",
+     "product_code": "80851091"
+    },
+    {
+     "description": "TPX PRL 25 R 1X 3/4/18ct SG",
+     "qty": 3,
+     "unit_price": 7.72,
+     "line_total": 13.2,
+     "uom": "PCS",
+     "barcode": "0073010004542",
+     "product_code": "80851098"
+    },
+    {
+     "description": "Vicks Inhaler Original 0.5ml (x12)",
+     "qty": 9,
+     "unit_price": 3.03,
+     "line_total": 19.91,
+     "uom": "PCS",
+     "barcode": "9300618530045",
+     "product_code": "80709329"
+    }
+   ]
+  },
+  {
+   "supplier": "LinkEdge International Pte Ltd",
+   "uen": "201822711G",
+   "address": "31 Jurong Port Road #07-04/05 Jurong Logistics Hub Singapore 619115",
+   "contact": "Tel +65 6958 8160",
+   "invoice_no": "PGI0016771",
+   "do_no": "S26152249",
+   "po_no": "PGO0016768 (order no.)",
+   "invoice_date": "2026-12-21",
+   "delivery_date": "2026-12-23 (remarks: deliver on 23 December 26)",
+   "terms": "14 DAYS",
+   "due_date": "2027-01-04 (14 days from 21 Dec, computed)",
+   "outlet": "827 (Blk 827 Tampines St 81 #01-130, Singapore 520827; billing Blk 720 Ang Mo Kio Ave 6 #01-4104, Singapore 560720 \u2014 old AMK billing; Attn Sally Lim)",
+   "subtotal": 23.16,
+   "gst": 2.08,
+   "total_incl_gst": 25.24,
+   "source_files": [
+    "IMG-20261224-WA0102.jpg"
+   ],
+   "received_time": "2026-12-24T08:59:38Z",
+   "flags": [
+    "Right edge cropped: printed line amount starts 23. and printed subtotal/GST/total not visible \u2014 computed 3 x S$7.72 = S$23.16, GST S$2.08, total S$25.24; verify printed total before paying.",
+    "Old AMK billing address; deliver to 827. Payment unconfirmed."
+   ],
+   "handwritten": "Received signature and Red Tomatoes stamp",
+   "status": "unpaid/unconfirmed",
+   "currency": "SGD",
+   "line_items": [
+    {
+     "description": "Tampax Pocket Pearl Super 16s (x18)",
+     "qty": 3,
+     "unit_price": 7.72,
+     "line_total": 23.16,
+     "uom": "PCS",
+     "barcode": "0073010712881",
+     "product_code": "83906313"
+    }
+   ]
+  },
+  {
+   "supplier": "SAVER TRADING PTE LTD",
+   "supplier_address": "3018 Bedok North Street 5, #05-14/15 Singapore 486132",
+   "supplier_contact": "Tel 68441005",
+   "uen_gst": "Reg No. 199500684N; Tax No. M2-8920081-9",
+   "invoice_no": "SA117210",
+   "po_no": "OR009393 (order no.)",
+   "invoice_date": "2026-12-23",
+   "terms": "C.O.D.",
+   "due_date": "2026-12-23",
+   "outlet": "827 (Blk 827 Tampines St 81 #01-130)",
+   "subtotal": 190.2,
+   "gst": 17.12,
+   "total_incl_gst": 207.32,
+   "source_files": [
+    "IMG-20261224-WA0125.jpg"
+   ],
+   "received_time": "2026-12-24T08:59:43Z",
+   "flags": [
+    "COD \u2014 due 23 Dec 2026, already past due at 24 Dec check; payment unconfirmed.",
+    "No barcode/product code printed on invoice lines."
+   ],
+   "handwritten": "Customer stamp and signature; tick at GST",
+   "status": "unpaid/unconfirmed",
+   "currency": "SGD",
+   "line_items": [
+    {
+     "description": "TOP LADY COLOR SPRAY 100GM",
+     "qty": 12,
+     "unit_price": 10.0,
+     "line_total": 120.0,
+     "uom": "PCS"
+    },
+    {
+     "description": "CAREMATE COTTON BUD 100'S",
+     "qty": 10,
+     "unit_price": 2.7,
+     "line_total": 27.0,
+     "uom": "DOZ"
+    },
+    {
+     "description": "FUSO FACIAL COTTON 100GM (B)",
+     "qty": 24,
+     "unit_price": 1.8,
+     "line_total": 43.2,
+     "uom": "PCS"
+    }
+   ]
+  },
+  {
+   "supplier": "SHAWN HOLDING (S) PTE LTD",
+   "supplier_address": "No.22 Kaki Bukit Place, Singapore 416200",
+   "supplier_contact": "TEL +65 65693580 FAX +65 67436277 Email shawn1@singnet.com.sg",
+   "uen_gst": "CO. REG / GST NO. 200300517K",
+   "invoice_no": "INV26120274",
+   "invoice_date": "2026-12-23",
+   "due_date": "2026-12-23",
+   "terms": "COD",
+   "do_no": "DO26120275",
+   "po_no": "POXXXX",
+   "outlet": "827 (Blk 827 Tampines St 81 #01-130, Singapore 520827; Location Code 14053; Attn Sally Lim)",
+   "subtotal": 39.6,
+   "discount": 0,
+   "gst": 3.56,
+   "total_incl_gst": 43.16,
+   "source_files": [
+    "IMG-20261224-WA0128.jpg"
+   ],
+   "received_time": "2026-12-24T08:59:45Z",
+   "flags": [
+    "COD \u2014 due 23 Dec 2026, already past due at 24 Dec check; payment unconfirmed."
+   ],
+   "handwritten": "Received-by signature and Red Tomatoes stamp",
+   "notes": "Total quantity 6 PCS.",
+   "status": "unpaid/unconfirmed",
+   "currency": "SGD",
+   "line_items": [
+    {
+     "description": "FINO PREMIUM TOUCH MASK 230g",
+     "qty": 6,
+     "unit_price": 6.6,
+     "line_total": 39.6,
+     "uom": "PCS",
+     "barcode": "4550516493583",
+     "product_code": "1100425"
     }
    ]
   }
