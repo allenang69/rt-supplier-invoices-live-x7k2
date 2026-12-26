@@ -42,6 +42,18 @@ summary{display:block;width:100%;box-sizing:border-box;padding:16px 14px;border:
 .date-row label{letter-spacing:.08em;font-size:13px;color:#ccc}
 .date-row input{background:#222;color:#f5f0e8;border:1px solid #777;color-scheme:dark}
 #filterSummary{font-weight:700;margin:10px 0}
+.barcode-row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:10px 0 4px}
+.barcode-row input{flex:1 1 180px;background:#222;color:#f5f0e8;border:1px solid #777;min-width:0}
+.barcode-row button{padding:12px 14px}
+.scan-btn{background:#2e7d32;color:#fff}
+.save-barcode-btn{background:#f5f0e8;color:#111}
+.barcode-status{flex-basis:100%;font-size:14px;color:#ffe08a}
+#pendingBarcodes{display:none;border:2px solid #d9a400;background:#332a08;border-radius:14px;padding:14px;margin:14px 0;color:#ffe9a8}
+#pendingBarcodes button{margin:6px 6px 0 0;padding:10px 14px}
+#scanModal{display:none;position:fixed;inset:0;background:rgba(0,0,0,.92);z-index:50;padding:20px;box-sizing:border-box}
+#scanModal video{width:100%;max-height:65vh;background:#000;border-radius:14px}
+#scanModal .scan-actions{display:flex;gap:10px;margin-top:14px}
+#scanModal .scan-actions button{flex:1}
 @media(max-width:560px){body{padding:14px}.issue-grid{grid-template-columns:1fr 1fr}.issue-btn{min-height:82px;padding:10px}}
 </style></head>
 <body><p>Red Tomatoes · from WhatsApp invoice photos</p><h1 id="total">Loading…</h1>
@@ -68,24 +80,85 @@ summary{display:block;width:100%;box-sizing:border-box;padding:16px 14px;border:
 <option value="page-estimated">Page missing / estimated total</option>
 </select>
 <select id="due"><option value="">All due</option><option value="overdue">Overdue</option><option value="nodue">No due date</option></select>
+<section id="pendingBarcodes" aria-live="polite"></section>
 <section id="missingSummary" style="display:none" aria-label="Missing information by issue"></section>
 <section id="issueDetail" aria-live="polite"></section>
 <div id="list"></div>
+<div id="scanModal" role="dialog" aria-modal="true" aria-label="Scan barcode">
+<h2 style="margin-top:0">Scan barcode</h2>
+<p id="scanTarget"></p>
+<video id="scanVideo" autoplay playsinline muted></video>
+<p id="scanStatus">Point camera at barcode…</p>
+<div class="scan-actions"><button type="button" id="scanCancel" class="clear-btn">Cancel scan</button></div>
+</div>
 <script>
 // Set after Apps Script deployment. Empty = paid writes disabled (never fake).
 const PAID_API="";
 let DATA={invoices:[]}, PAID={};
+const PENDING_KEY="rt-pending-barcode-edits-v1";
+let PENDING={};
+try{PENDING=JSON.parse(localStorage.getItem(PENDING_KEY)||"{}")||{}}catch(e){PENDING={}}
+const pendingId=(i,idx)=>key(i)+"|"+idx;
+const pendingBarcode=(i,idx)=>PENDING[pendingId(i,idx)]?.barcode||"";
+function savePending(){try{localStorage.setItem(PENDING_KEY,JSON.stringify(PENDING))}catch(e){}}
+function renderPending(){
+ const el=document.getElementById("pendingBarcodes"),list=Object.values(PENDING);
+ el.style.display=list.length?"block":"none";
+ if(!list.length){el.innerHTML="";return}
+ el.innerHTML=`<h3 style="margin:0 0 6px">⏳ Pending barcode edits: ${list.length}</h3>
+ <div>${PAID_API?"Backend connected — tap Retry sync.":"Backend not connected yet — saved on this phone/browser only, not synced. Export/copy and send to Allen/Ace to apply."}</div>
+ <ul>${list.map(x=>`<li><b>${esc(x.supplier||"")}</b> ${esc(x.invoice_no||"")} · ${esc(x.description||"Item")} → <b>${esc(x.barcode)}</b></li>`).join("")}</ul>
+ <button type="button" id="copyPending">Copy pending edits</button>
+ <button type="button" id="downloadPending">Download pending edits</button>
+ ${PAID_API?'<button type="button" id="retryPending">Retry sync</button>':""}
+ <button type="button" id="clearPending" class="clear-btn">Clear pending</button>
+ <div id="pendingMsg" style="margin-top:8px"></div>`;
+ document.getElementById("copyPending").onclick=async()=>{
+  const txt=JSON.stringify(list,null,2);
+  try{await navigator.clipboard.writeText(txt);document.getElementById("pendingMsg").textContent="Copied. Paste/send to Allen/Ace."}
+  catch(e){prompt("Copy pending barcode edits:",txt)}
+ };
+ document.getElementById("downloadPending").onclick=()=>{
+  const a=document.createElement("a");
+  a.href=URL.createObjectURL(new Blob([JSON.stringify(list,null,2)],{type:"application/json"}));
+  a.download="pending-barcode-edits.json";a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000);
+ };
+ const retry=document.getElementById("retryPending");
+ if(retry)retry.onclick=async()=>{for(const x of [...list])await postBarcode(x,true);renderPending();render()};
+ document.getElementById("clearPending").onclick=()=>{
+  if(!confirm("Clear pending barcode edits on this device? They will NOT be synced."))return;
+  PENDING={};savePending();renderPending();render();
+ };
+}
+async function postBarcode(edit,silent){
+ if(!PAID_API)return false;
+ try{
+  const r=await fetch(PAID_API,{method:"POST",body:JSON.stringify({type:"barcode",...edit})});
+  if(!r.ok)throw new Error("HTTP "+r.status);
+  delete PENDING[edit.invoice_key+"|"+edit.line_index];savePending();
+  return true;
+ }catch(e){if(!silent)console.warn(e);return false}
+}
 const key=i=>(i.supplier||"")+"|"+(i.invoice_no||"")+"|"+i.total_incl_gst;
 const money=n=>"S$"+Number(n||0).toLocaleString("en-SG",{minimumFractionDigits:2});
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 async function load(){
  document.getElementById("status").textContent="Checking latest…";
  const r=await fetch("invoices.json?t="+Date.now(),{cache:"no-store"}); DATA=await r.json();
- if(PAID_API){try{PAID=await (await fetch(PAID_API)).json()}catch(e){}}
+ if(PAID_API){try{const b=await (await fetch(PAID_API)).json();
+  if(b&&(b.paid||b.barcodes)){PAID=b.paid||{};
+   DATA.invoices.forEach(i=>(i.line_items||[]).forEach((x,idx)=>{
+    const v=b.barcodes?.[pendingId(i,idx)]; if(v&&typeof x==="object")x.barcode=v;
+   }));
+  }else PAID=b||{};
+ }catch(e){}}
  document.getElementById("status").innerHTML="<b>Last sync: "+esc(DATA.last_sync_sgt||DATA.updated)+"</b>";
+ renderPending();
  render();
 }
 const codeOf=x=>x.barcode||x.ean_code||x.product_code||x.item_code||x.stock_code||x.item_no||"";
+const effBarcode=(i,x,idx)=>pendingBarcode(i,idx)||x.barcode||x.ean_code||"";
+const effCode=(i,x,idx)=>pendingBarcode(i,idx)||codeOf(x);
 const partial=x=>!!(x.code_note&&/blurry|approx|partly|partial|covered|illegible|obscured/i.test(x.code_note));
 const CATEGORIES=[
  {key:"missing",label:"All missing info",help:"Every invoice with any missing or unsure information"},
@@ -109,8 +182,8 @@ function missingIssues(i){
   out.push({key:"page-estimated",label:"Page missing / estimated total",tone:"red",detail:"Printed grand total/page is missing or cropped; recorded total is estimated — verify before paying."});
  if(!lines.length)out.push({key:"missing-lines",label:"Missing line items — original photo needed",tone:"red",detail:"No line items/barcodes recorded. Upload the original invoice photo to Dropbox /Supplier-Invoices-Inbox."});
  else{
-  const mc=lines.filter(x=>typeof x==="object"&&!codeOf(x)&&!partial(x));
-  const pc=lines.filter(x=>typeof x==="object"&&partial(x));
+  const mc=lines.filter((x,idx)=>typeof x==="object"&&!effCode(i,x,idx)&&!partial(x));
+  const pc=lines.filter((x,idx)=>typeof x==="object"&&partial(x)&&!pendingBarcode(i,idx));
   if(mc.length)out.push({key:"missing-code",label:"Missing barcode/product code ×"+mc.length,tone:"red",items:mc,
    detail:mc.length+" item(s) have no barcode/product code recorded."});
   if(pc.length)out.push({key:"blurry-code",label:"Blurry/partial code ×"+pc.length,tone:"amber",items:pc,
@@ -122,7 +195,7 @@ const hasIssue=(i,k)=>!k||(k==="missing"?missingIssues(i).length>0:missingIssues
 const badges=i=>missingIssues(i).map(m=>`<button type="button" class="badge ${m.tone}" data-issue="${m.key}" title="Show only: ${esc(catLabel(m.key))}">⚠ ${esc(m.label)}</button>`).join("");
 function matches(i,q){
  if(!q)return true; q=q.toLowerCase();
- const hay=(JSON.stringify(i)+" missing info "+missingIssues(i).map(m=>m.label+" "+catLabel(m.key)).join(" ")).toLowerCase();
+ const hay=(JSON.stringify(i)+" "+Object.values(PENDING).filter(x=>x.invoice_key===key(i)).map(x=>x.barcode).join(" ")+" missing info "+missingIssues(i).map(m=>m.label+" "+catLabel(m.key)).join(" ")).toLowerCase();
  return q.split(/\s+/).every(w=>hay.includes(w));
 }
 function categoryStats(){
@@ -250,8 +323,15 @@ function render(){
   const paid=!!PAID[key(i)];
   const activeIssues=miss?missingIssues(i).filter(x=>miss==="missing"||x.key===miss):[];
   const affectedItems=new Set(activeIssues.flatMap(x=>x.items||[]));
-  const items=(i.line_items||[]).map(x=>typeof x==="string"?`<div class="item">${esc(x)}</div>`:
-   `<div class="item ${affectedItems.has(x)?"affected":""}"><b>${esc(x.description||"")}</b><br><small>${esc([x.barcode||x.ean_code?"Barcode "+(x.barcode||x.ean_code):"",x.product_code||x.item_code||x.stock_code?"Product code "+(x.product_code||x.item_code||x.stock_code):"",x.item_no?"Item no. "+x.item_no:""].filter(Boolean).join(" · "))||'<span class="badge red">⚠ Missing barcode/product code</span>'}${x.code_note?' <span class="badge '+(partial(x)?"amber":"")+'">'+esc(x.code_note)+"</span>":""}</small><br>${esc(x.qty||"")} × ${money(x.unit_price)} = ${money(x.line_total)}</div>`).join("");
+  const invIdx=DATA.invoices.indexOf(i);
+  const items=(i.line_items||[]).map((x,lineIdx)=>typeof x==="string"?`<div class="item">${esc(x)}</div>`:
+   `<div class="item ${affectedItems.has(x)?"affected":""}"><b>${esc(x.description||"")}</b><br><small>${esc([effBarcode(i,x,lineIdx)?"Barcode "+effBarcode(i,x,lineIdx):"",x.product_code||x.item_code||x.stock_code?"Product code "+(x.product_code||x.item_code||x.stock_code):"",x.item_no?"Item no. "+x.item_no:""].filter(Boolean).join(" · "))||'<span class="badge red">⚠ Missing barcode/product code</span>'}${pendingBarcode(i,lineIdx)?' <span class="badge amber">⏳ Pending sync</span>':""}${x.code_note?' <span class="badge '+(partial(x)?"amber":"")+'">'+esc(x.code_note)+"</span>":""}</small><br>${esc(x.qty||"")} × ${money(x.unit_price)} = ${money(x.line_total)}
+   <div class="barcode-row">
+    <input inputmode="numeric" autocomplete="off" aria-label="Barcode for ${esc(x.description||"item")}" placeholder="Enter barcode manually" value="${esc(effBarcode(i,x,lineIdx))}" id="bc-${invIdx}-${lineIdx}">
+    <button type="button" class="save-barcode-btn" data-save-barcode="${invIdx}:${lineIdx}">Save barcode</button>
+    <button type="button" class="scan-btn" data-scan-barcode="${invIdx}:${lineIdx}">📷 Scan</button>
+    <span class="barcode-status" id="bc-status-${invIdx}-${lineIdx}">${pendingBarcode(i,lineIdx)?"⏳ Pending sync — backend not connected / not yet synced":""}</span>
+   </div></div>`).join("");
   const openDetails=miss==="missing-code"||miss==="blurry-code"||miss==="missing-lines"||miss==="missing";
   return `<div class="card ${paid?"paid":""}"><h3>${esc(i.supplier||"")} · ${esc(i.invoice_no||"⚠ Missing invoice no.")}</h3><h2>${money(i.total_incl_gst)}</h2>
   <p>${badges(i)}</p>${issueDetailHtml(i,miss)}
@@ -260,7 +340,70 @@ function render(){
   <div class="actions"><button onclick="togglePaid('${key(i).replace(/'/g,"\\'")}',${paid},'${(i.supplier||"").replace(/'/g,"\\'")}','${(i.invoice_no||"").replace(/'/g,"\\'")}','${money(i.total_incl_gst)}')">${paid?"Mark unpaid":"Mark paid"}</button></div></div>`;
  }).join(""):'<div class="empty">No invoices match these filters.</div>';
  document.querySelectorAll("#list [data-issue]").forEach(b=>b.onclick=()=>setIssueFilter(b.dataset.issue));
+ document.querySelectorAll("[data-save-barcode]").forEach(b=>b.onclick=()=>{
+  const [a,c]=b.dataset.saveBarcode.split(":").map(Number);saveBarcode(a,c,"manual");
+ });
+ document.querySelectorAll("[data-scan-barcode]").forEach(b=>b.onclick=()=>{
+  const [a,c]=b.dataset.scanBarcode.split(":").map(Number);startScan(a,c);
+ });
 }
+async function saveBarcode(invIdx,lineIdx,source){
+ const i=DATA.invoices[invIdx],x=i?.line_items?.[lineIdx];
+ const input=document.getElementById(`bc-${invIdx}-${lineIdx}`);
+ const status=document.getElementById(`bc-status-${invIdx}-${lineIdx}`);
+ if(!i||!x||!input)return;
+ const barcode=input.value.trim().replace(/\s+/g,"");
+ if(!barcode){status.textContent="Enter or scan a barcode first.";input.focus();return}
+ if(barcode.length>32||/[^A-Za-z0-9-]/.test(barcode)){status.textContent="Barcode looks invalid — check and try again.";return}
+ if(!/^\d{8,14}$/.test(barcode)&&!confirm("This is not a usual 8–14 digit barcode:\n"+barcode+"\n\nSave anyway?"))return;
+ const edit={invoice_key:key(i),supplier:i.supplier||"",invoice_no:i.invoice_no||"",line_index:lineIdx,
+  description:x.description||"",old_barcode:x.barcode||x.ean_code||"",barcode,source:source||"manual",at:new Date().toISOString()};
+ status.textContent="Saving…";
+ if(await postBarcode(edit)){
+  x.barcode=barcode;status.textContent="✅ Barcode synced.";renderPending();return;
+ }
+ PENDING[pendingId(i,lineIdx)]=edit;savePending();renderPending();
+ status.textContent=PAID_API?"⏳ Sync failed — saved as pending on this device.":"⏳ Pending sync — backend not connected. Saved on this device; export/copy above to send to Allen/Ace.";
+}
+let scanStream=null,scanTimer=null,scanTarget=null;
+function stopScan(){
+ if(scanTimer)clearInterval(scanTimer);scanTimer=null;
+ if(scanStream)scanStream.getTracks().forEach(t=>t.stop());scanStream=null;
+ document.getElementById("scanModal").style.display="none";
+}
+async function startScan(invIdx,lineIdx){
+ const i=DATA.invoices[invIdx],x=i?.line_items?.[lineIdx];
+ scanTarget=[invIdx,lineIdx];
+ const modal=document.getElementById("scanModal"),status=document.getElementById("scanStatus");
+ document.getElementById("scanTarget").textContent=(i?.supplier||"")+" "+(i?.invoice_no||"")+" · "+(x?.description||"Item");
+ modal.style.display="block";
+ if(!("BarcodeDetector" in window)){
+  status.textContent="Camera barcode scanning is not supported in this browser. Close and enter barcode manually.";
+  return;
+ }
+ if(!navigator.mediaDevices?.getUserMedia){
+  status.textContent="Camera not available here. Close and enter barcode manually.";return;
+ }
+ try{
+  const detector=new BarcodeDetector({formats:["ean_13","ean_8","upc_a","upc_e","code_128","code_39","itf","qr_code"]});
+  scanStream=await navigator.mediaDevices.getUserMedia({video:{facingMode:{ideal:"environment"}},audio:false});
+  const video=document.getElementById("scanVideo");video.srcObject=scanStream;await video.play();
+  status.textContent="Point camera at barcode…";
+  scanTimer=setInterval(async()=>{
+   try{
+    const codes=await detector.detect(video);
+    if(codes.length&&codes[0].rawValue){
+     const value=String(codes[0].rawValue).trim();stopScan();
+     const input=document.getElementById(`bc-${invIdx}-${lineIdx}`);
+     if(input){input.value=value;saveBarcode(invIdx,lineIdx,"camera-scan")}
+    }
+   }catch(e){}
+  },350);
+ }catch(e){
+  status.textContent="Camera permission denied or camera unavailable. Allow camera permission, or close and enter barcode manually.";
+ }
+}
+document.getElementById("scanCancel").onclick=stopScan;
 async function togglePaid(k,paid,supplier,invoice,amount){
  if(!confirm((paid?"Mark UNPAID":"Mark PAID")+"?\n\n"+supplier+" "+invoice+"\n"+amount+"\n\nTap OK only if payment is confirmed."))return;
  if(!PAID_API){alert("Paid backend not connected yet — not marked.");return}
