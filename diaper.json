@@ -1,5 +1,6 @@
 {
  "dates": [
+  "2026-12-29",
   "2026-12-28",
   "2026-12-26",
   "2026-12-25",
@@ -13,9 +14,217 @@
   "2026-12-12"
  ],
  "group": "Daily Balance AirWayBill",
- "last_sync_sgt": "28 Dec 2026, 04:18 PM SGT",
- "latest_date": "2026-12-28",
+ "last_sync_sgt": "29 Dec 2026, 06:18 PM SGT",
+ "latest_date": "2026-12-29",
  "readings": [
+  {
+   "date": "2026-12-29",
+   "item": "Breeze Cap",
+   "note": "",
+   "sort": 0,
+   "uncertain": false,
+   "value": "488"
+  },
+  {
+   "date": "2026-12-29",
+   "item": "Top Cap",
+   "note": "",
+   "sort": 1,
+   "uncertain": false,
+   "value": "468"
+  },
+  {
+   "date": "2026-12-29",
+   "item": "WeCare Tape L",
+   "note": "",
+   "sort": 2,
+   "uncertain": false,
+   "value": "2"
+  },
+  {
+   "date": "2026-12-29",
+   "item": "WeCare Tape M",
+   "note": "",
+   "sort": 3,
+   "uncertain": false,
+   "value": "2"
+  },
+  {
+   "date": "2026-12-29",
+   "item": "WeCare Tape XL",
+   "note": "",
+   "sort": 4,
+   "uncertain": false,
+   "value": "3"
+  },
+  {
+   "date": "2026-12-29",
+   "item": "WeCare Pants M",
+   "note": "",
+   "sort": 5,
+   "uncertain": false,
+   "value": "4+3p"
+  },
+  {
+   "date": "2026-12-29",
+   "item": "WeCare Pants L",
+   "note": "",
+   "sort": 6,
+   "uncertain": false,
+   "value": "6"
+  },
+  {
+   "date": "2026-12-29",
+   "item": "WeCare Pants XL",
+   "note": "",
+   "sort": 7,
+   "uncertain": false,
+   "value": "5"
+  },
+  {
+   "date": "2026-12-29",
+   "item": "Top Pants M",
+   "note": "",
+   "sort": 8,
+   "uncertain": false,
+   "value": "0"
+  },
+  {
+   "date": "2026-12-29",
+   "item": "Top Pants L",
+   "note": "",
+   "sort": 9,
+   "uncertain": false,
+   "value": "2"
+  },
+  {
+   "date": "2026-12-29",
+   "item": "Top Pants XL",
+   "note": "",
+   "sort": 10,
+   "uncertain": false,
+   "value": "3"
+  },
+  {
+   "date": "2026-12-29",
+   "item": "Depend Pants M",
+   "note": "",
+   "sort": 11,
+   "uncertain": false,
+   "value": "2"
+  },
+  {
+   "date": "2026-12-29",
+   "item": "Depend Pants L",
+   "note": "One large X spans this and XL rows",
+   "sort": 12,
+   "uncertain": false,
+   "value": "X"
+  },
+  {
+   "date": "2026-12-29",
+   "item": "Depend Pants XL",
+   "note": "One large X spans this and L rows",
+   "sort": 13,
+   "uncertain": false,
+   "value": "X"
+  },
+  {
+   "date": "2026-12-29",
+   "item": "DRP Level 6 Tape M10x12",
+   "note": "Sheet label: DRP LEVEL 6 TAPE M10 X 12",
+   "sort": 14,
+   "uncertain": false,
+   "value": "3"
+  },
+  {
+   "date": "2026-12-29",
+   "item": "DRP Level 6 Tape L10x12",
+   "note": "Sheet label: L10 X 12",
+   "sort": 15,
+   "uncertain": false,
+   "value": "6"
+  },
+  {
+   "date": "2026-12-29",
+   "item": "DRP Level 6 Tape XL8x12",
+   "note": "Sheet label: XL8 X12",
+   "sort": 16,
+   "uncertain": false,
+   "value": "1+4p"
+  },
+  {
+   "date": "2026-12-29",
+   "item": "Top Underpad",
+   "note": "",
+   "sort": 17,
+   "uncertain": false,
+   "value": "2+6p"
+  },
+  {
+   "date": "2026-12-29",
+   "item": "Top Diapers M",
+   "note": "",
+   "sort": 18,
+   "uncertain": false,
+   "value": "0"
+  },
+  {
+   "date": "2026-12-29",
+   "item": "Top Diapers L",
+   "note": "",
+   "sort": 19,
+   "uncertain": false,
+   "value": "3"
+  },
+  {
+   "date": "2026-12-29",
+   "item": "Top Diapers XL",
+   "note": "",
+   "sort": 20,
+   "uncertain": false,
+   "value": "3"
+  },
+  {
+   "date": "2026-12-29",
+   "item": "DRP Pants Lev 6 L",
+   "note": "Sheet label: DRP PANTS LEV 6 L",
+   "sort": 21,
+   "uncertain": false,
+   "value": "1"
+  },
+  {
+   "date": "2026-12-29",
+   "item": "DRP Pants Lev 6 M",
+   "note": "Sheet label: DRP PANTS LEV 6 M",
+   "sort": 22,
+   "uncertain": false,
+   "value": "1"
+  },
+  {
+   "date": "2026-12-29",
+   "item": "DRP Level 8 Tape M10x12",
+   "note": "Sheet label: DRP LEVEL 8 TAPE M10 X 12",
+   "sort": 23,
+   "uncertain": false,
+   "value": "4p"
+  },
+  {
+   "date": "2026-12-29",
+   "item": "DRP Level 8 Tape L10x12",
+   "note": "Sheet label: L10 X 12",
+   "sort": 24,
+   "uncertain": false,
+   "value": "1+4p"
+  },
+  {
+   "date": "2026-12-29",
+   "item": "DRP Level 8 Tape XL8x12",
+   "note": "Sheet label: XL8 X12",
+   "sort": 25,
+   "uncertain": false,
+   "value": "0"
+  },
   {
    "date": "2026-12-28",
    "item": "Breeze Cap",
