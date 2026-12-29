@@ -1,7 +1,7 @@
 {
-  "updated": "29 Dec 2026 10:15 AM SGT",
-  "last_sync_sgt": "29 Dec 2026 10:15 AM SGT",
-  "synced_at_sgt": "29 Dec 2026 10:15 AM SGT",
+  "updated": "29 Dec 2026 1:06 PM SGT",
+  "last_sync_sgt": "29 Dec 2026 1:06 PM SGT",
+  "synced_at_sgt": "29 Dec 2026 1:06 PM SGT",
   "invoices": [
     {
       "supplier": "Landom Distributions Pte Ltd",
@@ -101,6 +101,7 @@
     },
     {
       "supplier": "Wipro Consumer Care Singapore Pte Ltd",
+      "uen": "197901485R",
       "address": "151 Lorong Chuan #05-01A New Tech Park Lobby A Singapore 556741",
       "contact": "Tel +65 6382 2822",
       "invoice_no": "8100073835",
@@ -151,11 +152,11 @@
       "currency": "SGD",
       "received_date": "2026-12-23",
       "received_at_sgt": "2026-12-23 10:30 SGT",
-      "received_label": "Received / synced 23 Dec 2026, 10:30 AM SGT",
-      "uen_gst": "197901485R"
+      "received_label": "Received / synced 23 Dec 2026, 10:30 AM SGT"
     },
     {
       "supplier": "Teo Soon Seng Pte Ltd",
+      "uen": "199401281R",
       "address": "Blk 209 Woodlands Avenue 9 #03-58 Woodlands Spectrum II Singapore 738959",
       "contact": "Tel 6269 5155",
       "invoice_no": "IVTS100974",
@@ -248,11 +249,11 @@
       "currency": "SGD",
       "received_date": "2026-12-23",
       "received_at_sgt": "2026-12-23 10:52 SGT",
-      "received_label": "Received / synced 23 Dec 2026, 10:52 AM SGT",
-      "uen_gst": "199401281R"
+      "received_label": "Received / synced 23 Dec 2026, 10:52 AM SGT"
     },
     {
       "supplier": "Jia Mei Trading (S) Pte Ltd",
+      "uen": "20-0003176R",
       "address": "1 Gul Circle #08-06 Singapore 629637",
       "contact": "Tel 6365 5115",
       "invoice_no": "IVJM271470",
@@ -409,11 +410,11 @@
       "currency": "SGD",
       "received_date": "2026-12-23",
       "received_at_sgt": "2026-12-23 10:52 SGT",
-      "received_label": "Received / synced 23 Dec 2026, 10:52 AM SGT",
-      "uen_gst": "20-0003176R"
+      "received_label": "Received / synced 23 Dec 2026, 10:52 AM SGT"
     },
     {
       "supplier": "Teo Soon Seng Pte Ltd",
+      "uen": "199401281R",
       "invoice_no": "IVTS100976",
       "po_no": "T16TO05545",
       "invoice_date": "2026-12-22",
@@ -444,11 +445,11 @@
       "currency": "SGD",
       "received_date": "2026-12-23",
       "received_at_sgt": "2026-12-23 10:52 SGT",
-      "received_label": "Received / synced 23 Dec 2026, 10:52 AM SGT",
-      "uen_gst": "199401281R"
+      "received_label": "Received / synced 23 Dec 2026, 10:52 AM SGT"
     },
     {
       "supplier": "Teo Soon Seng Pte Ltd",
+      "uen": "199401281R",
       "invoice_no": "IVTS100975",
       "po_no": "T16TO05544",
       "invoice_date": "2026-12-22",
@@ -487,11 +488,11 @@
       "currency": "SGD",
       "received_date": "2026-12-23",
       "received_at_sgt": "2026-12-23 10:52 SGT",
-      "received_label": "Received / synced 23 Dec 2026, 10:52 AM SGT",
-      "uen_gst": "199401281R"
+      "received_label": "Received / synced 23 Dec 2026, 10:52 AM SGT"
     },
     {
       "supplier": "Jia Mei Trading (S) Pte Ltd",
+      "uen": "20-0003176R",
       "invoice_no": "IVJM271472",
       "po_no": "304SO06037",
       "invoice_date": "2026-12-22",
@@ -611,11 +612,11 @@
       "currency": "SGD",
       "received_date": "2026-12-23",
       "received_at_sgt": "2026-12-23 10:52 SGT",
-      "received_label": "Received / synced 23 Dec 2026, 10:52 AM SGT",
-      "uen_gst": "20-0003176R"
+      "received_label": "Received / synced 23 Dec 2026, 10:52 AM SGT"
     },
     {
       "supplier": "Jia Mei Trading (S) Pte Ltd",
+      "uen": "20-0003176R",
       "invoice_no": "IVJM271471",
       "po_no": "T04JO25832",
       "invoice_date": "2026-12-22",
@@ -737,11 +738,11 @@
       "currency": "SGD",
       "received_date": "2026-12-23",
       "received_at_sgt": "2026-12-23 10:52 SGT",
-      "received_label": "Received / synced 23 Dec 2026, 10:52 AM SGT",
-      "uen_gst": "20-0003176R"
+      "received_label": "Received / synced 23 Dec 2026, 10:52 AM SGT"
     },
     {
       "supplier": "Jia Mei Trading (S) Pte Ltd",
+      "uen": "20-0003176R",
       "invoice_no": "IVJM271473",
       "po_no": "304SO06038",
       "invoice_date": "2026-12-22",
@@ -861,11 +862,11 @@
       "currency": "SGD",
       "received_date": "2026-12-23",
       "received_at_sgt": "2026-12-23 10:52 SGT",
-      "received_label": "Received / synced 23 Dec 2026, 10:52 AM SGT",
-      "uen_gst": "20-0003176R"
+      "received_label": "Received / synced 23 Dec 2026, 10:52 AM SGT"
     },
     {
       "supplier": "Jia Mei Trading (S) Pte Ltd",
+      "uen": "20-0003176R",
       "invoice_no": "IVJM271469",
       "po_no": "T04JO25810",
       "invoice_date": "2026-12-22",
@@ -921,8 +922,7 @@
       "currency": "SGD",
       "received_date": "2026-12-23",
       "received_at_sgt": "2026-12-23 10:52 SGT",
-      "received_label": "Received / synced 23 Dec 2026, 10:52 AM SGT",
-      "uen_gst": "20-0003176R"
+      "received_label": "Received / synced 23 Dec 2026, 10:52 AM SGT"
     },
     {
       "supplier": "L'Oreal Singapore Pte Ltd",
@@ -1010,6 +1010,7 @@
     },
     {
       "supplier": "LinkEdge International Pte Ltd",
+      "uen": "201822711G",
       "address": "31 Jurong Port Road #07-04/05 Jurong Logistics Hub Singapore 619115",
       "contact": "Tel +65 6958 8160",
       "invoice_no": "PGI0016696",
@@ -1208,11 +1209,11 @@
       "currency": "SGD",
       "received_date": "2026-12-23",
       "received_at_sgt": "2026-12-23 11:21 SGT",
-      "received_label": "Received / synced 23 Dec 2026, 11:21 AM SGT",
-      "uen_gst": "201822711G"
+      "received_label": "Received / synced 23 Dec 2026, 11:21 AM SGT"
     },
     {
       "supplier": "Apex Pharma Marketing Pte Ltd",
+      "uen": "197200937E",
       "address": "4 Loyang Way 1, Singapore 508708",
       "contact": "Tel 6741 5400; Customer Service Hotline 6749 3839; Fax 6841 7526",
       "invoice_date": "2026-12-22",
@@ -1252,11 +1253,11 @@
       ],
       "received_date": "2026-12-23",
       "received_at_sgt": "2026-12-23 11:54 SGT",
-      "received_label": "Received / synced 23 Dec 2026, 11:54 AM SGT",
-      "uen_gst": "197200937E"
+      "received_label": "Received / synced 23 Dec 2026, 11:54 AM SGT"
     },
     {
       "supplier": "Apex Pharma Marketing Pte Ltd",
+      "uen": "197200937E",
       "address": "4 Loyang Way 1, Singapore 508708",
       "contact": "Tel 6741 5400; Customer Service Hotline 6749 3839; Fax 6841 7526",
       "invoice_date": "2026-12-22",
@@ -1296,11 +1297,11 @@
       ],
       "received_date": "2026-12-23",
       "received_at_sgt": "2026-12-23 11:54 SGT",
-      "received_label": "Received / synced 23 Dec 2026, 11:54 AM SGT",
-      "uen_gst": "197200937E"
+      "received_label": "Received / synced 23 Dec 2026, 11:54 AM SGT"
     },
     {
       "supplier": "Alphico Marketing Pte Ltd",
+      "uen": "198804022-Z (ROC No.)",
       "gst_reg_no": "M2-0082699-0",
       "address": "48 Toh Guan Road East, #02-131/132, Enterprise Hub, Singapore 608586",
       "contact": "Tel: (65) 6272 3288; Fax: (65) 6272 8907",
@@ -1365,11 +1366,11 @@
       ],
       "received_date": "2026-12-23",
       "received_at_sgt": "2026-12-23 12:34 SGT",
-      "received_label": "Received / synced 23 Dec 2026, 12:34 PM SGT",
-      "uen_gst": "198804022-Z (ROC No.)"
+      "received_label": "Received / synced 23 Dec 2026, 12:34 PM SGT"
     },
     {
       "supplier": "Way Company Pte Ltd",
+      "uen": "198104780K (Co. Reg. No. / PayNow UEN as printed)",
       "gst_reg_no": "M2-0054015-0 (partly legible)",
       "address": "60 Benoi Road #01-07, Singapore (postal code partly legible in photo)",
       "contact": "Tel 6862 2000, Fax 6861 3559 (partly legible); website www.waycobeauty.com (as printed, partly legible)",
@@ -1429,11 +1430,11 @@
       "notes": "Remarks: DELIVER TO: 80 INTERNATIONAL ROAD. Payment by DBS transfer or PayNow UEN / QR as printed on invoice (bank account details on original photo, not repeated here). Goods sold after 3 months are not allowed to be returned. Re-photo 26 Dec 2026: finger still covers stock codes.",
       "received_date": "2026-12-23",
       "received_at_sgt": "2026-12-23 13:26 SGT",
-      "received_label": "Received / synced 23 Dec 2026, 01:26 PM SGT",
-      "uen_gst": "198104780K (Co. Reg. No. / PayNow UEN as printed)"
+      "received_label": "Received / synced 23 Dec 2026, 01:26 PM SGT"
     },
     {
       "supplier": "L'OREAL Singapore Pte Ltd",
+      "uen": "199001413D (Company Registration No. as printed)",
       "gst_reg_no": "M200921178",
       "address": "1 Raffles Quay #47-01 North Tower, Singapore 048583",
       "contact": "Tel: 6738 3113 Fax: 6738 0330; CPD Division ZSEAST",
@@ -1624,11 +1625,11 @@
       "notes": "3-page tax invoice (pages 1-3 of 3). Remark: Req. Delivery Date 22.12.2026, stocks requested to pick by carton, delivery requirement for receiving. PLEASE PAY S$915.24 as printed (before any short-delivery adjustment for line 019).",
       "received_date": "2026-12-23",
       "received_at_sgt": "2026-12-23 13:39 SGT",
-      "received_label": "Received / synced 23 Dec 2026, 01:39 PM SGT",
-      "uen_gst": "199001413D (Company Registration No. as printed)"
+      "received_label": "Received / synced 23 Dec 2026, 01:39 PM SGT"
     },
     {
       "supplier": "U Distribution Pte Ltd",
+      "uen": "201106144N",
       "address": "9 Yishun Industrial Street 1, North Spring Bizhub #06-70/71, Singapore 768163",
       "contact": "Tel 65-63699352/53, Fax 65-63699351",
       "invoice_no": "000000216346",
@@ -1809,8 +1810,7 @@
       "currency": "SGD",
       "received_date": "2026-12-23",
       "received_at_sgt": "2026-12-23 14:06 SGT",
-      "received_label": "Received / synced 23 Dec 2026, 02:06 PM SGT",
-      "uen_gst": "201106144N"
+      "received_label": "Received / synced 23 Dec 2026, 02:06 PM SGT"
     },
     {
       "supplier": "Radha",
@@ -2675,6 +2675,7 @@
     },
     {
       "supplier": "LinkEdge International Pte Ltd",
+      "uen": "201822711G",
       "address": "31 Jurong Port Road #07-04/05 Jurong Logistics Hub Singapore 619115",
       "contact": "Tel +65 6958 8160",
       "invoice_no": "PGI0016806",
@@ -2711,8 +2712,7 @@
       ],
       "received_date": "2026-12-24",
       "received_at_sgt": "2026-12-24 16:59 SGT",
-      "received_label": "Received / synced 24 Dec 2026, 04:59 PM SGT",
-      "uen_gst": "201822711G"
+      "received_label": "Received / synced 24 Dec 2026, 04:59 PM SGT"
     },
     {
       "supplier": "FAIN PTE LTD",
@@ -2988,6 +2988,7 @@
     },
     {
       "supplier": "LinkEdge International Pte Ltd",
+      "uen": "201822711G",
       "address": "31 Jurong Port Road #07-04/05 Jurong Logistics Hub Singapore 619115",
       "contact": "Tel +65 6958 8160",
       "invoice_no": "PGI0016788",
@@ -3243,11 +3244,11 @@
       ],
       "received_date": "2026-12-24",
       "received_at_sgt": "2026-12-24 16:59 SGT",
-      "received_label": "Received / synced 24 Dec 2026, 04:59 PM SGT",
-      "uen_gst": "201822711G"
+      "received_label": "Received / synced 24 Dec 2026, 04:59 PM SGT"
     },
     {
       "supplier": "LinkEdge International Pte Ltd",
+      "uen": "201822711G",
       "address": "31 Jurong Port Road #07-04/05 Jurong Logistics Hub Singapore 619115",
       "contact": "Tel +65 6958 8160",
       "invoice_no": "PGI0016771",
@@ -3285,8 +3286,7 @@
       ],
       "received_date": "2026-12-24",
       "received_at_sgt": "2026-12-24 16:59 SGT",
-      "received_label": "Received / synced 24 Dec 2026, 04:59 PM SGT",
-      "uen_gst": "201822711G"
+      "received_label": "Received / synced 24 Dec 2026, 04:59 PM SGT"
     },
     {
       "supplier": "SAVER TRADING PTE LTD",
@@ -3386,6 +3386,7 @@
       "supplier": "Hoyu Singapore Pte. Ltd.",
       "supplier_address": "No. 5 Harper Road #03-02 Singapore 369673",
       "supplier_contact": "Tel +65-62272018 Fax +65-62272078",
+      "uen": "200510670K",
       "uen_gst": "Co Reg No.200510670K GST Reg No.20-0510670-K",
       "gst_reg_no": "20-0510670-K",
       "invoice_no": "SI-261271411",
@@ -3548,6 +3549,7 @@
       "supplier": "TC Import & Export Pte Ltd",
       "supplier_address": "78, Senoko Drive, Singapore 758243",
       "supplier_contact": "Tel: 6758 8585 Fax: 6758 3228 WhatsApp: 8522 5343 Email: sales@tcimpexp.com.sg",
+      "uen": "198803318Z",
       "gst_reg_no": "M2-0082002-9",
       "invoice_no": "SI2612-33161",
       "invoice_date": "2026-12-28",
@@ -3759,13 +3761,13 @@
           "unit_price": 36.72,
           "line_total": 36.72
         }
-      ],
-      "uen_gst": "198803318Z"
+      ]
     },
     {
       "supplier": "U Distribution Pte Ltd",
       "supplier_address": "9 Yishun Industrial Street 1, North Spring Bizhub #06-70/71, Singapore 768163",
       "supplier_contact": "Tel: 65-63699352/53 Fax: 65-63699351",
+      "uen": "201106144N",
       "uen_gst": "201106144N",
       "terms": "CREDIT 30 DAYS",
       "account_no": "D5014200100100003689",
@@ -3875,6 +3877,7 @@
       "supplier": "U Distribution Pte Ltd",
       "supplier_address": "9 Yishun Industrial Street 1, North Spring Bizhub #06-70/71, Singapore 768163",
       "supplier_contact": "Tel: 65-63699352/53 Fax: 65-63699351",
+      "uen": "201106144N",
       "uen_gst": "201106144N",
       "terms": "CREDIT 30 DAYS",
       "account_no": "D5014200100100003689",
@@ -3933,6 +3936,7 @@
       "supplier": "Landom Distributions Pte Ltd",
       "supplier_address": "31 Jurong Port Road, #05-12, Jurong Logistics Hub, Singapore 619115",
       "supplier_contact": "Tel: 62789873 Fax: 62785013 Email: landom@singnet.com.sg",
+      "uen": "199802775K",
       "gst_reg_no": "19-9802775-K",
       "terms": "14 Days",
       "account_no": "L2000671",
@@ -4172,13 +4176,13 @@
           "line_total": 54.1,
           "discount": "2.0%"
         }
-      ],
-      "uen_gst": "199802775K"
+      ]
     },
     {
       "supplier": "Landom Distributions Pte Ltd",
       "supplier_address": "31 Jurong Port Road, #05-12, Jurong Logistics Hub, Singapore 619115",
       "supplier_contact": "Tel: 62789873 Fax: 62785013 Email: landom@singnet.com.sg",
+      "uen": "199802775K",
       "gst_reg_no": "19-9802775-K",
       "terms": "14 Days",
       "account_no": "L2000671",
@@ -4298,13 +4302,13 @@
           "line_total": 111.24,
           "discount": "10.0%"
         }
-      ],
-      "uen_gst": "199802775K"
+      ]
     },
     {
       "supplier": "Bulkings Distribution Pte Ltd",
       "supplier_address": "11 Harper Road, Singapore 369676",
       "supplier_contact": "Tel: 67476605 Fax: 67476640 Email: admin@bulkings.com.sg",
+      "uen": "201711162R",
       "gst_reg_no": "201711162R",
       "invoice_no": "O26122400453",
       "order_no": "O26122400453",
@@ -4500,8 +4504,7 @@
           "line_total": 53.04,
           "tax_amt": 4.78
         }
-      ],
-      "uen_gst": "201711162R"
+      ]
     },
     {
       "supplier": "BIO-PLASTIC (S) PTE LTD",
@@ -4615,6 +4618,7 @@
       "supplier": "Medimex Singapore Pte Ltd",
       "supplier_address": "18 Boon Lay Way, #05-127 TradeHub 21, Singapore 609966",
       "supplier_contact": "T: 67795579, F: 67741163, WhatsApp: 88333579, Email: admin@medimex.com.sg, Website: www.medimexsingapore.com; Sales Person: Tony Lim (h/p: 9838 4902)",
+      "uen": "199100179H",
       "uen_gst": "199100179H",
       "gst_reg_no": "199100179H",
       "invoice_no": "02612116",
@@ -4750,6 +4754,7 @@
       "supplier": "TOPSELLER PTE LTD",
       "supplier_address": "348 Jalan Boon Lay, Singapore 619529",
       "supplier_contact": "Tel: 6577 3100, Fax: 6268 5331, (Sales-Dry) 6577 3128, (Sales-Chilled) 6577 3100; Email: enquiries@topseller.com.sg; Salesman: 98470931 KELVIN ONG",
+      "uen": "197701362R",
       "gst_reg_no": "MR-8500362-8",
       "invoice_no": "8127223246",
       "do_no": null,
@@ -4852,13 +4857,13 @@
           "pack_size": 12,
           "total_disc": 0.0
         }
-      ],
-      "uen_gst": "197701362R"
+      ]
     },
     {
       "supplier": "HAI TONG LLP",
       "supplier_address": "Blk 4 Sago Lane #01-125, Singapore 050004",
       "supplier_contact": "Tel: 97340819 / 98201986; Email: haitong.ladyrose@gmail.com",
+      "uen": "T20LL1131F",
       "gst_reg_no": "M90373496T",
       "invoice_no": "70409",
       "do_no": null,
@@ -5081,13 +5086,13 @@
           "line_total": 18.5,
           "uom": "PCS"
         }
-      ],
-      "uen_gst": "T20LL1131F"
+      ]
     },
     {
       "supplier": "MD Cosmetic",
       "supplier_address": "63 Hillview Ave, #10-07, Lam Soon Industrial Building, Singapore 669659",
       "supplier_contact": "Tel: (65) 63142530, Fax: (65) 63141195",
+      "uen": null,
       "gst_reg_no": null,
       "invoice_no": "2612015",
       "do_no": null,
@@ -5131,6 +5136,7 @@
       "supplier": "MD Cosmetic",
       "supplier_address": "63 Hillview Ave, #10-07, Lam Soon Industrial Building, Singapore 669659",
       "supplier_contact": "Tel: (65) 63142530, Fax: (65) 63141195",
+      "uen": null,
       "gst_reg_no": null,
       "invoice_no": "2612016",
       "do_no": null,
@@ -5184,6 +5190,7 @@
       "supplier": "MD Cosmetic",
       "supplier_address": "63 Hillview Ave, #10-07, Lam Soon Industrial Building, Singapore 669659",
       "supplier_contact": "Tel: (65) 63142530, Fax: (65) 63141195",
+      "uen": null,
       "gst_reg_no": null,
       "invoice_no": "2612017",
       "do_no": null,
@@ -5263,6 +5270,7 @@
       "supplier": "MD Cosmetic",
       "supplier_address": "63 Hillview Ave, #10-07, Lam Soon Industrial Building, Singapore 669659",
       "supplier_contact": "Tel: (65) 63142530, Fax: (65) 63141195",
+      "uen": null,
       "gst_reg_no": null,
       "invoice_no": "2612018",
       "do_no": null,
@@ -5389,6 +5397,7 @@
       "supplier": "MD Cosmetic",
       "supplier_address": "63 Hillview Ave, #10-07, Lam Soon Industrial Building, Singapore 669659",
       "supplier_contact": "Tel: (65) 63142530, Fax: (65) 63141195",
+      "uen": null,
       "gst_reg_no": null,
       "invoice_no": "2612019",
       "do_no": null,
@@ -5498,6 +5507,7 @@
       "supplier": "Way Company Pte Ltd",
       "supplier_address": "60 Benoi Road, #01-07, Singapore 629906 (stamp: new address from 21 Dec 2026 - 10 Admiralty Street #02-83, North Link Building, Singapore 757695)",
       "supplier_contact": "Tel: 6862 2000, Fax: 6861 3559; Email: account@waycobeauty.com; Website: www.waycobeauty.com",
+      "uen": "198104780K",
       "gst_reg_no": "M2-0058015-0",
       "invoice_no": "I-2612-0266",
       "do_no": null,
@@ -5597,13 +5607,13 @@
           "line_total": 0.0,
           "uom": "PC"
         }
-      ],
-      "uen_gst": "198104780K"
+      ]
     },
     {
       "supplier": "VENTREE SINGAPORE PTE LTD",
       "supplier_address": "50 Gambas Crescent #10-46, Proxima@Gambas, Singapore 757022",
       "supplier_contact": "Tel: (65) 6346 6613 (Hunting), Fax: (65) 6345 6307; Email: ventree@singnet.com.sg",
+      "uen": "200308417G",
       "gst_reg_no": "200308417G",
       "invoice_no": "INV-3656",
       "do_no": null,
@@ -5819,13 +5829,13 @@
           "line_total": 0.0,
           "discount_pct": 0
         }
-      ],
-      "uen_gst": "200308417G"
+      ]
     },
     {
       "supplier": "Landom Distributions Pte Ltd",
       "supplier_address": "31 Jurong Port Road, #05-12, Jurong Logistics Hub, Singapore 619115",
       "supplier_contact": "Tel: 62789873 Fax: 62785013 Email: landom@singnet.com.sg",
+      "uen": "199802775K",
       "gst_reg_no": "19-9802775-K",
       "invoice_no": "26-14899",
       "do_no": null,
@@ -6111,13 +6121,13 @@
           "line_total": 53.86,
           "discount": "2.00%"
         }
-      ],
-      "uen_gst": "199802775K"
+      ]
     },
     {
       "supplier": "Landom Distributions Pte Ltd",
       "supplier_address": "31 Jurong Port Road, #05-12, Jurong Logistics Hub, Singapore 619115",
       "supplier_contact": "Tel: 62789873 Fax: 62785013 Email: landom@singnet.com.sg",
+      "uen": "199802775K",
       "gst_reg_no": "19-9802775-K",
       "document_type": "tax_invoice",
       "invoice_no": "26-14898",
@@ -6316,13 +6326,13 @@
           "line_total": 26.93,
           "discount": "2.00%"
         }
-      ],
-      "uen_gst": "199802775K"
+      ]
     },
     {
       "supplier": "Landom Distributions Pte Ltd",
       "supplier_address": "31 Jurong Port Road, #05-12, Jurong Logistics Hub, Singapore 619115",
       "supplier_contact": "Tel: 62789873 Fax: 62785013 Email: landom@singnet.com.sg",
+      "uen": "199802775K",
       "gst_reg_no": null,
       "document_type": "goods_return_exchange",
       "invoice_no": "A23257",
@@ -6378,13 +6388,13 @@
           "line_total": null,
           "discount": null
         }
-      ],
-      "uen_gst": "199802775K"
+      ]
     },
     {
       "supplier": "RADHA EXPORTS PTE LTD",
       "supplier_address": "118 Pioneer Road, Singapore 639598",
       "supplier_contact": "Tel: (65) 6220 2777 Fax: (65) 6264 8297",
+      "uen": "199500018C",
       "gst_reg_no": "M2-8920006-1",
       "document_type": "tax_invoice",
       "salesman": "Heetesh Alwani (agent)",
@@ -6780,13 +6790,13 @@
           "discount": 0.0,
           "code_note": "CTN BARCODE: 3574661843230"
         }
-      ],
-      "uen_gst": "199500018C"
+      ]
     },
     {
       "supplier": "RADHA EXPORTS PTE LTD",
       "supplier_address": "118 Pioneer Road, Singapore 639598",
       "supplier_contact": "Tel: (65) 6220 2777 Fax: (65) 6264 8297",
+      "uen": "199500018C",
       "gst_reg_no": "M2-8920006-1",
       "document_type": "tax_invoice",
       "salesman": "Heetesh Alwani (agent)",
@@ -6866,13 +6876,13 @@
           "discount": 0.0,
           "code_note": "Country of origin blank on invoice"
         }
-      ],
-      "uen_gst": "199500018C"
+      ]
     },
     {
       "supplier": "LINKEDGE INTERNATIONAL PTE LTD",
       "supplier_address": "31 Jurong Port Road #07-04/05 Jurong Logistics Hub, Singapore 619115",
       "supplier_contact": "Tel: +65 6958 8160 Fax: +65 6958 8159 Email: cs@linkedge.com.sg Website: www.linkedge.com.sg",
+      "uen": "201822711G",
       "gst_reg_no": "201822711G",
       "document_type": "tax_invoice",
       "invoice_no": "PGI0016863",
@@ -7106,13 +7116,13 @@
           "line_total": 29.37,
           "discount": "P45"
         }
-      ],
-      "uen_gst": "201822711G"
+      ]
     },
     {
       "supplier": "Vinda Singapore Pte Ltd",
       "supplier_address": "52 Jurong Gateway Road, JEM Office Tower #16-02, 608550 Singapore",
       "supplier_contact": "Tel: 6467 3022 Fax: 6467 2612",
+      "uen": "19-9704028-G",
       "gst_reg_no": "19-9704028-G",
       "document_type": "tax_invoice",
       "invoice_no": "1110202091",
@@ -7179,8 +7189,2771 @@
           "line_total": 90.08,
           "discount": "3.76%"
         }
+      ]
+    },
+    {
+      "supplier": "SUMMIT COMPANY (S) PTE LTD",
+      "supplier_address": "3 Ang Mo Kio Street 62, #06-28 Link@AMK, Singapore 569139",
+      "supplier_contact": "Tel: 63368891 Fax: 63565330 Email: summitco@ussummit.com.sg",
+      "uen": "195700184G",
+      "gst_reg_no": "M2-0002838-4",
+      "document_type": "tax_invoice",
+      "invoice_no": "4175549",
+      "do_no": null,
+      "po_no": null,
+      "invoice_date": "2026-12-28",
+      "delivery_date": "2026-12-29",
+      "terms": "C.O.D.",
+      "due_date": "2026-12-29",
+      "customer_no": "14951",
+      "salesman": null,
+      "outlet": "Tampines 827 (Blk 827 Tampines St 81 #01-130, Singapore 520827)",
+      "currency": "SGD",
+      "subtotal": 191.38,
+      "discount": null,
+      "total_before_tax": 191.38,
+      "gst": 17.22,
+      "total_incl_gst": 208.6,
+      "status": "unpaid/unconfirmed",
+      "source_files": [
+        "IMG-20261229-WA0037.jpg",
+        "IMG-20261229-WA0039.jpg"
       ],
-      "uen_gst": "19-9704028-G"
+      "received_time": "2026-12-29T02:19:47Z",
+      "received_date": "2026-12-29",
+      "received_at_sgt": "2026-12-29 10:19 SGT",
+      "received_label": "Received / synced 29 Dec 2026, 10:19 AM SGT",
+      "handwritten": "Tick marks beside quantities on both pages; Red Tomatoes stamp and signature on both pages.",
+      "flags": [
+        "COD - deliver on 29.12.2026 between 10AM-12PM and 1PM-4.30PM: verify whether cash/bank transfer already paid on delivery before paying again",
+        "2-page invoice (Page 1 of 2 and Page 2 of 2, same invoice no/total) - counted once"
+      ],
+      "notes": "Tax invoice 4175549 dated 28/12/2026, customer ID 14951, terms C.O.D., currency SGD. Bill/ship to Red Tomatoes Blk 827 Tampines St 81 #01-130 Singapore 520827, attention Sally. Sub-total S$191.38, GST 9% S$17.22, total S$208.60. Line unit_price is printed NET after DISC. 25 (30 on line 6) and DISC. 2; list_price is printed PRICE. Bank transfer details printed (not transcribed).",
+      "line_items": [
+        {
+          "description": "49228 KIDS YOGURT HEAD TO TOE WASH (RASPBERRY) 750ML",
+          "barcode": null,
+          "product_code": "PR-KHTTWRB75-0",
+          "item_no": "PR-KHTTWRB75-0",
+          "description_code": "49228",
+          "qty": 6,
+          "uom": "EACH",
+          "unit_price": 4.92,
+          "list_price": 6.7,
+          "discount": "25 + 2",
+          "line_total": 29.52
+        },
+        {
+          "description": "00287 PUREEN ANTIBACTERIAL HYGIENE WIPES 2X30 S",
+          "barcode": null,
+          "product_code": "PR-PHW230-0",
+          "item_no": "PR-PHW230-0",
+          "description_code": "00287",
+          "qty": 3,
+          "uom": "EACH",
+          "unit_price": 1.89,
+          "list_price": 2.57,
+          "discount": "25 + 2",
+          "line_total": 5.67
+        },
+        {
+          "description": "18990 PUREEN BABY WIPES (PINK) 3 X 100 S",
+          "barcode": null,
+          "product_code": "PR-WP3100-0",
+          "item_no": "PR-WP3100-0",
+          "description_code": "18990",
+          "qty": 2,
+          "uom": "EACH",
+          "unit_price": 6.14,
+          "list_price": 8.35,
+          "discount": "25 + 2",
+          "line_total": 12.28
+        },
+        {
+          "description": "62326 PUREEN LIQUID CLEANSER ORANGE 750ML + 600ML (VALUE PACK)",
+          "barcode": null,
+          "product_code": "PR-LCO-P1",
+          "item_no": "PR-LCO-P1",
+          "description_code": "62326",
+          "qty": 3,
+          "uom": "PKT",
+          "unit_price": 7.14,
+          "list_price": 9.72,
+          "discount": "25 + 2",
+          "line_total": 21.42
+        },
+        {
+          "description": "89750 PUREEN LIQUID CLEANSER NO FLAVOUR 750ML + 600ML (VALUE PACK)",
+          "barcode": null,
+          "product_code": "PR-LCNF-P1",
+          "item_no": "PR-LCNF-P1",
+          "description_code": "89750",
+          "qty": 3,
+          "uom": "PKT",
+          "unit_price": 7.14,
+          "list_price": 9.72,
+          "discount": "25 + 2",
+          "line_total": 21.42
+        },
+        {
+          "description": "81105 PUREEN LIQUID CLEANSER REFILL POUCH (NO FLAVOUR) 600ML",
+          "barcode": null,
+          "product_code": "PR-PLCRPNF600-0",
+          "item_no": "PR-PLCRPNF600-0",
+          "description_code": "81105",
+          "qty": 3,
+          "uom": "EACH",
+          "unit_price": 4.53,
+          "list_price": 6.61,
+          "discount": "30 + 2",
+          "line_total": 13.59
+        },
+        {
+          "description": "56707 PUREEN ANTISEPTIC POWDER 50G",
+          "barcode": null,
+          "product_code": "PR-ASP50-0",
+          "item_no": "PR-ASP50-0",
+          "description_code": "56707",
+          "qty": 6,
+          "uom": "EACH",
+          "unit_price": 1.15,
+          "list_price": 1.56,
+          "discount": "25 + 2",
+          "line_total": 6.9
+        },
+        {
+          "description": "00468 BABY POWDER 525G",
+          "barcode": null,
+          "product_code": "PR-PBP05-0",
+          "item_no": "PR-PBP05-0",
+          "description_code": "00468",
+          "qty": 6,
+          "uom": "EACH",
+          "unit_price": 2.23,
+          "list_price": 3.03,
+          "discount": "25 + 2",
+          "line_total": 13.38
+        },
+        {
+          "description": "56714 PUREEN ANTISEPTIC POWDER 175G",
+          "barcode": null,
+          "product_code": "PR-ASP175-0",
+          "item_no": "PR-ASP175-0",
+          "description_code": "56714",
+          "qty": 9,
+          "uom": "EACH",
+          "unit_price": 2.23,
+          "list_price": 3.03,
+          "discount": "25 + 2",
+          "line_total": 20.07
+        },
+        {
+          "description": "93972 KIDS TOOTHPASTE ORANGE 75G",
+          "barcode": null,
+          "product_code": "PR-KTPO75-0",
+          "item_no": "PR-KTPO75-0",
+          "description_code": "93972",
+          "qty": 3,
+          "uom": "EACH",
+          "unit_price": 1.62,
+          "list_price": 2.2,
+          "discount": "25 + 2",
+          "line_total": 4.86
+        },
+        {
+          "description": "99063 KIDS YOGURT HTTW REFILL POUCH (APPLE) 600ML",
+          "barcode": null,
+          "product_code": "PR-KRPA600-0",
+          "item_no": "PR-KRPA600-0",
+          "description_code": "99063",
+          "qty": 3,
+          "uom": "EACH",
+          "unit_price": 4.38,
+          "list_price": 5.96,
+          "discount": "25 + 2",
+          "line_total": 13.14
+        },
+        {
+          "description": "23010 KIDS YOGURT HTTW REFILL POUCH (BBGUM) 600ML",
+          "barcode": null,
+          "product_code": "PR-KRPBG600-0",
+          "item_no": "PR-KRPBG600-0",
+          "description_code": "23010",
+          "qty": 3,
+          "uom": "EACH",
+          "unit_price": 4.38,
+          "list_price": 5.96,
+          "discount": "25 + 2",
+          "line_total": 13.14
+        },
+        {
+          "description": "61101 PUREEN FRUITY BABY POWDER W/VIT C & ORGANIC ALOE VERA 175G",
+          "barcode": null,
+          "product_code": "PR-FBP175-0",
+          "item_no": "PR-FBP175-0",
+          "description_code": "61101",
+          "qty": 3,
+          "uom": "EACH",
+          "unit_price": 2.02,
+          "list_price": 2.75,
+          "discount": "25 + 2",
+          "line_total": 6.06
+        },
+        {
+          "description": "61118 PUREEN FRUITY BABY POWDER W/VIT C & ORGANIC ALOE VERA 480G",
+          "barcode": null,
+          "product_code": "PR-FBP480-0",
+          "item_no": "PR-FBP480-0",
+          "description_code": "61118",
+          "qty": 3,
+          "uom": "EACH",
+          "unit_price": 3.31,
+          "list_price": 4.5,
+          "discount": "25 + 2",
+          "line_total": 9.93
+        }
+      ]
+    },
+    {
+      "supplier": "YUAN LAI TRADING TRANSPORTATION",
+      "supplier_address": "53 Ubi Ave 1 #03-02 Paya Ubi Industrial Park, Singapore 409834",
+      "supplier_contact": "Tel: 97311303",
+      "uen": null,
+      "gst_reg_no": "201006129Z",
+      "document_type": "tax_invoice",
+      "invoice_no": "30742",
+      "do_no": null,
+      "po_no": null,
+      "invoice_date": "2026-12-28",
+      "delivery_date": null,
+      "terms": "CASH",
+      "due_date": "2026-12-28",
+      "customer_no": null,
+      "salesman": null,
+      "outlet": "Tampines 827 (Blk 827 Tampines Street 81, #01-130, Singapore 520827)",
+      "currency": "SGD",
+      "subtotal": 295.5,
+      "discount": 0,
+      "total_before_tax": 295.5,
+      "gst": 26.6,
+      "total_incl_gst": 322.1,
+      "status": "unpaid/unconfirmed",
+      "source_files": [
+        "IMG-20261229-WA0044.jpg"
+      ],
+      "received_time": "2026-12-29T02:28:22Z",
+      "received_date": "2026-12-29",
+      "received_at_sgt": "2026-12-29 10:28 SGT",
+      "received_label": "Received / synced 29 Dec 2026, 10:28 AM SGT",
+      "handwritten": "Red Tomatoes stamp and signature in Received By; signature in Issued By.",
+      "flags": [
+        "CASH terms dated 28 Dec 2026 - verify whether already paid in cash/PayNow on delivery before paying again"
+      ],
+      "notes": "Customer's Copy tax invoice 30742 dated 28-Dec-26, term CASH. Sub total S$295.50, discount -, after discount S$295.50, 9% GST S$26.60, total S$322.10. PayNow/bank transfer details printed (not transcribed). Goods sold and delivered are not subject to return.",
+      "line_items": [
+        {
+          "description": "ST IVES SCRUB 170G SOFT SKIN",
+          "barcode": null,
+          "product_code": null,
+          "item_no": null,
+          "qty": 6,
+          "uom": "PC",
+          "unit_price": 3.4,
+          "line_total": 20.4
+        },
+        {
+          "description": "ST IVES SCRUB 170G ENERGIZING",
+          "barcode": null,
+          "product_code": null,
+          "item_no": null,
+          "qty": 6,
+          "uom": "PC",
+          "unit_price": 3.4,
+          "line_total": 20.4
+        },
+        {
+          "description": "SUNSILK SHAMPOO 70ML LIVELY CLEAN",
+          "barcode": null,
+          "product_code": null,
+          "item_no": null,
+          "qty": 18,
+          "uom": "PC",
+          "unit_price": 0.9,
+          "line_total": 16.2
+        },
+        {
+          "description": "BIORE MAKEUP REMOVER REFILL 44'S",
+          "barcode": null,
+          "product_code": null,
+          "item_no": null,
+          "qty": 3,
+          "uom": "PC",
+          "unit_price": 6.7,
+          "line_total": 20.1
+        },
+        {
+          "description": "NIVEA RO ON 50ML MEN DRY IMPACT",
+          "barcode": null,
+          "product_code": null,
+          "item_no": null,
+          "qty": 24,
+          "uom": "PC",
+          "unit_price": 1.5,
+          "line_total": 36.0
+        },
+        {
+          "description": "NIVEA RO ON 50ML MEN INVISIBLE B&W ORIGINAL",
+          "barcode": null,
+          "product_code": null,
+          "item_no": null,
+          "qty": 24,
+          "uom": "PC",
+          "unit_price": 1.5,
+          "line_total": 36.0
+        },
+        {
+          "description": "NIVEA RO ON 50ML WOMEN PEARL BEAUTY",
+          "barcode": null,
+          "product_code": null,
+          "item_no": null,
+          "qty": 24,
+          "uom": "PC",
+          "unit_price": 1.6,
+          "line_total": 38.4
+        },
+        {
+          "description": "NIVEA RO ON 50ML WOMEN EXTRA BRIGHTENING",
+          "barcode": null,
+          "product_code": null,
+          "item_no": null,
+          "qty": 24,
+          "uom": "PC",
+          "unit_price": 1.6,
+          "line_total": 38.4
+        },
+        {
+          "description": "CLEAR MEN SHAMPOO 650ML HAIR FALL",
+          "barcode": null,
+          "product_code": null,
+          "item_no": null,
+          "qty": 6,
+          "uom": "PC",
+          "unit_price": 5.8,
+          "line_total": 34.8
+        },
+        {
+          "description": "CLEAR MEN SHAMPOO 650ML COOLING ITCH",
+          "barcode": null,
+          "product_code": null,
+          "item_no": null,
+          "qty": 6,
+          "uom": "PC",
+          "unit_price": 5.8,
+          "line_total": 34.8
+        }
+      ]
+    },
+    {
+      "supplier": "Bulkings Distribution Pte Ltd",
+      "supplier_address": "11 Harper Road, Singapore 369676",
+      "supplier_contact": "Tel: 67476605 Fax: 67476640 Email: admin@bulkings.com.sg",
+      "uen": "201711162R",
+      "gst_reg_no": "201711162R",
+      "document_type": "tax_invoice",
+      "do_no": null,
+      "po_no": null,
+      "delivery_date": null,
+      "terms": "Payment Terms 30",
+      "customer_no": "520827RT",
+      "salesman": "Teo 80166967",
+      "outlet": "Tampines 827 (Red tomatoes (S) Pte Ltd - 827 TP, #01-130 Blk 827 Tampines St 81, Singapore 520827)",
+      "currency": "SGD",
+      "discount": 0,
+      "status": "unpaid/unconfirmed",
+      "invoice_no": "O26122800482",
+      "order_no": "O26122800482",
+      "ref_no": "O26122800482",
+      "invoice_date": "2026-12-28",
+      "due_date": "2027-01-27",
+      "subtotal": 225.07,
+      "total_before_tax": 225.07,
+      "gst": 20.26,
+      "total_incl_gst": 245.33,
+      "total_qty": 64,
+      "source_files": [
+        "IMG-20261229-WA0053.jpg",
+        "IMG-20261229-WA0056.jpg"
+      ],
+      "received_time": "2026-12-29T03:06:08Z",
+      "received_date": "2026-12-29",
+      "received_at_sgt": "2026-12-29 11:06 SGT",
+      "received_label": "Received / synced 29 Dec 2026, 11:06 AM SGT",
+      "handwritten": "Tick marks on lines; Red Tomatoes stamp and signature/initials on both pages.",
+      "flags": [
+        "Due date 27 Jan 2027 calculated assuming Payment Terms 30 means 30 days from 28 Dec 2026; no due date printed and delivery date blank",
+        "Invoice/order number shown as Order No / Ref No O26122800482; no separate invoice number printed"
+      ],
+      "notes": "Tax invoice, 2 pages. Qty total 64. Line totals sum to subtotal S$225.07; +9% GST S$20.26 = S$245.33. PayNow UEN 201711162R; DBS bank details on invoice (not transcribed in full). Page 2 photo shows ghost/show-through of the O26122300433 invoice underneath; page 2 lines 9-10 and totals reconcile exactly to this invoice.",
+      "line_items": [
+        {
+          "description": "Tsubaki Premium Damage & Repair Shampoo 9x450ml",
+          "barcode": "4550516485830",
+          "product_code": "70873F",
+          "item_no": "70873F",
+          "qty": 3,
+          "uom": "1x450ml",
+          "unit_price": 9.5,
+          "line_total": 28.5,
+          "tax_amt": 2.57
+        },
+        {
+          "description": "Tsubaki Premium EX Mask 24x180g (New)",
+          "barcode": "4550516491190",
+          "product_code": "70920F",
+          "item_no": "70920F",
+          "qty": 6,
+          "uom": "1x180g",
+          "unit_price": 8.5,
+          "line_total": 51.0,
+          "tax_amt": 4.59
+        },
+        {
+          "description": "Johnson Baby Oil Regular 48x125ml (New)",
+          "barcode": "8991111101323",
+          "product_code": "79646442F",
+          "item_no": "79646442F",
+          "qty": 6,
+          "uom": "1x125ml",
+          "unit_price": 2.02,
+          "line_total": 12.12,
+          "tax_amt": 1.1
+        },
+        {
+          "description": "Senka Perfect Whip Collagen IN 8x6x120g (NEW)",
+          "barcode": "4550516474582",
+          "product_code": "62110F",
+          "item_no": "62110F",
+          "qty": 3,
+          "uom": "1x120g",
+          "unit_price": 4.09,
+          "line_total": 12.27,
+          "tax_amt": 1.11
+        },
+        {
+          "description": "Energizer Max AA Batteries 8x12x6pcs",
+          "barcode": "8999002675038",
+          "product_code": "E91BP6F",
+          "item_no": "E91BP6F",
+          "qty": 12,
+          "uom": "1x6pc",
+          "unit_price": 2.39,
+          "line_total": 28.68,
+          "tax_amt": 2.59
+        },
+        {
+          "description": "Energizer Max AAA Batteries 8x12x6pcs",
+          "barcode": "8999002675137",
+          "product_code": "E92BP6F",
+          "item_no": "E92BP6F",
+          "qty": 12,
+          "uom": "1x6pc",
+          "unit_price": 2.39,
+          "line_total": 28.68,
+          "tax_amt": 2.59
+        },
+        {
+          "description": "Garnier Miceller Cleansing Water (Pink) 24x125ml (New)",
+          "barcode": "6928820029572",
+          "product_code": "G3767705F",
+          "item_no": "G3767705F",
+          "qty": 6,
+          "uom": "1x125ml",
+          "unit_price": 3.13,
+          "line_total": 18.78,
+          "tax_amt": 1.7
+        },
+        {
+          "description": "Nivea Cream Tin 6x4x400ml (Min 4pcs)(BB 04/2028)",
+          "barcode": "7319470801073",
+          "product_code": "801070F",
+          "item_no": "801070F",
+          "qty": 4,
+          "uom": "1x400ml",
+          "unit_price": 4.78,
+          "line_total": 19.12,
+          "tax_amt": 1.73
+        },
+        {
+          "description": "Ellips Hair Vitamin TREATMENT 36x12s",
+          "barcode": "8993417200922",
+          "product_code": "200922F",
+          "item_no": "200922F",
+          "qty": 6,
+          "uom": "1x12s",
+          "unit_price": 2.16,
+          "line_total": 12.96,
+          "tax_amt": 1.17
+        },
+        {
+          "description": "Ellips Hair Vitamin SMOOTH & SHINNY 36x12s",
+          "barcode": "8993417200915",
+          "product_code": "200915F",
+          "item_no": "200915F",
+          "qty": 6,
+          "uom": "1x12s",
+          "unit_price": 2.16,
+          "line_total": 12.96,
+          "tax_amt": 1.17
+        }
+      ]
+    },
+    {
+      "supplier": "Bulkings Distribution Pte Ltd",
+      "supplier_address": "11 Harper Road, Singapore 369676",
+      "supplier_contact": "Tel: 67476605 Fax: 67476640 Email: admin@bulkings.com.sg",
+      "uen": "201711162R",
+      "gst_reg_no": "201711162R",
+      "document_type": "tax_invoice",
+      "do_no": null,
+      "po_no": null,
+      "delivery_date": null,
+      "terms": "Payment Terms 30",
+      "customer_no": "520827RT",
+      "salesman": "Teo 80166967",
+      "outlet": "Tampines 827 (Red tomatoes (S) Pte Ltd - 827 TP, #01-130 Blk 827 Tampines St 81, Singapore 520827)",
+      "currency": "SGD",
+      "discount": 0,
+      "status": "unpaid/unconfirmed",
+      "invoice_no": "O26122300433",
+      "order_no": "O26122300433",
+      "ref_no": "O26122300433",
+      "invoice_date": "2026-12-23",
+      "due_date": "2027-01-22",
+      "subtotal": 370.88,
+      "total_before_tax": 370.88,
+      "gst": 33.38,
+      "total_incl_gst": 404.26,
+      "total_qty": 121,
+      "source_files": [
+        "IMG-20261229-WA0058.jpg",
+        "IMG-20261229-WA0060.jpg",
+        "IMG-20261229-WA0062.jpg"
+      ],
+      "received_time": "2026-12-29T03:06:09Z",
+      "received_date": "2026-12-29",
+      "received_at_sgt": "2026-12-29 11:06 SGT",
+      "received_label": "Received / synced 29 Dec 2026, 11:06 AM SGT",
+      "handwritten": "Tick marks on lines; Red Tomatoes stamp and signature/initials on all 3 pages.",
+      "flags": [
+        "Due date 22 Jan 2027 calculated assuming Payment Terms 30 means 30 days from 23 Dec 2026; no due date printed and delivery date blank",
+        "Invoice/order number shown as Order No / Ref No O26122300433; no separate invoice number printed",
+        "Invoice dated 23 Dec 2026 but only received/synced 29 Dec 2026 - check it was not already recorded/paid via another copy"
+      ],
+      "notes": "Tax invoice, 3 pages (page 3 totals only). Qty total 121. Line totals sum to subtotal S$370.88; +9% GST S$33.38 = S$404.26. PayNow UEN 201711162R; DBS bank details on invoice (not transcribed in full).",
+      "line_items": [
+        {
+          "description": "Tsubaki Premium Damage & Repair Conditioner 9x450ml",
+          "barcode": "4550516485977",
+          "product_code": "70874F",
+          "item_no": "70874F",
+          "qty": 3,
+          "uom": "1x450ml",
+          "unit_price": 9.5,
+          "line_total": 28.5,
+          "tax_amt": 2.57
+        },
+        {
+          "description": "Tsubaki Premium EX Mask 24x180g (New)",
+          "barcode": "4550516491190",
+          "product_code": "70920F",
+          "item_no": "70920F",
+          "qty": 3,
+          "uom": "1x180g",
+          "unit_price": 8.5,
+          "line_total": 25.5,
+          "tax_amt": 2.3
+        },
+        {
+          "description": "Johnson Baby Hair&Body Wash Top To-Toe 48x100ml (New)",
+          "barcode": "9556006012086",
+          "product_code": "79645453F",
+          "item_no": "79645453F",
+          "qty": 6,
+          "uom": "1x100ml",
+          "unit_price": 1.1,
+          "line_total": 6.6,
+          "tax_amt": 0.6
+        },
+        {
+          "description": "Johnson Baby Milk+Rice Baby Bath 48x100ml",
+          "barcode": "8991111103082",
+          "product_code": "79639062F",
+          "item_no": "79639062F",
+          "qty": 6,
+          "uom": "1x100ml",
+          "unit_price": 1.47,
+          "line_total": 8.82,
+          "tax_amt": 0.8
+        },
+        {
+          "description": "Garnier Pure Active Multi Action Foam 12x100ml (New)",
+          "barcode": "8992304019524",
+          "product_code": "G2848907F",
+          "item_no": "G2848907F",
+          "qty": 6,
+          "uom": "1x100ml",
+          "unit_price": 2.12,
+          "line_total": 12.72,
+          "tax_amt": 1.15
+        },
+        {
+          "description": "Garnier Pure Active Matcha Deep Clean Foam 12x100ml (New)",
+          "barcode": "8992304082221",
+          "product_code": "G2942204F",
+          "item_no": "G2942204F",
+          "qty": 6,
+          "uom": "1x100ml",
+          "unit_price": 2.12,
+          "line_total": 12.72,
+          "tax_amt": 1.15
+        },
+        {
+          "description": "Senka Perfect Whip 8x6x120g (NEW)",
+          "barcode": "4550516474568",
+          "product_code": "62108F",
+          "item_no": "62108F",
+          "qty": 9,
+          "uom": "1x120g",
+          "unit_price": 3.67,
+          "line_total": 33.03,
+          "tax_amt": 2.98
+        },
+        {
+          "description": "Dettol Hand & Surface Sanitiser Spray 48x50ml",
+          "barcode": "8993560156992",
+          "product_code": "3211226F",
+          "item_no": "3211226F",
+          "qty": 12,
+          "uom": "1x50ml",
+          "unit_price": 1.24,
+          "line_total": 14.88,
+          "tax_amt": 1.34
+        },
+        {
+          "description": "Dettol Wet Wipes Antiseptic Original 24x50s",
+          "barcode": "8993560027544",
+          "product_code": "3054871F",
+          "item_no": "3054871F",
+          "qty": 3,
+          "uom": "1x50s",
+          "unit_price": 2.67,
+          "line_total": 8.01,
+          "tax_amt": 0.73
+        },
+        {
+          "description": "Dettol Body Wash Original 24x100ml (New)",
+          "barcode": "8993560026400",
+          "product_code": "3070350F",
+          "item_no": "3070350F",
+          "qty": 9,
+          "uom": "1x100ml",
+          "unit_price": 1.29,
+          "line_total": 11.61,
+          "tax_amt": 1.05
+        },
+        {
+          "description": "Dettol Body Wash Cool 24x100ml (New)",
+          "barcode": "8993560026417",
+          "product_code": "3185034F",
+          "item_no": "3185034F",
+          "qty": 9,
+          "uom": "1x100ml",
+          "unit_price": 1.29,
+          "line_total": 11.61,
+          "tax_amt": 1.05
+        },
+        {
+          "description": "Gatsby Water Gloss Hard 4x6x100g(min 6pcs)",
+          "barcode": "8992222050135",
+          "product_code": "GA0135F",
+          "item_no": "GA0135F",
+          "qty": 6,
+          "uom": "1x100g",
+          "unit_price": 1.1,
+          "line_total": 6.6,
+          "tax_amt": 0.6
+        },
+        {
+          "description": "Gatsby Water Gloss Super Hard 4x6x100g(min 6pcs)",
+          "barcode": "8992222050180",
+          "product_code": "GA0180F",
+          "item_no": "GA0180F",
+          "qty": 6,
+          "uom": "1x100g",
+          "unit_price": 1.1,
+          "line_total": 6.6,
+          "tax_amt": 0.6
+        },
+        {
+          "description": "Garnier Miceller Cleansing Water (Pink) 24x125ml (New)",
+          "barcode": "6928820029572",
+          "product_code": "G3767705F",
+          "item_no": "G3767705F",
+          "qty": 12,
+          "uom": "1x125ml",
+          "unit_price": 3.13,
+          "line_total": 37.56,
+          "tax_amt": 3.39
+        },
+        {
+          "description": "Bioderma Makeup Remover Solution Sensibio H2O PINK 12x500ml",
+          "barcode": "3701129812105",
+          "product_code": "20708F",
+          "item_no": "20708F",
+          "qty": 12,
+          "uom": "1x500ml",
+          "unit_price": 8.2,
+          "line_total": 98.4,
+          "tax_amt": 8.86
+        },
+        {
+          "description": "Garnier Miceller Cleansing Water (Blue) 24x125ml (New)",
+          "barcode": "8994993019656",
+          "product_code": "G4454201F",
+          "item_no": "G4454201F",
+          "qty": 7,
+          "uom": "1x125ml",
+          "unit_price": 2.72,
+          "line_total": 19.04,
+          "tax_amt": 1.72
+        },
+        {
+          "description": "Nivea Cream Tin 6x4x400ml(Min 4pcs)(BB 04/2028)",
+          "barcode": "7319470801073",
+          "product_code": "801070F",
+          "item_no": "801070F",
+          "qty": 6,
+          "uom": "1x400ml",
+          "unit_price": 4.78,
+          "line_total": 28.68,
+          "tax_amt": 2.59
+        }
+      ]
+    },
+    {
+      "supplier": "Zuellig Pharma Pte Ltd",
+      "supplier_address": "15 Changi North Way #01-01, Singapore 498770",
+      "supplier_contact": "Order Hotline: 1800 546 9188 (Fax: 1800 546 9088); After Sales Inquiry: 1800 214 2132 (Fax: 1800 546 5550); Tel: 6546 8188 (Switchboard)",
+      "uen": "199002919W",
+      "gst_reg_no": "M2-0093722-8",
+      "document_type": "tax_invoice",
+      "do_no": "865289166",
+      "po_no": null,
+      "delivery_date": null,
+      "terms": "30 days",
+      "customer_no": "30030092",
+      "salesman": null,
+      "outlet": "Tampines 827 (Deliver/Consign To: Red Tomatoes (Singapore) Pte Ltd, Blk 827 Tampines St 81 #01-130, Singapore 520827, Ms. Sally Lim Tel: 64570721)",
+      "bill_to": "30030334 Red Tomatoes (Singapore) Pte Ltd, Blk 720 Ang Mo Kio Avenue 6 #01-4104, Singapore 560720, Ms. Sally #3 Tel: 64570721/64570721",
+      "currency": "SGD",
+      "discount": null,
+      "status": "unpaid/unconfirmed",
+      "invoice_no": "1088024143",
+      "order_no": "302348798",
+      "ref_no": "77a051a6cfdd",
+      "order_date": "2026-12-27",
+      "invoice_date": "2026-12-28",
+      "due_date": "2027-01-27",
+      "subtotal": 182.58,
+      "total_before_tax": 182.58,
+      "gst": 16.43,
+      "gst_rate": "9.00%",
+      "total_incl_gst": 199.01,
+      "total_qty": 35,
+      "total_items": 7,
+      "source_files": [
+        "IMG-20261229-WA0072.jpg",
+        "IMG-20261229-WA0075.jpg"
+      ],
+      "received_time": "2026-12-29T03:51:50Z",
+      "received_date": "2026-12-29",
+      "received_at_sgt": "2026-12-29 11:51 SGT",
+      "received_label": "Received / synced 29 Dec 2026, 11:51 AM SGT",
+      "handwritten": "Handwritten '827' plus further partly legible writing across the Bill To box on both pages; tick mark on every line; initials near the Kwan Loong Oil line; Red Tomatoes (Singapore) Pte Ltd stamp and signature on both pages.",
+      "flags": [
+        "Bill To address is Blk 720 Ang Mo Kio Avenue 6 (AMK, closed 28 Nov 2026) while Deliver/Consign To is Tampines 827; handwritten 827 on the Bill To box - verify billing account/address with Zuellig",
+        "Two extra QV lines of 1 pc each (QV Flare Up Cream 100g and QV HAND CREAM 50G (LY)) show no list/selling price or value - appears to be free/bonus stock included in total qty 35; verify before paying / stock-in",
+        "Purchase Order No. blank; Payment Due 27/01/2027 printed (30 days terms)"
+      ],
+      "notes": "Tax invoice, 2 pages (page 1 IMG-20261229-WA0072.jpg, page 2 IMG-20261229-WA0075.jpg). Route 017, Order Type ZPOR//10/EZC, Processed EZXPLRFCUSER, SLOC 1001, Trp Grp ZP01, Id Grp ZP01, Curr SGD, Old Sold to 503144, delivery instruction: No delivery between 12pm - 1pm. Priced line values 90.78+39.24+24.30+12.84+15.42 = S$182.58 excl GST; +9% GST S$16.43 = S$199.01 incl GST. Total No. of Items 7, Total Qty 35.",
+      "line_items": [
+        {
+          "description": "QV Flare Up Cream 100g",
+          "barcode": null,
+          "product_code": "23208855",
+          "item_no": "23208855",
+          "old_code": "138.11604",
+          "qty": 6,
+          "uom": "EA",
+          "list_price": 16.66,
+          "unit_discount": 1.53,
+          "unit_price": 15.13,
+          "line_total": 90.78,
+          "batch_lot_no": "59921",
+          "expiry_date": "2031-03-03",
+          "item_reg_no": "Class A Medical"
+        },
+        {
+          "description": "QV Flare Up Cream 100g",
+          "barcode": null,
+          "product_code": "23208855",
+          "item_no": "23208855",
+          "old_code": "138.11604",
+          "qty": 1,
+          "uom": "EA",
+          "list_price": null,
+          "unit_discount": null,
+          "unit_price": null,
+          "line_total": 0,
+          "batch_lot_no": "59921",
+          "expiry_date": "2031-03-03",
+          "item_reg_no": "Class A Medical"
+        },
+        {
+          "description": "QV HAND CREAM 50G (LY)",
+          "barcode": null,
+          "product_code": "23335387",
+          "item_no": "23335387",
+          "old_code": "138.11587",
+          "qty": 6,
+          "uom": "EA",
+          "list_price": 7.19,
+          "unit_discount": 0.65,
+          "unit_price": 6.54,
+          "line_total": 39.24,
+          "batch_lot_no": "CCPN1126929",
+          "expiry_date": "2031-03-30",
+          "item_reg_no": "59869"
+        },
+        {
+          "description": "QV HAND CREAM 50G (LY)",
+          "barcode": null,
+          "product_code": "23335387",
+          "item_no": "23335387",
+          "old_code": "138.11587",
+          "qty": 1,
+          "uom": "EA",
+          "list_price": null,
+          "unit_discount": null,
+          "unit_price": null,
+          "line_total": 0,
+          "batch_lot_no": "CCPN1126929",
+          "expiry_date": "2031-03-30",
+          "item_reg_no": "59869"
+        },
+        {
+          "description": "Tiger Balm White-STD Ointmt19.4g 1's",
+          "barcode": null,
+          "product_code": "21002855",
+          "item_no": "21002855",
+          "old_code": "1920003",
+          "qty": 9,
+          "uom": "EA",
+          "list_price": 3.63,
+          "unit_discount": 0.93,
+          "unit_price": 2.7,
+          "line_total": 24.3,
+          "batch_lot_no": "C260420",
+          "expiry_date": "2030-08-01",
+          "item_reg_no": null
+        },
+        {
+          "description": "Kwan Loong Oil 15ml 1's (May'15)",
+          "barcode": null,
+          "product_code": "21033396",
+          "item_no": "21033396",
+          "old_code": "19221033396",
+          "qty": 6,
+          "uom": "BT",
+          "list_price": 2.14,
+          "unit_discount": 0.0,
+          "unit_price": 2.14,
+          "line_total": 12.84,
+          "batch_lot_no": "S260437",
+          "expiry_date": "2031-05-08",
+          "item_reg_no": null
+        },
+        {
+          "description": "Tiger Balm Warm (S) Plaster 2s",
+          "barcode": null,
+          "product_code": "21275387",
+          "item_no": "21275387",
+          "old_code": "19221275387",
+          "qty": 6,
+          "uom": "EA",
+          "list_price": 2.57,
+          "unit_discount": 0.0,
+          "unit_price": 2.57,
+          "line_total": 15.42,
+          "batch_lot_no": "M265546",
+          "expiry_date": "2030-08-01",
+          "item_reg_no": "NA"
+        }
+      ]
+    },
+    {
+      "supplier": "Wipro Consumer Care Singapore Pte Ltd",
+      "supplier_address": "151 Lorong Chuan, #05-01A, New Tech Park Lobby A, Singapore 556741",
+      "supplier_contact": "Tel: +65 6382 2822 Fax: +65 63823912",
+      "uen": "197901485R",
+      "gst_reg_no": "M200346882",
+      "document_type": "tax_invoice",
+      "invoice_no": "8100074013",
+      "do_no": "3100078561",
+      "po_no": "1100080927",
+      "invoice_date": "2026-12-28",
+      "delivery_date": "2026-12-29",
+      "terms": "60 days",
+      "due_date": "2027-02-26",
+      "salesman": "RICHARD WEE",
+      "customer_no": "500044",
+      "outlet": "Tampines 827 (Ship To: RED003 RED TOMATOES (S) PTE LTD, BLK 827 TAMPINES ST 82 #01-130, SINGAPORE 520827)",
+      "bill_to": "500044 RED TOMATOES (S) PTE LTD, BLK 827 TAMPINES ST 81 #01-130, SINGAPORE 520827",
+      "currency": "SGD",
+      "subtotal": 768.52,
+      "total_before_tax": 768.52,
+      "discount": 0,
+      "gst": 69.17,
+      "gst_rate": "9%",
+      "total_incl_gst": 837.69,
+      "total_qty": 157,
+      "total_items": 44,
+      "status": "unpaid/unconfirmed",
+      "source_files": [
+        "IMG-20261229-WA0078.jpg",
+        "IMG-20261229-WA0081.jpg",
+        "IMG-20261229-WA0084.jpg",
+        "IMG-20261229-WA0087.jpg",
+        "IMG-20261229-WA0090.jpg"
+      ],
+      "received_time": "2026-12-29T04:05:47Z",
+      "received_date": "2026-12-29",
+      "received_at_sgt": "2026-12-29 12:05 SGT",
+      "received_label": "Received / synced 29 Dec 2026, 12:05 PM SGT",
+      "handwritten": "Handwritten 'ok' with circled '9' beside TAX INVOICE on page 1; tick mark on every line across all 5 pages; Red Tomatoes (Singapore) Pte Ltd stamp on every page, signature on pages 1-4.",
+      "flags": [
+        "Ship To address reads BLK 827 TAMPINES ST 82 while Bill To reads BLK 827 TAMPINES ST 81 (same #01-130, Singapore 520827) - street number mismatch on Wipro's invoice, verify/correct with Wipro",
+        "Due date not printed; 2027-02-26 computed as invoice date 28 Dec 2026 + 60 days terms",
+        "Special remarks page 1: DELIVERY BEFORE 4:30PM; delivery date 29 Dec 2026"
+      ],
+      "notes": "Tax invoice, 5 pages (p1 IMG-20261229-WA0078.jpg, p2 WA0081, p3 WA0084, p4 WA0087, p5 WA0090), items 1-44, all PC, discount 0.00 on every line. TOTAL 768.52, DISCOUNT 0, SURCHARGE 0, HANDLING 0.00, GST 9% 69.17, TOTAL (SGD) 837.69. Line totals sum to S$768.52 excl GST. Bank info printed page 5: United Overseas Bank, Paynow/UEN 197901485R (account number on invoice).",
+      "line_items": [
+        {
+          "item_no": 1,
+          "description": "AIKEN MED TALC 300GM BW 75GM",
+          "barcode": "8888202003287",
+          "product_code": "40110300001",
+          "qty": 3,
+          "uom": "PC",
+          "unit_price": 3.24,
+          "discount": 0.0,
+          "line_total": 9.72
+        },
+        {
+          "item_no": 2,
+          "description": "BE B.WATER B5 FOAMY CLEANSER 100G",
+          "barcode": "8888176027265",
+          "product_code": "41060100002",
+          "qty": 3,
+          "uom": "PC",
+          "unit_price": 5.43,
+          "discount": 0.0,
+          "line_total": 16.29
+        },
+        {
+          "item_no": 3,
+          "description": "BE BW PROWHITE NIGHT CRM 50G",
+          "barcode": "8888176034935",
+          "product_code": "41070050004",
+          "qty": 2,
+          "uom": "PC",
+          "unit_price": 17.68,
+          "discount": 0.0,
+          "line_total": 35.36
+        },
+        {
+          "item_no": 4,
+          "description": "BE BW PROWHITE CLEANSER 100G",
+          "barcode": "8888176034911",
+          "product_code": "41070100005",
+          "qty": 2,
+          "uom": "PC",
+          "unit_price": 5.43,
+          "discount": 0.0,
+          "line_total": 10.86
+        },
+        {
+          "item_no": 5,
+          "description": "BE B.GOLD 24K GOLD RADIANCE CLEANSER 30G",
+          "barcode": "8888176026831",
+          "product_code": "41030030001",
+          "qty": 3,
+          "uom": "PC",
+          "unit_price": 1.43,
+          "discount": 0.0,
+          "line_total": 4.29
+        },
+        {
+          "item_no": 6,
+          "description": "BE B.VLIFT RADIANT YOUTH ESS. OIL 40ML",
+          "barcode": "8888176041063",
+          "product_code": "41140040007",
+          "qty": 3,
+          "uom": "PC",
+          "unit_price": 25.28,
+          "discount": 0.0,
+          "line_total": 75.84
+        },
+        {
+          "item_no": 7,
+          "description": "BE B.VLIFT 4V FACE LIFTING CREAM 45G SG",
+          "barcode": "8888176040363",
+          "product_code": "41140045010",
+          "qty": 2,
+          "uom": "PC",
+          "unit_price": 32.2,
+          "discount": 0.0,
+          "line_total": 64.4
+        },
+        {
+          "item_no": 8,
+          "description": "BE B.VLIFT 2X PEPTIDE ESS.TONER 100ML",
+          "barcode": "8888176040899",
+          "product_code": "41140100002",
+          "qty": 1,
+          "uom": "PC",
+          "unit_price": 13.07,
+          "discount": 0.0,
+          "line_total": 13.07
+        },
+        {
+          "item_no": 9,
+          "description": "BE B.VLIFT CLEANSING MILK 200ML",
+          "barcode": "8888176040851",
+          "product_code": "41140200001",
+          "qty": 1,
+          "uom": "PC",
+          "unit_price": 9.63,
+          "discount": 0.0,
+          "line_total": 9.63
+        },
+        {
+          "item_no": 10,
+          "description": "BE B.BN COL CLEANSER 100G",
+          "barcode": "8888176030562",
+          "product_code": "41100100001",
+          "qty": 2,
+          "uom": "PC",
+          "unit_price": 5.43,
+          "discount": 0.0,
+          "line_total": 10.86
+        },
+        {
+          "item_no": 11,
+          "description": "BE B.BN COL SKIN ENHANCER 100ML",
+          "barcode": "8888176030586",
+          "product_code": "41100100003",
+          "qty": 1,
+          "uom": "PC",
+          "unit_price": 16.03,
+          "discount": 0.0,
+          "line_total": 16.03
+        },
+        {
+          "item_no": 12,
+          "description": "CJ BABY H&B WASH DOUBLE MILK 650G+TOY",
+          "barcode": "8888202055088",
+          "product_code": "77520700001",
+          "qty": 3,
+          "uom": "PC",
+          "unit_price": 5.65,
+          "discount": 0.0,
+          "line_total": 16.95
+        },
+        {
+          "item_no": 13,
+          "description": "CJ BABY H&B WASH GROOVY G'BERRY 700G+TOY",
+          "barcode": "8888202055064",
+          "product_code": "77520700002",
+          "qty": 3,
+          "uom": "PC",
+          "unit_price": 5.65,
+          "discount": 0.0,
+          "line_total": 16.95
+        },
+        {
+          "item_no": 14,
+          "description": "ENCH DEO ROLL ON (CHARMING) 50ML",
+          "barcode": "8888202018175",
+          "product_code": "80440050001",
+          "qty": 6,
+          "uom": "PC",
+          "unit_price": 1.98,
+          "discount": 0.0,
+          "line_total": 11.88
+        },
+        {
+          "item_no": 15,
+          "description": "ENCH DEO ROLL ON (ROMANTIC) 50ML",
+          "barcode": "8888202018182",
+          "product_code": "80440050003",
+          "qty": 3,
+          "uom": "PC",
+          "unit_price": 1.98,
+          "discount": 0.0,
+          "line_total": 5.94
+        },
+        {
+          "item_no": 16,
+          "description": "ENCH PERFUMED DEO MIST 75ML-CHARMING",
+          "barcode": "8888202027283",
+          "product_code": "80440075004",
+          "qty": 3,
+          "uom": "PC",
+          "unit_price": 1.92,
+          "discount": 0.0,
+          "line_total": 5.76
+        },
+        {
+          "item_no": 17,
+          "description": "ENCH PERFUMED DEO MIST 75ML-ROMANTIC",
+          "barcode": "8888202027290",
+          "product_code": "80440075005",
+          "qty": 3,
+          "uom": "PC",
+          "unit_price": 1.92,
+          "discount": 0.0,
+          "line_total": 5.76
+        },
+        {
+          "item_no": 18,
+          "description": "ENCH TALC (ROMANTIC) 125GX2 FREE 50G",
+          "barcode": "8888202055842",
+          "product_code": "80440125010",
+          "qty": 2,
+          "uom": "PC",
+          "unit_price": 4.08,
+          "discount": 0.0,
+          "line_total": 8.16
+        },
+        {
+          "item_no": 19,
+          "description": "ENCH TALC (CHARMING) 250GX2 BW 125G",
+          "barcode": "8888202055897",
+          "product_code": "80440250018",
+          "qty": 4,
+          "uom": "PC",
+          "unit_price": 5.61,
+          "discount": 0.0,
+          "line_total": 22.44
+        },
+        {
+          "item_no": 20,
+          "description": "ENCH TALC (ROMANTIC) 250GX2 BW 125G",
+          "barcode": "8888202055880",
+          "product_code": "80440250019",
+          "qty": 3,
+          "uom": "PC",
+          "unit_price": 5.61,
+          "discount": 0.0,
+          "line_total": 16.83
+        },
+        {
+          "item_no": 21,
+          "description": "ES AB PRO & PURIFY CHARCOAL 950ML",
+          "barcode": "8888202072429",
+          "product_code": "20010950002",
+          "qty": 3,
+          "uom": "PC",
+          "unit_price": 3.65,
+          "discount": 0.0,
+          "line_total": 10.95
+        },
+        {
+          "item_no": 22,
+          "description": "ES BEAUTY S/FOAM YUZU & MINT 950G",
+          "barcode": "8888176037622",
+          "product_code": "20020950001",
+          "qty": 4,
+          "uom": "PC",
+          "unit_price": 3.65,
+          "discount": 0.0,
+          "line_total": 14.6
+        },
+        {
+          "item_no": 23,
+          "description": "ES BEAUTY S/FOAM ALOE VERA & VIT E 950G",
+          "barcode": "8888176037608",
+          "product_code": "20020950002",
+          "qty": 9,
+          "uom": "PC",
+          "unit_price": 3.65,
+          "discount": 0.0,
+          "line_total": 32.85
+        },
+        {
+          "item_no": 24,
+          "description": "ES BEAUTY S/FOAM AVOCADO & ARG OIL 950G",
+          "barcode": "8888176037615",
+          "product_code": "20020950003",
+          "qty": 9,
+          "uom": "PC",
+          "unit_price": 3.65,
+          "discount": 0.0,
+          "line_total": 32.85
+        },
+        {
+          "item_no": 25,
+          "description": "ES BEAUTY S/FOAM LIME & LEMONGRASS 950G",
+          "barcode": "8888176037851",
+          "product_code": "20020950004",
+          "qty": 6,
+          "uom": "PC",
+          "unit_price": 3.65,
+          "discount": 0.0,
+          "line_total": 21.9
+        },
+        {
+          "item_no": 26,
+          "description": "ES ORG PURE OLIVE OIL 150ML",
+          "barcode": "8888202026651",
+          "product_code": "20090150001",
+          "qty": 2,
+          "uom": "PC",
+          "unit_price": 3.89,
+          "discount": 0.0,
+          "line_total": 7.78
+        },
+        {
+          "item_no": 27,
+          "description": "ES ORG AVOCADO SHAMPOO 480ML",
+          "barcode": "8888202068675",
+          "product_code": "20150480002",
+          "qty": 2,
+          "uom": "PC",
+          "unit_price": 6.13,
+          "discount": 0.0,
+          "line_total": 12.26
+        },
+        {
+          "item_no": 28,
+          "description": "ES ORG ENERGIZING YUZU SHAMPOO 480ML",
+          "barcode": "8888176039046",
+          "product_code": "20150480010",
+          "qty": 1,
+          "uom": "PC",
+          "unit_price": 6.13,
+          "discount": 0.0,
+          "line_total": 6.13
+        },
+        {
+          "item_no": 29,
+          "description": "GV OLIVE OIL HAIR CREAM 100G",
+          "barcode": "9556589000869",
+          "product_code": "71530100001",
+          "qty": 3,
+          "uom": "PC",
+          "unit_price": 2.21,
+          "discount": 0.0,
+          "line_total": 6.63
+        },
+        {
+          "item_no": 30,
+          "description": "GV PURE OLIVE OIL 150ML",
+          "barcode": "8888176001739",
+          "product_code": "71530150004",
+          "qty": 3,
+          "uom": "PC",
+          "unit_price": 2.61,
+          "discount": 0.0,
+          "line_total": 7.83
+        },
+        {
+          "item_no": 31,
+          "description": "GV 3IN1 FACIAL FOAM 100G",
+          "barcode": "8888176001463",
+          "product_code": "71560100001",
+          "qty": 4,
+          "uom": "PC",
+          "unit_price": 2.28,
+          "discount": 0.0,
+          "line_total": 9.12
+        },
+        {
+          "item_no": 32,
+          "description": "GV W.SPA ENGL S.SCRUB LAV&CM 100ML",
+          "barcode": "8888176036380",
+          "product_code": "71570100001",
+          "qty": 6,
+          "uom": "PC",
+          "unit_price": 1.43,
+          "discount": 0.0,
+          "line_total": 8.58
+        },
+        {
+          "item_no": 33,
+          "description": "GV W.SPA BALI S.SCRUB LG&FGP 100ML",
+          "barcode": "8888176036373",
+          "product_code": "71570100002",
+          "qty": 3,
+          "uom": "PC",
+          "unit_price": 1.43,
+          "discount": 0.0,
+          "line_total": 4.29
+        },
+        {
+          "item_no": 34,
+          "description": "GV GEL HAND SOAP LEMONGRASS 500G",
+          "barcode": "8888176030517",
+          "product_code": "71600500004",
+          "qty": 3,
+          "uom": "PC",
+          "unit_price": 2.14,
+          "discount": 0.0,
+          "line_total": 6.42
+        },
+        {
+          "item_no": 35,
+          "description": "SAFI SHOWER SERAI FROSTY WATERMELON 950G",
+          "barcode": "9555052721980",
+          "product_code": "33090950001",
+          "qty": 9,
+          "uom": "PC",
+          "unit_price": 4.33,
+          "discount": 0.0,
+          "line_total": 38.97
+        },
+        {
+          "item_no": 36,
+          "description": "SAFI SHOWER SERAI LIME SPLASH 950G",
+          "barcode": "9555052719789",
+          "product_code": "33090950002",
+          "qty": 9,
+          "uom": "PC",
+          "unit_price": 4.33,
+          "discount": 0.0,
+          "line_total": 38.97
+        },
+        {
+          "item_no": 37,
+          "description": "SAFI SHOWER SERAI BERRY SMOOTHIE 950G",
+          "barcode": "9555052719819",
+          "product_code": "33090950003",
+          "qty": 9,
+          "uom": "PC",
+          "unit_price": 4.33,
+          "discount": 0.0,
+          "line_total": 38.97
+        },
+        {
+          "item_no": 38,
+          "description": "SAFI SHOWER COOL PROTECT 975G",
+          "barcode": "9555052724547",
+          "product_code": "33080975001",
+          "qty": 4,
+          "uom": "PC",
+          "unit_price": 4.33,
+          "discount": 0.0,
+          "line_total": 17.32
+        },
+        {
+          "item_no": 39,
+          "description": "SAFI SHAYLA CONDITIONER SOFT&SMOOTH160ML",
+          "barcode": "9555052712568",
+          "product_code": "33050160001",
+          "qty": 3,
+          "uom": "PC",
+          "unit_price": 2.86,
+          "discount": 0.0,
+          "line_total": 8.58
+        },
+        {
+          "item_no": 40,
+          "description": "SAFI SHAYLA SHP HAIRFALL CONTROL 640G",
+          "barcode": "8888202071828",
+          "product_code": "33050640002",
+          "qty": 3,
+          "uom": "PC",
+          "unit_price": 5.06,
+          "discount": 0.0,
+          "line_total": 15.18
+        },
+        {
+          "item_no": 41,
+          "description": "SAFI SHAYLA SHP SMOOTH & MANAGEABLE 640G",
+          "barcode": "8888202071842",
+          "product_code": "33050640004",
+          "qty": 3,
+          "uom": "PC",
+          "unit_price": 5.06,
+          "discount": 0.0,
+          "line_total": 15.18
+        },
+        {
+          "item_no": 42,
+          "description": "SAFI YOUTH GOLD DAY CREAM SPF50PA+++ 45G",
+          "barcode": "9555052705034",
+          "product_code": "33060045001",
+          "qty": 1,
+          "uom": "PC",
+          "unit_price": 7.77,
+          "discount": 0.0,
+          "line_total": 7.77
+        },
+        {
+          "item_no": 43,
+          "description": "SAFI YOUTH GOLD NIGHT TREAT CREAM 45G",
+          "barcode": "9555052705041",
+          "product_code": "33060045002",
+          "qty": 2,
+          "uom": "PC",
+          "unit_price": 8.8,
+          "discount": 0.0,
+          "line_total": 17.6
+        },
+        {
+          "item_no": 44,
+          "description": "SAFI YOUTH GOLD WHIPPED FOAM FC 95G",
+          "barcode": "9555052736960",
+          "product_code": "33060095001",
+          "qty": 3,
+          "uom": "PC",
+          "unit_price": 3.59,
+          "discount": 0.0,
+          "line_total": 10.77
+        }
+      ]
+    },
+    {
+      "supplier": "FAIN PTE LTD",
+      "supplier_address": "60 Kaki Bukit Place, #02-02, Eunos Techpark, Singapore 415979",
+      "supplier_contact": "Tel: +65 6844 1623",
+      "uen": "201926108M",
+      "gst_reg_no": "201926108M",
+      "document_type": "tax_invoice",
+      "do_no": null,
+      "po_no": null,
+      "delivery_date": null,
+      "terms": "30 DAYS",
+      "customer_no": "RTTMBS-3",
+      "salesman": "Kaith",
+      "outlet": "Tampines 827 (RED TOMATOES (S) PTE LTD (827) (RTTMBS-3), BLK 827 TAMPINES ST 81 #01-130, SINGAPORE 520827, Attn: MS. SALLY, Tel: +65 67898739)",
+      "bill_to": "RED TOMATOES (S) PTE LTD (827) (RTTMBS-3), BLK 827 TAMPINES ST 81 #01-130, SINGAPORE 520827, Attn: MS. SALLY, Tel: +65 67898739",
+      "currency": "SGD",
+      "discount": 0,
+      "status": "unpaid/unconfirmed",
+      "received_date": "2026-12-29",
+      "received_at_sgt": "2026-12-29 12:17 SGT",
+      "received_label": "Received / synced 29 Dec 2026, 12:17 PM SGT",
+      "invoice_no": "FI2604976",
+      "invoice_date": "2026-12-30",
+      "due_date": "2027-01-29",
+      "subtotal": 636.99,
+      "total_before_tax": 636.99,
+      "gst": 57.33,
+      "gst_rate": "9%",
+      "total_incl_gst": 694.32,
+      "total_qty": 162,
+      "total_items": 41,
+      "source_files": [
+        "IMG-20261229-WA0107.jpg",
+        "IMG-20261229-WA0104.jpg",
+        "IMG-20261229-WA0101.jpg"
+      ],
+      "received_time": "2026-12-29T04:17:16Z",
+      "handwritten": "Tick mark beside qty on every line across all 3 pages; Red Tomatoes (Singapore) Pte Ltd stamp and signature on every page.",
+      "flags": [
+        "Invoice Date 30/12/2026 is after printed date 29/12/2026 09:02 am and after goods were received/stamped and photographed 29 Dec - future-dated invoice, verify date; due date 2027-01-29 computed as invoice date + 30 days terms (not printed)",
+        "Lines 16 and 18: Batiste Dry Shampoo Blush/Fresh 1 pc each at S$3.75 with full S$3.75 discount, total S$0.00 - appears free/bonus stock (buy 5 get 1 free each), included in total qty; verify before stock-in",
+        "Cust Po No and Our D/O No blank; Delivery Date blank"
+      ],
+      "notes": "Tax invoice, 3 pages (p1 IMG-20261229-WA0107.jpg items 1-18, p2 WA0104 items 19-36, p3 WA0101 items 37-41). SUB-TOTAL (EXCL GST) 636.99, DISCOUNT 0.00%/0.000, 9% GST 57.33, GRAND TOTAL (SGD) 694.32. Amount in words: SIX HUNDRED NINETY-FOUR DOLLARS AND THIRTY-TWO CENTS ONLY. Printed by Kaith 29/12/2026 09:02 am. Bank info printed page 3: DBS BANK, Account Name FAIN PTE LTD (account number on invoice). Goods sold are not returnable.",
+      "line_items": [
+        {
+          "item_no": 1,
+          "description": "Loreal Glycolic Bright Glowing Day Cream 50ml (P)(1x12)",
+          "barcode": "8994993016525",
+          "product_code": "8994993016525",
+          "qty": 2,
+          "uom": "PC",
+          "unit_price": 11.0,
+          "discount": null,
+          "line_total": 22.0
+        },
+        {
+          "item_no": 2,
+          "description": "Neutrogena Shower & Bath Gel Rainbath Gold 32Oz/ 946ml (1x12)",
+          "barcode": "070501011300",
+          "product_code": "070501011300",
+          "qty": 3,
+          "uom": "PC",
+          "unit_price": 12.0,
+          "discount": null,
+          "line_total": 36.0
+        },
+        {
+          "item_no": 3,
+          "description": "Sensodyne Toothbrush Sensitive Soft 2's (12x12) (IND)",
+          "barcode": "8992695911384",
+          "product_code": "8992695911384",
+          "qty": 12,
+          "uom": "PC",
+          "unit_price": 2.4,
+          "discount": null,
+          "line_total": 28.8
+        },
+        {
+          "item_no": 4,
+          "description": "Oral B Toothbrush Ultrathin Black Tea Extra Soft 3's (16x6)",
+          "barcode": "4902430678278",
+          "product_code": "4902430678278",
+          "qty": 6,
+          "uom": "PC",
+          "unit_price": 4.4,
+          "discount": null,
+          "line_total": 26.4
+        },
+        {
+          "item_no": 5,
+          "description": "Systema Toothbrush Standard Soft (Compact) 1's (6x8)",
+          "barcode": "8850002015005",
+          "product_code": "8850002015005",
+          "qty": 6,
+          "uom": "PC",
+          "unit_price": 1.25,
+          "discount": null,
+          "line_total": 7.5
+        },
+        {
+          "item_no": 6,
+          "description": "Colgate Kids Toothbrush Minions 5-9 YO 1s (1x12)",
+          "barcode": "4892368662596",
+          "product_code": "4892368662596",
+          "qty": 12,
+          "uom": "PC",
+          "unit_price": 1.35,
+          "discount": null,
+          "line_total": 16.2
+        },
+        {
+          "item_no": 7,
+          "description": "Colgate Toothbrush Twister Soft 5s (1x12)",
+          "barcode": "9556031089626",
+          "product_code": "9556031089626",
+          "qty": 6,
+          "uom": "PC",
+          "unit_price": 4.1,
+          "discount": null,
+          "line_total": 24.6
+        },
+        {
+          "item_no": 8,
+          "description": "Kao Pipe & Sink Declogger Cleaner 500g (1x12)",
+          "barcode": "4901301511096",
+          "product_code": "4901301511096",
+          "qty": 3,
+          "uom": "PC",
+          "unit_price": 4.25,
+          "discount": null,
+          "line_total": 12.75
+        },
+        {
+          "item_no": 9,
+          "description": "Rejoice Shampoo Anti Dandruff 3in1 70ml (IND)(1x48)",
+          "barcode": "4902430429399",
+          "product_code": "4902430429399",
+          "qty": 3,
+          "uom": "PC",
+          "unit_price": 1.1,
+          "discount": null,
+          "line_total": 3.3
+        },
+        {
+          "item_no": 10,
+          "description": "Loreal Elvive Shampoo Fall Resist 3x Anti-Hairfall 80ml (1x36)",
+          "barcode": "8901526102310",
+          "product_code": "8901526102310",
+          "qty": 3,
+          "uom": "PC",
+          "unit_price": 1.45,
+          "discount": null,
+          "line_total": 4.35
+        },
+        {
+          "item_no": 11,
+          "description": "Loreal Elvive Shampoo Total Repair 70ml (1x36)",
+          "barcode": "8901526102501",
+          "product_code": "8901526102501",
+          "qty": 3,
+          "uom": "PC",
+          "unit_price": 1.45,
+          "discount": null,
+          "line_total": 4.35
+        },
+        {
+          "item_no": 12,
+          "description": "Loreal Elvive Shampoo Color Protect 80ml (1x36)",
+          "barcode": "8901526102518",
+          "product_code": "8901526102518",
+          "qty": 3,
+          "uom": "PC",
+          "unit_price": 1.45,
+          "discount": null,
+          "line_total": 4.35
+        },
+        {
+          "item_no": 13,
+          "description": "Loreal Elvive Conditioner Fall Resist 3x Anti-Hairfall 70ml (1x36)",
+          "barcode": "8901526103218",
+          "product_code": "8901526103218",
+          "qty": 3,
+          "uom": "PC",
+          "unit_price": 1.65,
+          "discount": null,
+          "line_total": 4.95
+        },
+        {
+          "item_no": 14,
+          "description": "Loreal Elvive Conditioner Total Repair 70ml (1x36)",
+          "barcode": "8901526103225",
+          "product_code": "8901526103225",
+          "qty": 3,
+          "uom": "PC",
+          "unit_price": 1.65,
+          "discount": null,
+          "line_total": 4.95
+        },
+        {
+          "item_no": 15,
+          "description": "Batiste Dry Shampoo Blush 200ml (1x6)",
+          "barcode": "5010724527375",
+          "product_code": "5010724527375",
+          "qty": 5,
+          "uom": "PC",
+          "unit_price": 3.75,
+          "discount": null,
+          "line_total": 18.75
+        },
+        {
+          "item_no": 16,
+          "description": "Batiste Dry Shampoo Blush 200ml (1x6)",
+          "barcode": "5010724527375",
+          "product_code": "5010724527375",
+          "qty": 1,
+          "uom": "PC",
+          "unit_price": 3.75,
+          "discount": 3.75,
+          "line_total": 0.0
+        },
+        {
+          "item_no": 17,
+          "description": "Batiste Dry Shampoo Fresh 200ml (1x6)",
+          "barcode": "5010724527450",
+          "product_code": "5010724527450",
+          "qty": 5,
+          "uom": "PC",
+          "unit_price": 3.75,
+          "discount": null,
+          "line_total": 18.75
+        },
+        {
+          "item_no": 18,
+          "description": "Batiste Dry Shampoo Fresh 200ml (1x6)",
+          "barcode": "5010724527450",
+          "product_code": "5010724527450",
+          "qty": 1,
+          "uom": "PC",
+          "unit_price": 3.75,
+          "discount": 3.75,
+          "line_total": 0.0
+        },
+        {
+          "item_no": 19,
+          "description": "Vaseline Body Lotion Daily Brightening 600ml (1x12)",
+          "barcode": "8901030841125",
+          "product_code": "8901030841125",
+          "qty": 3,
+          "uom": "PC",
+          "unit_price": 4.05,
+          "discount": null,
+          "line_total": 12.15
+        },
+        {
+          "item_no": 20,
+          "description": "Cetaphil Hydrating Foaming Cream Cleanser 473ml (1x12)",
+          "barcode": "3499320014809",
+          "product_code": "3499320014809",
+          "qty": 3,
+          "uom": "PC",
+          "unit_price": 10.6,
+          "discount": null,
+          "line_total": 31.8
+        },
+        {
+          "item_no": 21,
+          "description": "Cetaphil Baby Gentle Wash & Shp 230ml (1x8)",
+          "barcode": "9318637043293",
+          "product_code": "9318637043293",
+          "qty": 3,
+          "uom": "PC",
+          "unit_price": 7.0,
+          "discount": null,
+          "line_total": 21.0
+        },
+        {
+          "item_no": 22,
+          "description": "Mustela Gentle Cleansing Gel 750ml(1x12)*",
+          "barcode": "3504105035471",
+          "product_code": "3504105035471",
+          "qty": 2,
+          "uom": "PC",
+          "unit_price": 13.5,
+          "discount": null,
+          "line_total": 27.0
+        },
+        {
+          "item_no": 23,
+          "description": "Glade Air Freshener Auto Spray Refill Berries 225ml (1x12)",
+          "barcode": "8850175010401",
+          "product_code": "8850175010401",
+          "qty": 6,
+          "uom": "PC",
+          "unit_price": 3.02,
+          "discount": null,
+          "line_total": 18.12
+        },
+        {
+          "item_no": 24,
+          "description": "Glade Air Freshener Auto Spray Refill Lavender 225ml (1x12)",
+          "barcode": "8850175010418",
+          "product_code": "8850175010418",
+          "qty": 6,
+          "uom": "PC",
+          "unit_price": 3.02,
+          "discount": null,
+          "line_total": 18.12
+        },
+        {
+          "item_no": 25,
+          "description": "Glade Air Freshener Auto Spray Refill Peony & Berry 225ml (1x12)",
+          "barcode": "8992779007200",
+          "product_code": "8992779007200",
+          "qty": 6,
+          "uom": "PC",
+          "unit_price": 3.02,
+          "discount": null,
+          "line_total": 18.12
+        },
+        {
+          "item_no": 26,
+          "description": "Nivea Body Serum Extra White Care & Protect SPF15 180ml(1x24)",
+          "barcode": "4005808713257",
+          "product_code": "4005808713257",
+          "qty": 3,
+          "uom": "PC",
+          "unit_price": 2.4,
+          "discount": null,
+          "line_total": 7.2
+        },
+        {
+          "item_no": 27,
+          "description": "Esen Laundry Capsules All in One Fruity Fresh 12g X 72's (1x6)",
+          "barcode": "6970625064128",
+          "product_code": "6970625064128",
+          "qty": 6,
+          "uom": "PC",
+          "unit_price": 8.6,
+          "discount": null,
+          "line_total": 51.6
+        },
+        {
+          "item_no": 28,
+          "description": "Gillette Disposable Razor Simply Venus (3 Blades) 2s (12x12)",
+          "barcode": "4902430792851",
+          "product_code": "4902430792851",
+          "qty": 3,
+          "uom": "PC",
+          "unit_price": 1.98,
+          "discount": null,
+          "line_total": 5.94
+        },
+        {
+          "item_no": 29,
+          "description": "Liese Hair Color Creamy Bubble Dark Chocolate (1x24)",
+          "barcode": "4901301370488",
+          "product_code": "4901301370488",
+          "qty": 3,
+          "uom": "PC",
+          "unit_price": 10.5,
+          "discount": null,
+          "line_total": 31.5
+        },
+        {
+          "item_no": 30,
+          "description": "Liese Hair Color Creamy Bubble Chiffon Brown (1x24)",
+          "barcode": "4901301407788",
+          "product_code": "4901301407788",
+          "qty": 3,
+          "uom": "PC",
+          "unit_price": 10.5,
+          "discount": null,
+          "line_total": 31.5
+        },
+        {
+          "item_no": 31,
+          "description": "Liese Hair Color Creamy Bubble Milk Tea Brown (1x24)",
+          "barcode": "4901301370518",
+          "product_code": "4901301370518",
+          "qty": 3,
+          "uom": "PC",
+          "unit_price": 10.5,
+          "discount": null,
+          "line_total": 31.5
+        },
+        {
+          "item_no": 32,
+          "description": "Dettol Wet Wipes Antiseptic Original 10's (1x40)",
+          "barcode": "8993560027537",
+          "product_code": "8993560027537",
+          "qty": 3,
+          "uom": "PACK",
+          "unit_price": 0.96,
+          "discount": null,
+          "line_total": 2.88
+        },
+        {
+          "item_no": 33,
+          "description": "Dettol Wet Wipes Antiseptic Sensitive Floral Fragrance 10's (1x40)",
+          "barcode": "8993560027629",
+          "product_code": "8993560027629",
+          "qty": 3,
+          "uom": "PACK",
+          "unit_price": 0.96,
+          "discount": null,
+          "line_total": 2.88
+        },
+        {
+          "item_no": 34,
+          "description": "Drypers Baby Head to Toe Wash Avocado 650ml (1x12)",
+          "barcode": "9557327029449",
+          "product_code": "9557327029449",
+          "qty": 3,
+          "uom": "PC",
+          "unit_price": 3.05,
+          "discount": null,
+          "line_total": 9.15
+        },
+        {
+          "item_no": 35,
+          "description": "Drypers Baby Head to Toe Wash Fruit 650ml (1x12)",
+          "barcode": "9557327029470",
+          "product_code": "9557327029470",
+          "qty": 3,
+          "uom": "PC",
+          "unit_price": 3.05,
+          "discount": null,
+          "line_total": 9.15
+        },
+        {
+          "item_no": 36,
+          "description": "Bzu Bzu Kids Shampoo Silky Soft 600ml (P)(1x12)",
+          "barcode": "9551003520145",
+          "product_code": "9551003520145",
+          "qty": 3,
+          "uom": "PC",
+          "unit_price": 6.95,
+          "discount": null,
+          "line_total": 20.85
+        },
+        {
+          "item_no": 37,
+          "description": "Kodomo Mouthwash Kids 0% Alcohol Fruit Cool Mint (YO 6+) 250ml (3x8)",
+          "barcode": "8850002034679",
+          "product_code": "8850002034679",
+          "qty": 3,
+          "uom": "PC",
+          "unit_price": 2.25,
+          "discount": null,
+          "line_total": 6.75
+        },
+        {
+          "item_no": 38,
+          "description": "Kodomo Mouthwash Kids 0% Alcohol Kids Orange (YO 6+) 250ml (3x8)",
+          "barcode": "8850002029972",
+          "product_code": "8850002029972",
+          "qty": 3,
+          "uom": "PC",
+          "unit_price": 2.25,
+          "discount": null,
+          "line_total": 6.75
+        },
+        {
+          "item_no": 39,
+          "description": "Kodomo Mouthwash Kids 0% Alcohol Strawberry (YO 6+) 250ml (3x8)",
+          "barcode": "8850002029934",
+          "product_code": "8850002029934",
+          "qty": 3,
+          "uom": "PC",
+          "unit_price": 2.25,
+          "discount": null,
+          "line_total": 6.75
+        },
+        {
+          "item_no": 40,
+          "description": "Neutrogena Moisturizer Hydro Boost Water Gel 50g(6x2)(SG)",
+          "barcode": "4891080614470",
+          "product_code": "4891080614470",
+          "qty": 2,
+          "uom": "PC",
+          "unit_price": 8.65,
+          "discount": null,
+          "line_total": 17.3
+        },
+        {
+          "item_no": 41,
+          "description": "Dettol Handsoap Sensitive Refill With Cap 675ml (INDIA) (1x16)",
+          "barcode": "8901396389699",
+          "product_code": "8901396389699",
+          "qty": 6,
+          "uom": "PC",
+          "unit_price": 1.83,
+          "discount": null,
+          "line_total": 10.98
+        }
+      ]
+    },
+    {
+      "supplier": "FAIN PTE LTD",
+      "supplier_address": "60 Kaki Bukit Place, #02-02, Eunos Techpark, Singapore 415979",
+      "supplier_contact": "Tel: +65 6844 1623",
+      "uen": "201926108M",
+      "gst_reg_no": "201926108M",
+      "document_type": "tax_invoice",
+      "do_no": null,
+      "po_no": null,
+      "delivery_date": null,
+      "terms": "30 DAYS",
+      "customer_no": "RTTMBS-3",
+      "salesman": "Kaith",
+      "outlet": "Tampines 827 (RED TOMATOES (S) PTE LTD (827) (RTTMBS-3), BLK 827 TAMPINES ST 81 #01-130, SINGAPORE 520827, Attn: MS. SALLY, Tel: +65 67898739)",
+      "bill_to": "RED TOMATOES (S) PTE LTD (827) (RTTMBS-3), BLK 827 TAMPINES ST 81 #01-130, SINGAPORE 520827, Attn: MS. SALLY, Tel: +65 67898739",
+      "currency": "SGD",
+      "discount": 0,
+      "status": "unpaid/unconfirmed",
+      "received_date": "2026-12-29",
+      "received_at_sgt": "2026-12-29 12:17 SGT",
+      "received_label": "Received / synced 29 Dec 2026, 12:17 PM SGT",
+      "invoice_no": "FI2604977",
+      "invoice_date": "2026-12-29",
+      "due_date": "2027-01-28",
+      "subtotal": 17.88,
+      "total_before_tax": 17.88,
+      "gst": 1.61,
+      "gst_rate": "9%",
+      "total_incl_gst": 19.49,
+      "total_qty": 12,
+      "total_items": 1,
+      "source_files": [
+        "IMG-20261229-WA0110.jpg"
+      ],
+      "received_time": "2026-12-29T04:17:26Z",
+      "handwritten": "Red Tomatoes (Singapore) Pte Ltd stamp and signature in Received By / Customer Stamp box; faint tick below line item.",
+      "flags": [
+        "Due date not printed; 2027-01-28 computed as invoice date 29 Dec 2026 + 30 days terms",
+        "Cust Po No and Our D/O No blank; Delivery Date blank"
+      ],
+      "notes": "Tax invoice, 1 page (IMG-20261229-WA0110.jpg). SUB-TOTAL (EXCL GST) 17.88, DISCOUNT 0.00%/0.000, 9% GST 1.61, GRAND TOTAL (SGD) 19.49. Amount in words: NINETEEN DOLLARS AND FORTY-NINE CENTS ONLY. Printed by Kaith 29/12/2026 09:47 am. Bank info printed: DBS BANK, Account Name FAIN PTE LTD (account number on invoice).",
+      "line_items": [
+        {
+          "item_no": 1,
+          "description": "Colgate Toothpaste Max Fresh Cool Mint 160g (12x6)",
+          "barcode": "4892368644455",
+          "product_code": "4892368644455",
+          "qty": 12,
+          "uom": "PC",
+          "unit_price": 1.49,
+          "discount": null,
+          "line_total": 17.88
+        }
+      ]
+    },
+    {
+      "supplier": "FAIN PTE LTD",
+      "supplier_address": "60 Kaki Bukit Place, #02-02, Eunos Techpark, Singapore 415979",
+      "supplier_contact": "Tel: +65 6844 1623",
+      "uen": "201926108M",
+      "gst_reg_no": "201926108M",
+      "document_type": "tax_invoice",
+      "do_no": null,
+      "po_no": null,
+      "delivery_date": null,
+      "terms": "30 DAYS",
+      "customer_no": "RTTMBS-3",
+      "salesman": "Kaith",
+      "outlet": "Tampines 201 delivery / 827 billing (Bill to RED TOMATOES (S) PTE LTD (827) (RTTMBS-3), BLK 827 TAMPINES ST 81 #01-130, SINGAPORE 520827; Delivery to RED TOMATOES (S) PTE LTD (827) (RTTMBS-3), Blk 201E Tampines, Attn MS. SALLY, Tel +65 67898739)",
+      "bill_to": "RED TOMATOES (S) PTE LTD (827) (RTTMBS-3), BLK 827 TAMPINES ST 81 #01-130, SINGAPORE 520827, Attn: MS. SALLY, Tel: +65 67898739",
+      "currency": "SGD",
+      "discount": 0,
+      "status": "unpaid/unconfirmed",
+      "received_time": "2026-12-29T04:50:42Z",
+      "received_date": "2026-12-29",
+      "received_at_sgt": "2026-12-29 12:50 SGT",
+      "received_label": "Received / synced 29 Dec 2026, 12:50 PM SGT",
+      "invoice_no": "FI2604975",
+      "invoice_date": "2026-12-30",
+      "due_date": "2027-01-29",
+      "subtotal": 496.49,
+      "total_before_tax": 496.49,
+      "gst": 44.68,
+      "gst_rate": "9%",
+      "total_incl_gst": 541.17,
+      "total_qty": 165,
+      "total_items": 26,
+      "source_files": [
+        "IMG-20261229-WA0117.jpg",
+        "IMG-20261229-WA0120.jpg"
+      ],
+      "handwritten": "Tick mark beside barcode/qty on every line on both pages; Red Tomatoes stamp/signature and FAIN stamp on page 2.",
+      "flags": [
+        "Invoice Date 30/12/2026 is future-dated: printed by Kaith 29/12/2026 08:58 am and goods received/photographed 29 Dec; verify date. Due date 2027-01-29 computed as invoice date + 30 days terms (not printed)",
+        "Outlet mismatch to verify: Bill To / customer code is 827 (RTTMBS-3, Blk 827) but Delivery To is Blk 201E Tampines - confirm which outlet received the goods / should bear the cost",
+        "Cust Po No and Our D/O No blank; Delivery Date blank"
+      ],
+      "notes": "Tax invoice, 2 pages (p1 IMG-20261229-WA0117.jpg items 1-18, p2 WA0120 items 19-26). SUB-TOTAL (EXCL GST) 496.49, DISCOUNT 0.00%/0.000, 9% GST 44.68, GRAND TOTAL (SGD) 541.17. Amount in words: FIVE HUNDRED FORTY-ONE DOLLARS AND SEVENTEEN CENTS ONLY. Bank info printed page 2: DBS BANK, Account Name FAIN PTE LTD (account number on invoice). Goods sold are not returnable.",
+      "line_items": [
+        {
+          "item_no": 1,
+          "description": "Sensodyne Toothbrush Sensitive Soft 2's (12x12) (IND)",
+          "barcode": "8992695911384",
+          "product_code": "8992695911384",
+          "qty": 12,
+          "uom": "PC",
+          "unit_price": 2.4,
+          "discount": null,
+          "line_total": 28.8
+        },
+        {
+          "item_no": 2,
+          "description": "Cetaphil Baby Shampoo 200ml(1X8)",
+          "barcode": "9318637043330",
+          "product_code": "9318637043330",
+          "qty": 3,
+          "uom": "PC",
+          "unit_price": 7.0,
+          "discount": null,
+          "line_total": 21.0
+        },
+        {
+          "item_no": 3,
+          "description": "Systema Toothbrush Super Soft (Compact) 1's (6x8)",
+          "barcode": "8850002014985",
+          "product_code": "8850002014985",
+          "qty": 12,
+          "uom": "PC",
+          "unit_price": 1.25,
+          "discount": null,
+          "line_total": 15.0
+        },
+        {
+          "item_no": 4,
+          "description": "Systema Toothbrush Super Soft (Original) 1's (6x8)",
+          "barcode": "8850002012363",
+          "product_code": "8850002012363",
+          "qty": 12,
+          "uom": "PC",
+          "unit_price": 1.25,
+          "discount": null,
+          "line_total": 15.0
+        },
+        {
+          "item_no": 5,
+          "description": "Systema Toothbrush Super Soft (XL Size ) 1's (6x8)",
+          "barcode": "8850002013445",
+          "product_code": "8850002013445",
+          "qty": 12,
+          "uom": "PC",
+          "unit_price": 1.25,
+          "discount": null,
+          "line_total": 15.0
+        },
+        {
+          "item_no": 6,
+          "description": "Simple Facial Wipes Micellar 25s(UK)(1x6)",
+          "barcode": "8712561909778",
+          "product_code": "8712561909778",
+          "qty": 6,
+          "uom": "PC",
+          "unit_price": 2.8,
+          "discount": null,
+          "line_total": 16.8
+        },
+        {
+          "item_no": 7,
+          "description": "Kodomo Mouthwash Kids O% Alcohol Kids Orange (YO 6+) 250ml (3x8)",
+          "barcode": "8850002029972",
+          "product_code": "8850002029972",
+          "qty": 3,
+          "uom": "PC",
+          "unit_price": 2.25,
+          "discount": null,
+          "line_total": 6.75
+        },
+        {
+          "item_no": 8,
+          "description": "Oral B Toothbrush Complete Easy Clean Herbal Soft 40 3'S(SG) (6x16)",
+          "barcode": "4902430906487",
+          "product_code": "4902430906487",
+          "qty": 12,
+          "uom": "PC",
+          "unit_price": 1.92,
+          "discount": null,
+          "line_total": 23.04
+        },
+        {
+          "item_no": 9,
+          "description": "Mustela Gentle Cleansing Gel 750ml(1x12)*",
+          "barcode": "3504105035471",
+          "product_code": "3504105035471",
+          "qty": 3,
+          "uom": "PC",
+          "unit_price": 13.5,
+          "discount": null,
+          "line_total": 40.5
+        },
+        {
+          "item_no": 10,
+          "description": "Mustela Hydrabebe Face Cream Visage 40ml(1x48)*",
+          "barcode": "3504105035969",
+          "product_code": "3504105035969",
+          "qty": 3,
+          "uom": "PC",
+          "unit_price": 6.3,
+          "discount": null,
+          "line_total": 18.9
+        },
+        {
+          "item_no": 11,
+          "description": "Neutrogena Shower & Bath Gel Rainbath Gold 32Oz/ 946ml (1x12)",
+          "barcode": "070501011300",
+          "product_code": "070501011300",
+          "qty": 3,
+          "uom": "PC",
+          "unit_price": 12.0,
+          "discount": null,
+          "line_total": 36.0
+        },
+        {
+          "item_no": 12,
+          "description": "Biore Pore Pack Black Women 10's (1x36)",
+          "barcode": "4901301210494",
+          "product_code": "4901301210494",
+          "qty": 3,
+          "uom": "PC",
+          "unit_price": 3.25,
+          "discount": null,
+          "line_total": 9.75
+        },
+        {
+          "item_no": 13,
+          "description": "Biore Men Deep Cleanse Exfoliating Scrub With B&W Beads 130g (1x12)",
+          "barcode": "4901301218384",
+          "product_code": "4901301218384",
+          "qty": 6,
+          "uom": "PC",
+          "unit_price": 5.85,
+          "discount": null,
+          "line_total": 35.1
+        },
+        {
+          "item_no": 14,
+          "description": "Bzu Bzu Kids Shampoo Silky Soft 600ml (P)(1x12)",
+          "barcode": "9551003520145",
+          "product_code": "9551003520145",
+          "qty": 6,
+          "uom": "PC",
+          "unit_price": 6.95,
+          "discount": null,
+          "line_total": 41.7
+        },
+        {
+          "item_no": 15,
+          "description": "Drypers Baby Head to Toe Wash Fruit 650ml (1x12)",
+          "barcode": "9557327029470",
+          "product_code": "9557327029470",
+          "qty": 3,
+          "uom": "PC",
+          "unit_price": 3.05,
+          "discount": null,
+          "line_total": 9.15
+        },
+        {
+          "item_no": 16,
+          "description": "Nivea Roll On Men Dry Impact 50ml (1x24)",
+          "barcode": "8999777007270",
+          "product_code": "8999777007270",
+          "qty": 12,
+          "uom": "PC",
+          "unit_price": 1.35,
+          "discount": null,
+          "line_total": 16.2
+        },
+        {
+          "item_no": 17,
+          "description": "Veet Hair Removal Cream Normal 100ml (SG) (1x6)",
+          "barcode": "5011417539873",
+          "product_code": "5011417539873",
+          "qty": 6,
+          "uom": "PC",
+          "unit_price": 2.55,
+          "discount": null,
+          "line_total": 15.3
+        },
+        {
+          "item_no": 18,
+          "description": "Cetaphil Moisturising Cream 550g (3x4)",
+          "barcode": "3499320013024",
+          "product_code": "3499320013024",
+          "qty": 3,
+          "uom": "PC",
+          "unit_price": 16.85,
+          "discount": null,
+          "line_total": 50.55
+        },
+        {
+          "item_no": 19,
+          "description": "Kodomo Toothpaste Ultra Shield Grape 65g (6x6)",
+          "barcode": "8850002015302",
+          "product_code": "8850002015302",
+          "qty": 12,
+          "uom": "PC",
+          "unit_price": 1.5,
+          "discount": null,
+          "line_total": 18.0
+        },
+        {
+          "item_no": 20,
+          "description": "Kodomo Toothpaste Ultra Shield Strawberry 65g (6x6)",
+          "barcode": "8850002015265",
+          "product_code": "8850002015265",
+          "qty": 6,
+          "uom": "PC",
+          "unit_price": 1.5,
+          "discount": null,
+          "line_total": 9.0
+        },
+        {
+          "item_no": 21,
+          "description": "Neutrogena Moisturizer Hydro Boost Water Gel 50g(6x2)(SG)",
+          "barcode": "4891080614470",
+          "product_code": "4891080614470",
+          "qty": 2,
+          "uom": "PC",
+          "unit_price": 8.65,
+          "discount": null,
+          "line_total": 17.3
+        },
+        {
+          "item_no": 22,
+          "description": "Loreal Elvive Conditioner Total Repair 70ml (1x36)",
+          "barcode": "8901526103225",
+          "product_code": "8901526103225",
+          "qty": 6,
+          "uom": "PC",
+          "unit_price": 1.65,
+          "discount": null,
+          "line_total": 9.9
+        },
+        {
+          "item_no": 23,
+          "description": "Loreal Elvive Conditioner Fall Resist 3x Anti-Hairfall 70ml (1x36)",
+          "barcode": "8901526103218",
+          "product_code": "8901526103218",
+          "qty": 1,
+          "uom": "PC",
+          "unit_price": 1.65,
+          "discount": null,
+          "line_total": 1.65
+        },
+        {
+          "item_no": 24,
+          "description": "Loreal Elvive Shampoo Color Protect 80ml (1x36)",
+          "barcode": "8901526102518",
+          "product_code": "8901526102518",
+          "qty": 6,
+          "uom": "PC",
+          "unit_price": 1.45,
+          "discount": null,
+          "line_total": 8.7
+        },
+        {
+          "item_no": 25,
+          "description": "Loreal Elvive Shampoo Fall Resist 3x Anti-Hairfall 80ml (1x36)",
+          "barcode": "8901526102310",
+          "product_code": "8901526102310",
+          "qty": 6,
+          "uom": "PC",
+          "unit_price": 1.45,
+          "discount": null,
+          "line_total": 8.7
+        },
+        {
+          "item_no": 26,
+          "description": "Loreal Elvive Shampoo Total Repair 70ml (1x36)",
+          "barcode": "8901526102501",
+          "product_code": "8901526102501",
+          "qty": 6,
+          "uom": "PC",
+          "unit_price": 1.45,
+          "discount": null,
+          "line_total": 8.7
+        }
+      ]
+    },
+    {
+      "supplier": "VENTREE SINGAPORE PTE LTD",
+      "supplier_address": "50 Gambas Crescent #10-46, Proxima@Gambas Singapore 757022",
+      "supplier_contact": "Tel (65) 6346 6613 (Hunting) Fax (65) 6345 6307 Email ventree@singnet.com.sg",
+      "uen": "200308417G",
+      "gst_reg_no": "200308417G",
+      "uen_gst": "ROC No 200308417G GST No 200308417G",
+      "document_type": "invoice",
+      "terms": "Due on invoice date (printed Invoice Due Date 29 Dec 2026)",
+      "customer_no": "C-RE003TM201",
+      "reference": "201",
+      "outlet": "Tampines 201 (delivery BLK 201E Tampiness St 23, #01-92, Singapore 527201; billing Blk 720, #01-4104, Ang Mo Kio Town Central, Singapore 560720 - old AMK billing address; Customer C-RE003TM201, Reference 201, Attn SALLY)",
+      "bill_to": "Red Tomatoes (Singapore) Pte Ltd (C-RE003TM201), Attention SALLY, Blk 720, #01-4104, Ang Mo Kio Town Central, Singapore 560720, SINGAPORE",
+      "currency": "SGD",
+      "status": "unpaid/unconfirmed",
+      "received_time": "2026-12-29T04:50:54Z",
+      "received_date": "2026-12-29",
+      "received_at_sgt": "2026-12-29 12:50 SGT",
+      "received_label": "Received / synced 29 Dec 2026, 12:50 PM SGT",
+      "invoice_no": "INV-3673",
+      "invoice_date": "2026-12-29",
+      "due_date": "2026-12-29",
+      "subtotal": 739.68,
+      "total_before_tax": 739.68,
+      "gst": 66.62,
+      "gst_rate": "9%",
+      "total_incl_gst": 806.3,
+      "total_qty": 131,
+      "total_items": 39,
+      "source_files": [
+        "IMG-20261229-WA0123.jpg",
+        "IMG-20261229-WA0126.jpg",
+        "IMG-20261229-WA0130.jpg"
+      ],
+      "handwritten": "Tick beside item code on every line across all 3 pages; Ventree authorised signature/stamp and Red Tomatoes company chop/signature on each page.",
+      "flags": [
+        "DUE TODAY 29 Dec 2026 (printed Invoice Due Date same as invoice date) - verify whether already paid on delivery / COD, do not double-pay",
+        "Billing address is old AMK Blk 720; delivery to Tampines 201",
+        "Line 'BC) K-Feel Color 60ml -#123 Light Gold - Foc' qty 2 is charged S$9.54 despite Foc label, plus a separate qty 1 Foc line at S$0.00 - verify before paying (payable would be ~S$795.91 incl GST if the 2 pcs were meant to be free)",
+        "BBC Aloevera Pure Pack 120ml barcode partly obscured by hole punch in photo (visible 8...9471816118) - recorded as null, verify from goods",
+        "Multiple Foc/tester lines at S$0.00 included in total qty; verify stock-in"
+      ],
+      "notes": "Invoice, 3 pages (p1 IMG-20261229-WA0123.jpg 15 lines, p2 WA0126 16 lines, p3 WA0130 8 lines). Item Code column is barcode-length code, recorded as barcode/product_code. Line amounts ex-GST after 50% discount (Tax 9% column). Subtotal (aft. Disc.) 739.68, Total Local supply of goods and services 9% 66.62, Total SGD 806.30, Less Amount Credited SGD 0.00, Amount Due SGD 806.30. PayNow QR / UEN 200308417G printed; bank DBS (account number on invoice). Goods sold are not returnable.",
+      "line_items": [
+        {
+          "description": "AT) Magic Cover Sun BB Cream 50g",
+          "barcode": "8809173340119",
+          "product_code": "8809173340119",
+          "qty": 2,
+          "unit_price": 15.5046,
+          "discount_pct": 50,
+          "tax_pct": 9,
+          "line_total": 15.5
+        },
+        {
+          "description": "BA) Rice Niacinamide Cream 100ml",
+          "barcode": "8809087937030",
+          "product_code": "8809087937030",
+          "qty": 10,
+          "unit_price": 15.5046,
+          "discount_pct": 50,
+          "tax_pct": 9,
+          "line_total": 77.52
+        },
+        {
+          "description": "BA) Rice Niacinamide Cream 100ml - Foc",
+          "barcode": "8809087937030",
+          "product_code": "8809087937030",
+          "qty": 1,
+          "unit_price": 0.0,
+          "discount_pct": 0,
+          "tax_pct": 0,
+          "line_total": 0.0
+        },
+        {
+          "description": "MY) FS Hyaluronic UV Shield Sun Block 70g",
+          "barcode": "8800260032818",
+          "product_code": "8800260032818",
+          "qty": 6,
+          "unit_price": 14.5872,
+          "discount_pct": 50,
+          "tax_pct": 9,
+          "line_total": 43.76
+        },
+        {
+          "description": "BA) Rice Niacinamide Toner 300ml",
+          "barcode": "8809087937023",
+          "product_code": "8809087937023",
+          "qty": 6,
+          "unit_price": 14.5872,
+          "discount_pct": 50,
+          "tax_pct": 9,
+          "line_total": 43.76
+        },
+        {
+          "description": "BA) Rice Niacinamide Toner 300ml - Foc",
+          "barcode": "8809087937023",
+          "product_code": "8809087937023",
+          "qty": 1,
+          "unit_price": 0.0,
+          "discount_pct": 0,
+          "tax_pct": 0,
+          "line_total": 0.0
+        },
+        {
+          "description": "MO) Derma White Toner 125ml",
+          "barcode": "8809657118586",
+          "product_code": "8809657118586",
+          "qty": 1,
+          "unit_price": 36.6055,
+          "discount_pct": 50,
+          "tax_pct": 9,
+          "line_total": 18.3
+        },
+        {
+          "description": "MY) FS Black Snail Rolling Eye Serum 25ml",
+          "barcode": "8809480772733",
+          "product_code": "8809480772733",
+          "qty": 1,
+          "unit_price": 18.1651,
+          "discount_pct": 50,
+          "tax_pct": 9,
+          "line_total": 9.08
+        },
+        {
+          "description": "MY) FS Black Snail & Peptide 9 Toner 120ml",
+          "barcode": "8809639172476",
+          "product_code": "8809639172476",
+          "qty": 2,
+          "unit_price": 31.9266,
+          "discount_pct": 50,
+          "tax_pct": 9,
+          "line_total": 31.93
+        },
+        {
+          "description": "MY) FS Black Snail & Peptide 9 Emulsion 120ml",
+          "barcode": "8809639172469",
+          "product_code": "8809639172469",
+          "qty": 1,
+          "unit_price": 31.9266,
+          "discount_pct": 50,
+          "tax_pct": 9,
+          "line_total": 15.96
+        },
+        {
+          "description": "MY) FS Black Snail Perfect Cream 55ml",
+          "barcode": "8809639172483",
+          "product_code": "8809639172483",
+          "qty": 1,
+          "unit_price": 36.5138,
+          "discount_pct": 50,
+          "tax_pct": 9,
+          "line_total": 18.26
+        },
+        {
+          "description": "NE) NC Keratin Treatment 200ml (Hermoso Nourish')",
+          "barcode": "8809500810780",
+          "product_code": "8809500810780",
+          "qty": 2,
+          "unit_price": 18.2569,
+          "discount_pct": 50,
+          "tax_pct": 9,
+          "line_total": 18.26
+        },
+        {
+          "description": "TE) Moolssn Elastic Lavender Curl Essence 180ml",
+          "barcode": "8809100910156",
+          "product_code": "8809100910156",
+          "qty": 2,
+          "unit_price": 15.5046,
+          "discount_pct": 50,
+          "tax_pct": 9,
+          "line_total": 15.5
+        },
+        {
+          "description": "NEX) DB Charcoal Foam Smooth 150ml",
+          "barcode": "8809351955371",
+          "product_code": "8809351955371",
+          "qty": 3,
+          "unit_price": 13.6697,
+          "discount_pct": 50,
+          "tax_pct": 9,
+          "line_total": 20.5
+        },
+        {
+          "description": "NEX) DB Charcoal Foam Brightening 150ml",
+          "barcode": "8809351955388",
+          "product_code": "8809351955388",
+          "qty": 3,
+          "unit_price": 13.6697,
+          "discount_pct": 50,
+          "tax_pct": 9,
+          "line_total": 20.5
+        },
+        {
+          "description": "NEX) DB Cucumber Foam Cleanser 180ml (New)",
+          "barcode": "8809351955975",
+          "product_code": "8809351955975",
+          "qty": 7,
+          "unit_price": 13.6697,
+          "discount_pct": 50,
+          "tax_pct": 9,
+          "line_total": 47.84
+        },
+        {
+          "description": "NEX) DB Natural Rich Foam Cleanser Aloe 180ml",
+          "barcode": "8809351955944",
+          "product_code": "8809351955944",
+          "qty": 7,
+          "unit_price": 13.6697,
+          "discount_pct": 50,
+          "tax_pct": 9,
+          "line_total": 47.84
+        },
+        {
+          "description": "NEX) DB Green Tea Foam Cleanser 180ml (New)",
+          "barcode": "8809351955968",
+          "product_code": "8809351955968",
+          "qty": 4,
+          "unit_price": 13.6697,
+          "discount_pct": 50,
+          "tax_pct": 9,
+          "line_total": 27.34
+        },
+        {
+          "description": "NEX) DB Green Tea Foam Cleanser 180ml (New) - Foc",
+          "barcode": "8809351955968",
+          "product_code": "8809351955968",
+          "qty": 2,
+          "unit_price": 0.0,
+          "discount_pct": 0,
+          "tax_pct": 0,
+          "line_total": 0.0
+        },
+        {
+          "description": "BC) FK Blackbean Shampoo 1000ml",
+          "barcode": "8809181938537",
+          "product_code": "8809181938537",
+          "qty": 1,
+          "unit_price": 20.9174,
+          "discount_pct": 50,
+          "tax_pct": 9,
+          "line_total": 10.46
+        },
+        {
+          "description": "BC) FK Seaweed Shampoo 1000ml",
+          "barcode": "8809181934904",
+          "product_code": "8809181934904",
+          "qty": 2,
+          "unit_price": 27.3394,
+          "discount_pct": 50,
+          "tax_pct": 9,
+          "line_total": 27.34
+        },
+        {
+          "description": "BC) FK 2 in 1 Shampoo Cool 1000ml",
+          "barcode": "8809181930944",
+          "product_code": "8809181930944",
+          "qty": 2,
+          "unit_price": 22.7523,
+          "discount_pct": 50,
+          "tax_pct": 9,
+          "line_total": 22.75
+        },
+        {
+          "description": "NE) Pine Shampoo 500ml",
+          "barcode": "8809500816713",
+          "product_code": "8809500816713",
+          "qty": 2,
+          "unit_price": 27.3394,
+          "discount_pct": 50,
+          "tax_pct": 9,
+          "line_total": 27.34
+        },
+        {
+          "description": "GC) MAR Obill Natural Shampoo 500ml",
+          "barcode": "8809121705175",
+          "product_code": "8809121705175",
+          "qty": 1,
+          "unit_price": 27.3394,
+          "discount_pct": 50,
+          "tax_pct": 9,
+          "line_total": 13.67
+        },
+        {
+          "description": "GC) MAR Rescue Scalp Shampoo 500ml",
+          "barcode": "8809121705168",
+          "product_code": "8809121705168",
+          "qty": 2,
+          "unit_price": 31.9266,
+          "discount_pct": 50,
+          "tax_pct": 9,
+          "line_total": 31.93
+        },
+        {
+          "description": "BA) Mask Sheet -Aloe Vera 21g",
+          "barcode": "8809087936033",
+          "product_code": "8809087936033",
+          "qty": 12,
+          "unit_price": 0.9174,
+          "discount_pct": 50,
+          "tax_pct": 9,
+          "line_total": 5.5
+        },
+        {
+          "description": "BA) Mask Sheet -Aloe Vera 21g - Foc",
+          "barcode": "8809087936033",
+          "product_code": "8809087936033",
+          "qty": 1,
+          "unit_price": 0.0,
+          "discount_pct": 0,
+          "tax_pct": 0,
+          "line_total": 0.0
+        },
+        {
+          "description": "BA) Mask Sheet -Cucumber 21g",
+          "barcode": "8809087937122",
+          "product_code": "8809087937122",
+          "qty": 12,
+          "unit_price": 0.9174,
+          "discount_pct": 50,
+          "tax_pct": 9,
+          "line_total": 5.5
+        },
+        {
+          "description": "BA) Mask Sheet -Cucumber 21g - Foc",
+          "barcode": "8809087937122",
+          "product_code": "8809087937122",
+          "qty": 1,
+          "unit_price": 0.0,
+          "discount_pct": 0,
+          "tax_pct": 0,
+          "line_total": 0.0
+        },
+        {
+          "description": "BA) Mask Sheet -Pearl 21g",
+          "barcode": "8809087938662",
+          "product_code": "8809087938662",
+          "qty": 12,
+          "unit_price": 0.9174,
+          "discount_pct": 50,
+          "tax_pct": 9,
+          "line_total": 5.5
+        },
+        {
+          "description": "BA) Mask Sheet -Pearl 21g - Foc",
+          "barcode": "8809087938662",
+          "product_code": "8809087938662",
+          "qty": 1,
+          "unit_price": 0.0,
+          "discount_pct": 0,
+          "tax_pct": 0,
+          "line_total": 0.0
+        },
+        {
+          "description": "DFC) Bio System Cleansing Water 500ml",
+          "barcode": "8809460440706",
+          "product_code": "8809460440706",
+          "qty": 2,
+          "unit_price": 18.2569,
+          "discount_pct": 50,
+          "tax_pct": 9,
+          "line_total": 18.26
+        },
+        {
+          "description": "BBC) Aloevera Pure Pack 120ml",
+          "barcode": null,
+          "product_code": null,
+          "qty": 1,
+          "unit_price": 16.422,
+          "discount_pct": 50,
+          "tax_pct": 9,
+          "line_total": 8.21
+        },
+        {
+          "description": "RU) LG Botanical Scalp Tonic 150ml",
+          "barcode": "8809005765967",
+          "product_code": "8809005765967",
+          "qty": 3,
+          "unit_price": 22.7523,
+          "discount_pct": 50,
+          "tax_pct": 9,
+          "line_total": 34.13
+        },
+        {
+          "description": "BC) K-Feel Color 60ml -#4N Medium Brown",
+          "barcode": "8809181931880",
+          "product_code": "8809181931880",
+          "qty": 4,
+          "unit_price": 9.5413,
+          "discount_pct": 50,
+          "tax_pct": 9,
+          "line_total": 19.08
+        },
+        {
+          "description": "BC) K-Feel Color 60ml -#703 Yellow Brown",
+          "barcode": "8809181932269",
+          "product_code": "8809181932269",
+          "qty": 6,
+          "unit_price": 9.5413,
+          "discount_pct": 50,
+          "tax_pct": 9,
+          "line_total": 28.62
+        },
+        {
+          "description": "BC) K-Feel Color 60ml -#123 Light Gold - Foc",
+          "barcode": "8809181932313",
+          "product_code": "8809181932313",
+          "qty": 2,
+          "unit_price": 9.5413,
+          "discount_pct": 50,
+          "tax_pct": 9,
+          "line_total": 9.54
+        },
+        {
+          "description": "BC) K-Feel Color 60ml -#123 Light Gold - Foc",
+          "barcode": "8809181932313",
+          "product_code": "8809181932313",
+          "qty": 1,
+          "unit_price": 0.0,
+          "discount_pct": 0,
+          "tax_pct": 0,
+          "line_total": 0.0
+        },
+        {
+          "description": "DA) Eyelash Adhesive Glue 5ml #White - Tester",
+          "barcode": "8809157965314",
+          "product_code": "8809157965314",
+          "qty": 1,
+          "unit_price": 0.0,
+          "discount_pct": 0,
+          "tax_pct": 0,
+          "line_total": 0.0
+        }
+      ]
     }
   ]
 }
