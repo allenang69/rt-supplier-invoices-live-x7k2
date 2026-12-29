@@ -1,7 +1,7 @@
 {
-  "updated": "29 Dec 2026 1:06 PM SGT",
-  "last_sync_sgt": "29 Dec 2026 1:06 PM SGT",
-  "synced_at_sgt": "29 Dec 2026 1:06 PM SGT",
+  "updated": "29 Dec 2026 2:02 PM SGT",
+  "last_sync_sgt": "29 Dec 2026 2:02 PM SGT",
+  "synced_at_sgt": "29 Dec 2026 2:02 PM SGT",
   "invoices": [
     {
       "supplier": "Landom Distributions Pte Ltd",
@@ -9952,6 +9952,163 @@
           "discount_pct": 0,
           "tax_pct": 0,
           "line_total": 0.0
+        }
+      ]
+    },
+    {
+      "supplier": "Wipro Consumer Care Singapore Pte Ltd",
+      "supplier_address": "#05-01A, New Tech Park Lobby A, Singapore 556741 (street line cut off at bottom of photo)",
+      "supplier_contact": "Tel: +65 6382 2822 Fax: +65 63823912",
+      "uen": "197901485R",
+      "gst_reg_no": null,
+      "document_type": "tax_invoice",
+      "invoice_no": "8100073995",
+      "do_no": "3100078539",
+      "po_no": "1100080860",
+      "invoice_date": "2026-12-24",
+      "delivery_date": "2026-12-29",
+      "terms": "60 days",
+      "due_date": "2027-02-22",
+      "salesman": "RICHARD WEE",
+      "customer_no": "500044",
+      "outlet": "Warehouse (Ship To: RED001 RED TOMATOES (S) PTE LTD, 80 INTERNATIONAL ROAD, SINGAPORE 629170; Bill To Tampines 827)",
+      "bill_to": "500044 RED TOMATOES (S) PTE LTD, BLK 827 TAMPINES ST 81 #01-130, SINGAPORE 520827",
+      "currency": "SGD",
+      "subtotal": null,
+      "total_before_tax": null,
+      "discount": null,
+      "gst": null,
+      "gst_rate": null,
+      "total_incl_gst": null,
+      "total_qty": 210,
+      "total_items": 10,
+      "status": "unpaid/unconfirmed",
+      "source_files": [
+        "IMG-20261229-WA0137.jpg"
+      ],
+      "received_time": "2026-12-29T05:44:33Z",
+      "received_date": "2026-12-29",
+      "received_at_sgt": "2026-12-29 13:44 SGT",
+      "received_label": "Received / synced 29 Dec 2026, 1:44 PM SGT",
+      "handwritten": "Tick mark beside every line (items 1-10); signature (looks like 'K1') above Customer Chop, Sign & Date line, no company chop visible; tick beside supplier name in header.",
+      "flags": [
+        "INCOMPLETE - page 1 of 2 only received (IMG-20261229-WA0137.jpg); page 2 with remaining items, subtotal, GST and total incl GST not yet received - do not pay until page 2 arrives / is resent; merge into this entry when it arrives, do not duplicate",
+        "Page 1 items 1-10 sum to S$775.32 excl GST (210 pcs) - invoice total will be higher",
+        "Due date not printed; 2027-02-22 computed as invoice date 24 Dec 2026 + 60 days terms",
+        "Ship To is warehouse 80 International Road Singapore 629170 (RED001); Bill To Tampines 827",
+        "Special remarks: DELIVERY BEFORE 4:30PM; delivery date 29 Dec 2026"
+      ],
+      "notes": "Tax invoice page 1 of 2 only (IMG-20261229-WA0137.jpg), items 1-10, all PC, discount 0.00 on every line. Product Code / EAN Code column: first number recorded as product_code, second (barcode-length) as barcode. Page 1 line totals sum S$775.32 excl GST. Totals/GST/bank info are on missing page 2. GST reg no not visible on page 1 photo.",
+      "line_items": [
+        {
+          "item_no": 1,
+          "description": "ES BEAUTY S/FOAM A.VERA & VIT E RF 800ML",
+          "barcode": "8888176037868",
+          "product_code": "20020800019",
+          "qty": 48,
+          "uom": "PC",
+          "unit_price": 2.77,
+          "discount": 0.0,
+          "line_total": 132.96
+        },
+        {
+          "item_no": 2,
+          "description": "ES BEAUTY S/FOAM AVO & ARG OIL RF 800ML",
+          "barcode": "8888176037752",
+          "product_code": "20020800020",
+          "qty": 48,
+          "uom": "PC",
+          "unit_price": 2.77,
+          "discount": 0.0,
+          "line_total": 132.96
+        },
+        {
+          "item_no": 3,
+          "description": "ES ORG YUZU & GINKGO FC 130Gx2+50G",
+          "barcode": "8888202064042",
+          "product_code": "20050130001",
+          "qty": 6,
+          "uom": "PC",
+          "unit_price": 6.42,
+          "discount": 0.0,
+          "line_total": 38.52
+        },
+        {
+          "item_no": 4,
+          "description": "ES ORG TOMATO & CUCUMBER FC 130Gx2+50G",
+          "barcode": "8888202064011",
+          "product_code": "20050130003",
+          "qty": 12,
+          "uom": "PC",
+          "unit_price": 6.42,
+          "discount": 0.0,
+          "line_total": 77.04
+        },
+        {
+          "item_no": 5,
+          "description": "ES ORG AVO & RICE BRAN FC 130Gx2+50g",
+          "barcode": "8888202064004",
+          "product_code": "20050130008",
+          "qty": 24,
+          "uom": "PC",
+          "unit_price": 6.42,
+          "discount": 0.0,
+          "line_total": 154.08
+        },
+        {
+          "item_no": 6,
+          "description": "ES ORG BAMBOO CHAR & CUCUMBER 130Gx2+50G",
+          "barcode": "8888202068354",
+          "product_code": "20050130011",
+          "qty": 6,
+          "uom": "PC",
+          "unit_price": 6.42,
+          "discount": 0.0,
+          "line_total": 38.52
+        },
+        {
+          "item_no": 7,
+          "description": "GV GT SHP NORMAL (P) 750G",
+          "barcode": "9556589104604",
+          "product_code": "71510750002",
+          "qty": 12,
+          "uom": "PC",
+          "unit_price": 3.9,
+          "discount": 0.0,
+          "line_total": 46.8
+        },
+        {
+          "item_no": 8,
+          "description": "GV NB RJM MOISTURE SHW FOAM 950G",
+          "barcode": "8888176004792",
+          "product_code": "71580950001",
+          "qty": 36,
+          "uom": "PC",
+          "unit_price": 2.82,
+          "discount": 0.0,
+          "line_total": 101.52
+        },
+        {
+          "item_no": 9,
+          "description": "GV NB FLORAL SHW FOAM 950G",
+          "barcode": "9556589101979",
+          "product_code": "71580950002",
+          "qty": 12,
+          "uom": "PC",
+          "unit_price": 2.82,
+          "discount": 0.0,
+          "line_total": 33.84
+        },
+        {
+          "item_no": 10,
+          "description": "GV NB ANTI-BACT SHW FOAM 950G",
+          "barcode": "9556589101993",
+          "product_code": "71580950004",
+          "qty": 6,
+          "uom": "PC",
+          "unit_price": 3.18,
+          "discount": 0.0,
+          "line_total": 19.08
         }
       ]
     }
