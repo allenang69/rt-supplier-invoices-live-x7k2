@@ -1,5 +1,6 @@
 {
  "dates": [
+  "2026-12-30",
   "2026-12-29",
   "2026-12-28",
   "2026-12-26",
@@ -14,9 +15,217 @@
   "2026-12-12"
  ],
  "group": "Daily Balance AirWayBill",
- "last_sync_sgt": "29 Dec 2026, 06:18 PM SGT",
- "latest_date": "2026-12-29",
+ "last_sync_sgt": "30 Dec 2026, 04:32 PM SGT",
+ "latest_date": "2026-12-30",
  "readings": [
+  {
+   "date": "2026-12-30",
+   "item": "Breeze Cap",
+   "note": "",
+   "sort": 0,
+   "uncertain": false,
+   "value": "488"
+  },
+  {
+   "date": "2026-12-30",
+   "item": "Top Cap",
+   "note": "",
+   "sort": 1,
+   "uncertain": false,
+   "value": "464"
+  },
+  {
+   "date": "2026-12-30",
+   "item": "WeCare Tape L",
+   "note": "",
+   "sort": 2,
+   "uncertain": false,
+   "value": "1+4p"
+  },
+  {
+   "date": "2026-12-30",
+   "item": "WeCare Tape M",
+   "note": "",
+   "sort": 3,
+   "uncertain": false,
+   "value": "2"
+  },
+  {
+   "date": "2026-12-30",
+   "item": "WeCare Tape XL",
+   "note": "",
+   "sort": 4,
+   "uncertain": false,
+   "value": "3"
+  },
+  {
+   "date": "2026-12-30",
+   "item": "WeCare Pants M",
+   "note": "",
+   "sort": 5,
+   "uncertain": false,
+   "value": "4+3p"
+  },
+  {
+   "date": "2026-12-30",
+   "item": "WeCare Pants L",
+   "note": "",
+   "sort": 6,
+   "uncertain": false,
+   "value": "6"
+  },
+  {
+   "date": "2026-12-30",
+   "item": "WeCare Pants XL",
+   "note": "",
+   "sort": 7,
+   "uncertain": false,
+   "value": "5"
+  },
+  {
+   "date": "2026-12-30",
+   "item": "Top Pants M",
+   "note": "",
+   "sort": 8,
+   "uncertain": false,
+   "value": "0"
+  },
+  {
+   "date": "2026-12-30",
+   "item": "Top Pants L",
+   "note": "",
+   "sort": 9,
+   "uncertain": false,
+   "value": "1"
+  },
+  {
+   "date": "2026-12-30",
+   "item": "Top Pants XL",
+   "note": "",
+   "sort": 10,
+   "uncertain": false,
+   "value": "2"
+  },
+  {
+   "date": "2026-12-30",
+   "item": "Depend Pants M",
+   "note": "",
+   "sort": 11,
+   "uncertain": false,
+   "value": "1"
+  },
+  {
+   "date": "2026-12-30",
+   "item": "Depend Pants L",
+   "note": "",
+   "sort": 12,
+   "uncertain": false,
+   "value": "2"
+  },
+  {
+   "date": "2026-12-30",
+   "item": "Depend Pants XL",
+   "note": "",
+   "sort": 13,
+   "uncertain": false,
+   "value": "0"
+  },
+  {
+   "date": "2026-12-30",
+   "item": "DRP Level 6 Tape M10x12",
+   "note": "Sheet label: DRP LEVEL 6 TAPE M10 X 12",
+   "sort": 14,
+   "uncertain": false,
+   "value": "3"
+  },
+  {
+   "date": "2026-12-30",
+   "item": "DRP Level 6 Tape L10x12",
+   "note": "Sheet label: L10 X 12",
+   "sort": 15,
+   "uncertain": false,
+   "value": "3"
+  },
+  {
+   "date": "2026-12-30",
+   "item": "DRP Level 6 Tape XL8x12",
+   "note": "Sheet label: XL8 X12",
+   "sort": 16,
+   "uncertain": false,
+   "value": "4p"
+  },
+  {
+   "date": "2026-12-30",
+   "item": "Top Underpad",
+   "note": "",
+   "sort": 17,
+   "uncertain": false,
+   "value": "1"
+  },
+  {
+   "date": "2026-12-30",
+   "item": "Top Diapers M",
+   "note": "",
+   "sort": 18,
+   "uncertain": false,
+   "value": "0"
+  },
+  {
+   "date": "2026-12-30",
+   "item": "Top Diapers L",
+   "note": "",
+   "sort": 19,
+   "uncertain": false,
+   "value": "3"
+  },
+  {
+   "date": "2026-12-30",
+   "item": "Top Diapers XL",
+   "note": "",
+   "sort": 20,
+   "uncertain": false,
+   "value": "3"
+  },
+  {
+   "date": "2026-12-30",
+   "item": "DRP Pants Lev 6 L",
+   "note": "Sheet label: DRP PANTS LEV 6 L",
+   "sort": 21,
+   "uncertain": false,
+   "value": "0"
+  },
+  {
+   "date": "2026-12-30",
+   "item": "DRP Pants Lev 6 M",
+   "note": "Sheet label: DRP PANTS LEV 6 M",
+   "sort": 22,
+   "uncertain": false,
+   "value": "1"
+  },
+  {
+   "date": "2026-12-30",
+   "item": "DRP Level 8 Tape M10x12",
+   "note": "Sheet label: DRP LEVEL 8 TAPE M10 X 12",
+   "sort": 23,
+   "uncertain": false,
+   "value": "4p"
+  },
+  {
+   "date": "2026-12-30",
+   "item": "DRP Level 8 Tape L10x12",
+   "note": "Sheet label: L10 X 12",
+   "sort": 24,
+   "uncertain": false,
+   "value": "1+4p"
+  },
+  {
+   "date": "2026-12-30",
+   "item": "DRP Level 8 Tape XL8x12",
+   "note": "Sheet label: XL8 X12",
+   "sort": 25,
+   "uncertain": false,
+   "value": "0"
+  },
   {
    "date": "2026-12-29",
    "item": "Breeze Cap",
@@ -1044,7 +1253,7 @@
   {
    "date": "2026-12-24",
    "item": "Tena Slip Maxi L9'sx8",
-   "note": "Crossed out on sheet \u2014 not counted",
+   "note": "Crossed out on sheet — not counted",
    "sort": 22,
    "uncertain": false,
    "value": "X"
@@ -1052,7 +1261,7 @@
   {
    "date": "2026-12-24",
    "item": "Tena Slip Maxi M9'sx8",
-   "note": "Crossed out on sheet \u2014 not counted",
+   "note": "Crossed out on sheet — not counted",
    "sort": 23,
    "uncertain": false,
    "value": "X"
@@ -1308,7 +1517,7 @@
   {
    "date": "2026-12-19",
    "item": "WeCare Pants M",
-   "note": "Figure unclear \u2014 verify",
+   "note": "Figure unclear — verify",
    "sort": 26,
    "uncertain": true,
    "value": "3+5p"
@@ -1516,7 +1725,7 @@
   {
    "date": "2026-12-18",
    "item": "WeCare Pants L",
-   "note": "Correction/overwrite \u2014 verify",
+   "note": "Correction/overwrite — verify",
    "sort": 4,
    "uncertain": true,
    "value": "3"
@@ -1708,7 +1917,7 @@
   {
    "date": "2026-12-17",
    "item": "WeCare Pants M",
-   "note": "Figure unclear \u2014 verify",
+   "note": "Figure unclear — verify",
    "sort": 26,
    "uncertain": true,
    "value": "3+3p"
@@ -1916,7 +2125,7 @@
   {
    "date": "2026-12-16",
    "item": "WeCare Pants L",
-   "note": "Overwrite \u2014 verify",
+   "note": "Overwrite — verify",
    "sort": 4,
    "uncertain": true,
    "value": "4"
@@ -2116,7 +2325,7 @@
   {
    "date": "2026-12-15",
    "item": "WeCare Pants L",
-   "note": "Figure unclear \u2014 verify",
+   "note": "Figure unclear — verify",
    "sort": 27,
    "uncertain": true,
    "value": "6"
@@ -2268,7 +2477,7 @@
   {
    "date": "2026-12-12",
    "item": "Breeze Cap",
-   "note": "Figure unclear on photo \u2014 verify",
+   "note": "Figure unclear on photo — verify",
    "sort": 0,
    "uncertain": true,
    "value": "544"
