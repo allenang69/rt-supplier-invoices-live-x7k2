@@ -1,7 +1,7 @@
 {
-  "updated": "30 Dec 2026 4:16 PM SGT",
-  "last_sync_sgt": "30 Dec 2026 4:16 PM SGT",
-  "synced_at_sgt": "30 Dec 2026 4:16 PM SGT",
+  "updated": "30 Dec 2026 4:53 PM SGT",
+  "last_sync_sgt": "30 Dec 2026 4:53 PM SGT",
+  "synced_at_sgt": "30 Dec 2026 4:53 PM SGT",
   "invoices": [
     {
       "supplier": "Landom Distributions Pte Ltd",
@@ -14672,6 +14672,228 @@
           "unit_price": 10.647,
           "line_total": 21.29,
           "discount": null
+        }
+      ]
+    },
+    {
+      "supplier": "CITY COSMETICS & FRAGRANCES",
+      "supplier_address": "810 Geylang Road #02-30 City Plaza Singapore 409286",
+      "supplier_contact": "Tel: 6741 0880 Fax: 6741 8660",
+      "uen": null,
+      "gst_reg_no": "M90357686P",
+      "document_type": "tax_invoice",
+      "so_no": null,
+      "po_no": null,
+      "do_no": null,
+      "invoice_date": "2026-12-29",
+      "delivery_date": null,
+      "terms": null,
+      "due_date": null,
+      "outlet": null,
+      "bill_to": "Red Tomatoes (S) Pte Ltd (handwritten; no outlet/address shown)",
+      "delivered_to": null,
+      "currency": "SGD",
+      "discount": 0,
+      "gst_rate": "9%",
+      "status": "unpaid/unconfirmed",
+      "received_date": "2026-12-30",
+      "received_at_sgt": "2026-12-30 16:06 SGT",
+      "received_label": "Received / synced 30 Dec 2026, 4:06 PM SGT",
+      "salesman": null,
+      "invoice_no": "5438",
+      "subtotal": 282.0,
+      "total_before_tax": 282.0,
+      "gst": 25.38,
+      "total_incl_gst": 307.38,
+      "total_items": 8,
+      "total_qty": 8,
+      "source_files": [
+        "IMG-20261230-WA0114.jpg"
+      ],
+      "received_time": "2026-12-30T08:06:50Z",
+      "handwritten": "Entire invoice handwritten; circled '1' under bill-to; one struck-through line: 1 Lanvin Eclat 30ml S$22 (excluded from total); tick marks at left beside lower lines; Received By signature over Red Tomatoes (Singapore) Pte Ltd stamp; date written 29-12-26.",
+      "flags": [
+        "No due date/terms printed; payment unconfirmed - verify whether paid on delivery/collection",
+        "No outlet/delivery address shown (only 'Red Tomatoes (S) Pte Ltd'); circled '1' suggests first of two sets - confirm outlet allocation vs companion invoice 5439 (circled '2', same date)",
+        "Overlap with 5439: Calvin Klein One 200ml S$36 and Legend 100ml S$42 on both; Cool Water W on both at different prices (S$27 here for 100ml vs S$22 on 5439, size unstated) - verify two outlets / not duplicate before paying both",
+        "Struck-through line excluded: Lanvin Eclat 30ml S$22 crossed out; maths checks without it: lines sum S$282.00, GST 9% S$25.38, total S$307.38",
+        "Handwritten descriptions/prices - no barcodes/product codes printed; verify perfume variants against goods received"
+      ],
+      "notes": "Handwritten tax invoice No. 5438 dated 29-12-26. Goods sold are not returnable. Subtotal S$282, 9% GST S$25.38, TOTAL S$307.38.",
+      "line_items": [
+        {
+          "description": "Calvin Klein Be 200ml",
+          "qty": 1,
+          "unit_price": 28.0,
+          "line_total": 28.0,
+          "barcode": null,
+          "product_code": null,
+          "item_no": null
+        },
+        {
+          "description": "Calvin Klein One 100ml",
+          "qty": 1,
+          "unit_price": 26.0,
+          "line_total": 26.0,
+          "barcode": null,
+          "product_code": null,
+          "item_no": null
+        },
+        {
+          "description": "Calvin Klein One 200ml",
+          "qty": 1,
+          "unit_price": 36.0,
+          "line_total": 36.0,
+          "barcode": null,
+          "product_code": null,
+          "item_no": null
+        },
+        {
+          "description": "Mont Blanc Legend EDT 100ml",
+          "qty": 1,
+          "unit_price": 42.0,
+          "line_total": 42.0,
+          "barcode": null,
+          "product_code": null,
+          "item_no": null
+        },
+        {
+          "description": "Versace Eros (M) EDT 100ml",
+          "qty": 1,
+          "unit_price": 65.0,
+          "line_total": 65.0,
+          "barcode": null,
+          "product_code": null,
+          "item_no": null
+        },
+        {
+          "description": "Lanvin Eclat 100ml [as written]",
+          "qty": 1,
+          "unit_price": 38.0,
+          "line_total": 38.0,
+          "barcode": null,
+          "product_code": null,
+          "item_no": null
+        },
+        {
+          "description": "Cool Water W 100ml",
+          "qty": 1,
+          "unit_price": 27.0,
+          "line_total": 27.0,
+          "barcode": null,
+          "product_code": null,
+          "item_no": null
+        },
+        {
+          "description": "Sunflower 100ml",
+          "qty": 1,
+          "unit_price": 20.0,
+          "line_total": 20.0,
+          "barcode": null,
+          "product_code": null,
+          "item_no": null
+        }
+      ]
+    },
+    {
+      "supplier": "CITY COSMETICS & FRAGRANCES",
+      "supplier_address": "810 Geylang Road #02-30 City Plaza Singapore 409286",
+      "supplier_contact": "Tel: 6741 0880 Fax: 6741 8660",
+      "uen": null,
+      "gst_reg_no": "M90357686P",
+      "document_type": "tax_invoice",
+      "so_no": null,
+      "po_no": null,
+      "do_no": null,
+      "invoice_date": "2026-12-29",
+      "delivery_date": null,
+      "terms": null,
+      "due_date": null,
+      "outlet": null,
+      "bill_to": "Red Tomatoes (S) Pte Ltd (handwritten; no outlet/address shown)",
+      "delivered_to": null,
+      "currency": "SGD",
+      "discount": 0,
+      "gst_rate": "9%",
+      "status": "unpaid/unconfirmed",
+      "received_date": "2026-12-30",
+      "received_at_sgt": "2026-12-30 16:06 SGT",
+      "received_label": "Received / synced 30 Dec 2026, 4:06 PM SGT",
+      "salesman": null,
+      "invoice_no": "5439",
+      "subtotal": 230.0,
+      "total_before_tax": 230.0,
+      "gst": 20.7,
+      "total_incl_gst": 250.7,
+      "total_items": 6,
+      "total_qty": 6,
+      "source_files": [
+        "IMG-20261230-WA0111.jpg"
+      ],
+      "received_time": "2026-12-30T08:06:48Z",
+      "handwritten": "Entire invoice handwritten; circled '2' under bill-to; one struck-through line: 1 Sunflower 100ml S$20 (excluded from total); Received By signature over Red Tomatoes (Singapore) Pte Ltd stamp; date written 29-12-26 with a small '6' superscript at right.",
+      "flags": [
+        "No due date/terms printed; payment unconfirmed - verify whether paid on delivery/collection",
+        "No outlet/delivery address shown (only 'Red Tomatoes (S) Pte Ltd'); circled '2' suggests second of two sets - confirm outlet allocation vs companion invoice 5438 (circled '1', same date)",
+        "Overlap with 5438: Calvin Klein One 200ml S$36 and Legend (M) 100ml S$42 on both; Cool Water W on both at different prices (S$22 here, size unstated, vs S$27 for 100ml on 5438); Sunflower 100ml struck through here but charged S$20 on 5438 - verify two outlets / not duplicate before paying both",
+        "Struck-through line excluded: Sunflower 100ml S$20 crossed out; maths checks without it: lines sum S$230.00, GST 9% S$20.70, total S$250.70",
+        "Handwritten descriptions/prices - no barcodes/product codes printed; 'CK Moment' and 'Legend M' as written, verify exact variants against goods received"
+      ],
+      "notes": "Handwritten tax invoice No. 5439 dated 29-12-26. Goods sold are not returnable. Subtotal S$230, 9% GST S$20.70, TOTAL S$250.70.",
+      "line_items": [
+        {
+          "description": "Versace Absolu Crystal 90ml",
+          "qty": 1,
+          "unit_price": 72.0,
+          "line_total": 72.0,
+          "barcode": null,
+          "product_code": null,
+          "item_no": null
+        },
+        {
+          "description": "Dun Cool Water (M) 125ml [as written]",
+          "qty": 1,
+          "unit_price": 28.0,
+          "line_total": 28.0,
+          "barcode": null,
+          "product_code": null,
+          "item_no": null
+        },
+        {
+          "description": "Calvin Klein One 200ml",
+          "qty": 1,
+          "unit_price": 36.0,
+          "line_total": 36.0,
+          "barcode": null,
+          "product_code": null,
+          "item_no": null
+        },
+        {
+          "description": "CK Moment 100ml [as written]",
+          "qty": 1,
+          "unit_price": 30.0,
+          "line_total": 30.0,
+          "barcode": null,
+          "product_code": null,
+          "item_no": null
+        },
+        {
+          "description": "Cool Water W (size not stated)",
+          "qty": 1,
+          "unit_price": 22.0,
+          "line_total": 22.0,
+          "barcode": null,
+          "product_code": null,
+          "item_no": null
+        },
+        {
+          "description": "Legend M 100ml [as written]",
+          "qty": 1,
+          "unit_price": 42.0,
+          "line_total": 42.0,
+          "barcode": null,
+          "product_code": null,
+          "item_no": null
         }
       ]
     }
