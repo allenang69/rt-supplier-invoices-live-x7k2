@@ -1,7 +1,7 @@
 {
-  "updated": "29 Dec 2026 4:39 PM SGT",
-  "last_sync_sgt": "29 Dec 2026 4:39 PM SGT",
-  "synced_at_sgt": "29 Dec 2026 4:39 PM SGT",
+  "updated": "30 Dec 2026 10:16 AM SGT",
+  "last_sync_sgt": "30 Dec 2026 10:16 AM SGT",
+  "synced_at_sgt": "30 Dec 2026 10:16 AM SGT",
   "invoices": [
     {
       "supplier": "Landom Distributions Pte Ltd",
@@ -12370,6 +12370,109 @@
           "unit": "PC",
           "unit_price": 3.59,
           "line_total": 21.54
+        }
+      ]
+    },
+    {
+      "supplier": "LinkEdge International Pte Ltd",
+      "supplier_address": "31 Jurong Port Road #07-04/05 Jurong Logistics Hub Singapore 619115",
+      "supplier_contact": "Tel: +65 6958 8160 Fax: +65 6958 8159 Email: cs@linkedge.com.sg Website: www.linkedge.com.sg",
+      "uen": "201822711G",
+      "gst_reg_no": "201822711G",
+      "document_type": "tax_invoice",
+      "invoice_no": "PGI0016909",
+      "so_no": null,
+      "do_no": "S26154371",
+      "po_no": null,
+      "order_no": "PGO0016901",
+      "invoice_date": "2026-12-28",
+      "delivery_date": "2026-12-30",
+      "terms": "14 DAYS",
+      "due_date": "2027-01-11 (14 days from 28 Dec 2026, computed; no due date printed - verify)",
+      "salesman": "Richard",
+      "outlet": "Warehouse (Red Tomatoes (S) P/L - Whse, 80 International Road, Lian Hoe int. Bros, SG 561710)",
+      "bill_to": "Customer: Red Tomatoes (S) P/L - Whse, 80 International Road Lian Hoe int. Bros, 561710, SG Singapore, Tel: 6564570721, Sally Lim, Account: R0091-001. Deliver To: same address, Sally Lim.",
+      "currency": "SGD",
+      "subtotal": 488.82,
+      "total_before_tax": 488.82,
+      "discount": 0,
+      "gst": 44.01,
+      "gst_rate": "9%",
+      "total_incl_gst": 532.83,
+      "total_qty": 12,
+      "total_items": 5,
+      "status": "unpaid/unconfirmed",
+      "source_files": [
+        "IMG-20261230-WA0009.jpg"
+      ],
+      "received_time": "2026-12-30T01:58:57Z",
+      "received_date": "2026-12-30",
+      "received_at_sgt": "2026-12-30 09:58 SGT",
+      "received_label": "Received / synced 30 Dec 2026, 9:58 AM SGT",
+      "handwritten": "Handwritten numbers 1-5 with ticks/slashes against each line item (NO. column) and tick marks against each description. Signature in 'Received Sign or Chop (Customer)' box, no chop/date visible. No handwritten amounts.",
+      "flags": [
+        "Terms 14 DAYS with no due date printed - due date computed as 11 Jan 2027 from invoice date 28 Dec 2026, please verify",
+        "Remarks: deliver on 30 December 26; invoice dated 28 Dec 2026, received/synced 30 Dec 2026",
+        "Delivery to Warehouse (80 International Road), not 201/827 outlet",
+        "Line amounts at right edge partially cut off in photo (40.28 / 241.70 / 40.28 / 83.28 / 83.28) - verified by calculation: P40 = 40% discount on 67.14, P34 = 34% discount on 63.09; sum S$488.82 matches printed Sub Total; GST 9% S$44.01 (488.82 x 9% = 43.99, printed 44.01, 2c rounding difference - verify); Amount Due S$532.83",
+        "Note on invoice: cheques crossed payable to LinkEdge International Pte Ltd; 1.5% interest on overdue amounts - note corporate cheques stop 1 Jan 2027, pay by PayNow/FAST/GIRO instead if paying after that"
+      ],
+      "notes": "Tax Invoice PGI0016909 dated 28-Dec-26, DO NO S26154371, ORDER NO PGO0016901, PO NO blank, TERMS 14 DAYS, SLS NAME Richard, AREA/ZONE North1, Page 1 of 1. Item Code recorded as product_code, barcode in parentheses in description recorded as barcode.",
+      "line_items": [
+        {
+          "item_no": 1,
+          "product_code": "80840130",
+          "barcode": "4902430779746",
+          "description": "DOWNY FBEN LIQ 1.35LX9 BLBL RFLRC MSG CR",
+          "qty": 1,
+          "unit": "CS9",
+          "unit_price": 67.14,
+          "discount": "P40",
+          "line_total": 40.28
+        },
+        {
+          "item_no": 2,
+          "product_code": "80841387",
+          "barcode": "4902430504560",
+          "description": "DOWNY FBEN LIQ 1.35LX9 MYS RCLRF MSG CR",
+          "qty": 6,
+          "unit": "CS9",
+          "unit_price": 67.14,
+          "discount": "P40",
+          "line_total": 241.7
+        },
+        {
+          "item_no": 3,
+          "product_code": "80841388",
+          "barcode": "4902430355193",
+          "description": "DOWNY FBEN LIQ 1.35LX9 PAS RCLRF MSG CR",
+          "qty": 1,
+          "unit": "CS9",
+          "unit_price": 67.14,
+          "discount": "P40",
+          "line_total": 40.28
+        },
+        {
+          "item_no": 4,
+          "product_code": "80841391",
+          "barcode": "4902430245012",
+          "description": "DOWNY FBEN LIQ 1.5LX9 SF RFLRC MSG CR",
+          "qty": 2,
+          "unit": "CS9",
+          "unit_price": 63.09,
+          "discount": "P34",
+          "line_total": 83.28
+        },
+        {
+          "item_no": 5,
+          "product_code": "80839748",
+          "barcode": "4902430452991",
+          "description": "Downy Liq Anti-Bac RF 1.4L (x9)",
+          "qty": 2,
+          "unit": "CS9",
+          "unit_price": 63.09,
+          "discount": "P34",
+          "line_total": 83.28
         }
       ]
     }
