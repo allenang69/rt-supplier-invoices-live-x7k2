@@ -1,5 +1,6 @@
 {
  "dates": [
+  "2027-01-02",
   "2027-01-01",
   "2026-12-31",
   "2026-12-30",
@@ -17,9 +18,217 @@
   "2026-12-12"
  ],
  "group": "Daily Balance AirWayBill",
- "last_sync_sgt": "01 Jan 2027, 08:33 PM SGT",
- "latest_date": "2027-01-01",
+ "last_sync_sgt": "02 Jan 2027, 08:33 PM SGT",
+ "latest_date": "2027-01-02",
  "readings": [
+  {
+   "date": "2027-01-02",
+   "item": "Breeze Cap",
+   "note": "",
+   "sort": 0,
+   "uncertain": false,
+   "value": "480"
+  },
+  {
+   "date": "2027-01-02",
+   "item": "Top Cap",
+   "note": "",
+   "sort": 1,
+   "uncertain": false,
+   "value": "408"
+  },
+  {
+   "date": "2027-01-02",
+   "item": "WeCare Tape L",
+   "note": "",
+   "sort": 2,
+   "uncertain": false,
+   "value": "1+8p"
+  },
+  {
+   "date": "2027-01-02",
+   "item": "WeCare Tape M",
+   "note": "",
+   "sort": 3,
+   "uncertain": false,
+   "value": "2"
+  },
+  {
+   "date": "2027-01-02",
+   "item": "WeCare Tape XL",
+   "note": "",
+   "sort": 4,
+   "uncertain": false,
+   "value": "1"
+  },
+  {
+   "date": "2027-01-02",
+   "item": "WeCare Pants M",
+   "note": "",
+   "sort": 5,
+   "uncertain": false,
+   "value": "3+3p"
+  },
+  {
+   "date": "2027-01-02",
+   "item": "WeCare Pants L",
+   "note": "",
+   "sort": 6,
+   "uncertain": false,
+   "value": "4"
+  },
+  {
+   "date": "2027-01-02",
+   "item": "WeCare Pants XL",
+   "note": "",
+   "sort": 7,
+   "uncertain": false,
+   "value": "6"
+  },
+  {
+   "date": "2027-01-02",
+   "item": "Top Pants M",
+   "note": "",
+   "sort": 8,
+   "uncertain": false,
+   "value": "0"
+  },
+  {
+   "date": "2027-01-02",
+   "item": "Top Pants L",
+   "note": "",
+   "sort": 9,
+   "uncertain": false,
+   "value": "1"
+  },
+  {
+   "date": "2027-01-02",
+   "item": "Top Pants XL",
+   "note": "",
+   "sort": 10,
+   "uncertain": false,
+   "value": "2"
+  },
+  {
+   "date": "2027-01-02",
+   "item": "Depend Pants M",
+   "note": "",
+   "sort": 11,
+   "uncertain": false,
+   "value": "1"
+  },
+  {
+   "date": "2027-01-02",
+   "item": "Depend Pants L",
+   "note": "Shared X spanning L and XL rows",
+   "sort": 12,
+   "uncertain": false,
+   "value": "X"
+  },
+  {
+   "date": "2027-01-02",
+   "item": "Depend Pants XL",
+   "note": "Shared X spanning L and XL rows",
+   "sort": 13,
+   "uncertain": false,
+   "value": "X"
+  },
+  {
+   "date": "2027-01-02",
+   "item": "DRP Level 6 Tape M10x12",
+   "note": "Sheet label: DRP LEVEL 6 TAPE M10 X 12",
+   "sort": 14,
+   "uncertain": false,
+   "value": "3"
+  },
+  {
+   "date": "2027-01-02",
+   "item": "DRP Level 6 Tape L10x12",
+   "note": "Sheet label: L10 X 12",
+   "sort": 15,
+   "uncertain": false,
+   "value": "1"
+  },
+  {
+   "date": "2027-01-02",
+   "item": "DRP Level 6 Tape XL8x12",
+   "note": "Sheet label: XL8 X12",
+   "sort": 16,
+   "uncertain": false,
+   "value": "0"
+  },
+  {
+   "date": "2027-01-02",
+   "item": "Top Underpad",
+   "note": "",
+   "sort": 17,
+   "uncertain": false,
+   "value": "6p"
+  },
+  {
+   "date": "2027-01-02",
+   "item": "Top Diapers M",
+   "note": "",
+   "sort": 18,
+   "uncertain": false,
+   "value": "0"
+  },
+  {
+   "date": "2027-01-02",
+   "item": "Top Diapers L",
+   "note": "",
+   "sort": 19,
+   "uncertain": false,
+   "value": "3"
+  },
+  {
+   "date": "2027-01-02",
+   "item": "Top Diapers XL",
+   "note": "",
+   "sort": 20,
+   "uncertain": false,
+   "value": "3"
+  },
+  {
+   "date": "2027-01-02",
+   "item": "DRP Pants Lev 6 L",
+   "note": "Sheet label: DRP PANTS LEV 6 L; shared X spanning L and M rows",
+   "sort": 21,
+   "uncertain": false,
+   "value": "X"
+  },
+  {
+   "date": "2027-01-02",
+   "item": "DRP Pants Lev 6 M",
+   "note": "Sheet label: DRP PANTS LEV 6 M; shared X spanning L and M rows",
+   "sort": 22,
+   "uncertain": false,
+   "value": "X"
+  },
+  {
+   "date": "2027-01-02",
+   "item": "DRP Level 8 Tape M10x12",
+   "note": "Sheet label: DRP LEVEL 8 TAPE M10 X 12",
+   "sort": 23,
+   "uncertain": false,
+   "value": "4p"
+  },
+  {
+   "date": "2027-01-02",
+   "item": "DRP Level 8 Tape L10x12",
+   "note": "Sheet label: L10 X 12; shared X spanning L and XL rows",
+   "sort": 24,
+   "uncertain": false,
+   "value": "X"
+  },
+  {
+   "date": "2027-01-02",
+   "item": "DRP Level 8 Tape XL8x12",
+   "note": "Sheet label: XL8 X12; shared X spanning L and XL rows",
+   "sort": 25,
+   "uncertain": false,
+   "value": "X"
+  },
   {
    "date": "2027-01-01",
    "item": "Breeze Cap",
@@ -39,7 +248,7 @@
   {
    "date": "2027-01-01",
    "item": "WeCare Tape L",
-   "note": "Figure unclear on photo — reads 1+8p, could be 1+5p, verify",
+   "note": "Figure unclear on photo \u2014 reads 1+8p, could be 1+5p, verify",
    "sort": 2,
    "uncertain": true,
    "value": "1+8p"
@@ -1671,7 +1880,7 @@
   {
    "date": "2026-12-24",
    "item": "Tena Slip Maxi L9'sx8",
-   "note": "Crossed out on sheet — not counted",
+   "note": "Crossed out on sheet \u2014 not counted",
    "sort": 22,
    "uncertain": false,
    "value": "X"
@@ -1679,7 +1888,7 @@
   {
    "date": "2026-12-24",
    "item": "Tena Slip Maxi M9'sx8",
-   "note": "Crossed out on sheet — not counted",
+   "note": "Crossed out on sheet \u2014 not counted",
    "sort": 23,
    "uncertain": false,
    "value": "X"
@@ -1935,7 +2144,7 @@
   {
    "date": "2026-12-19",
    "item": "WeCare Pants M",
-   "note": "Figure unclear — verify",
+   "note": "Figure unclear \u2014 verify",
    "sort": 26,
    "uncertain": true,
    "value": "3+5p"
@@ -2143,7 +2352,7 @@
   {
    "date": "2026-12-18",
    "item": "WeCare Pants L",
-   "note": "Correction/overwrite — verify",
+   "note": "Correction/overwrite \u2014 verify",
    "sort": 4,
    "uncertain": true,
    "value": "3"
@@ -2335,7 +2544,7 @@
   {
    "date": "2026-12-17",
    "item": "WeCare Pants M",
-   "note": "Figure unclear — verify",
+   "note": "Figure unclear \u2014 verify",
    "sort": 26,
    "uncertain": true,
    "value": "3+3p"
@@ -2543,7 +2752,7 @@
   {
    "date": "2026-12-16",
    "item": "WeCare Pants L",
-   "note": "Overwrite — verify",
+   "note": "Overwrite \u2014 verify",
    "sort": 4,
    "uncertain": true,
    "value": "4"
@@ -2743,7 +2952,7 @@
   {
    "date": "2026-12-15",
    "item": "WeCare Pants L",
-   "note": "Figure unclear — verify",
+   "note": "Figure unclear \u2014 verify",
    "sort": 27,
    "uncertain": true,
    "value": "6"
@@ -2895,7 +3104,7 @@
   {
    "date": "2026-12-12",
    "item": "Breeze Cap",
-   "note": "Figure unclear on photo — verify",
+   "note": "Figure unclear on photo \u2014 verify",
    "sort": 0,
    "uncertain": true,
    "value": "544"
